@@ -1,1 +1,2 @@
-/* /index.html 200
+# Catch-all /* /index.html 200 rule intentionally removed so Cloudflare Pages serves dist/404.html with HTTP 404 for unknown URLs.
+# Explicit HTTP 200 rewrite rules for all valid whitelisted routes are auto-generated into dist/_redirects during `vite build` by vite.config.ts.
