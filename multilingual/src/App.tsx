@@ -4,7 +4,6 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter, useLocation } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { AboutUsSection } from './components/AboutUsSection';
@@ -69,35 +68,7 @@ function enforceCanonicalBrowserUrl(): string {
   return canonicalPath;
 }
 
-function CanonicalHead({
-  currentPath,
-  isNotFound
-}: {
-  currentPath: string;
-  isNotFound: boolean;
-}) {
-  const location = useLocation();
-
-  if (isNotFound) {
-    return null;
-  }
-
-  const activePathname =
-    typeof window !== 'undefined' && window.location.pathname !== location.pathname
-      ? currentPath
-      : location.pathname;
-  const canonicalPath = getCanonicalPathname(activePathname);
-  const canonicalUrl = `https://www.udmideasusa.com${canonicalPath}`;
-
-  return (
-    <>
-      <link rel="canonical" href={canonicalUrl} />
-      <meta property="og:url" content={canonicalUrl} />
-    </>
-  );
-}
-
-function AppContent() {
+export default function App() {
   const [currentPath, setCurrentPath] = useState<string>(() => enforceCanonicalBrowserUrl());
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
 
@@ -185,14 +156,6 @@ function AppContent() {
       ? findPageMetadata(pathSegments[0])
       : null;
 
-  const isNotFound =
-    !isCaseStudiesListing &&
-    !matchedCaseStudy &&
-    !matchedBlog &&
-    !isBlogListing &&
-    !isHome &&
-    !matchedStandalonePage;
-
   useEffect(() => {
     if (isHome) {
       const homeTitle =
@@ -207,9 +170,6 @@ function AppContent() {
 
   return (
     <div className="min-h-screen bg-white text-[#475569] flex flex-col font-sans selection:bg-[#1D4ED8] selection:text-white">
-      {/* Automatic Self-Referencing Dynamic Canonical & og:url (excluded on 404) */}
-      <CanonicalHead currentPath={currentPath} isNotFound={isNotFound} />
-
       {/* Universal Top Navigation with Mega/Submenus & New Tab Links */}
       <Navbar currentPath={currentPath} />
 
@@ -332,12 +292,3 @@ function AppContent() {
     </div>
   );
 }
-
-export default function App() {
-  return (
-    <BrowserRouter>
-      <AppContent />
-    </BrowserRouter>
-  );
-}
-
