@@ -4,7 +4,6 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { AboutUsSection } from './components/AboutUsSection';
@@ -69,47 +68,7 @@ function enforceCanonicalBrowserUrl(): string {
   return canonicalPath;
 }
 
-function CanonicalHead({
-  currentPath,
-  isNotFound
-}: {
-  currentPath: string;
-  isNotFound: boolean;
-}) {
-  useEffect(() => {
-    const existingCanonical = document.querySelector('link[rel="canonical"]');
-    const existingOgUrl = document.querySelector('meta[property="og:url"]');
-
-    if (isNotFound) {
-      if (existingCanonical) existingCanonical.remove();
-      if (existingOgUrl) existingOgUrl.remove();
-      return;
-    }
-
-    const canonicalPath = getCanonicalPathname(currentPath);
-    const canonicalUrl = `https://www.udmideasusa.com${canonicalPath}`;
-
-    let canonicalTag = existingCanonical as HTMLLinkElement | null;
-    if (!canonicalTag) {
-      canonicalTag = document.createElement('link');
-      canonicalTag.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonicalTag);
-    }
-    canonicalTag.setAttribute('href', canonicalUrl);
-
-    let ogUrlTag = existingOgUrl as HTMLMetaElement | null;
-    if (!ogUrlTag) {
-      ogUrlTag = document.createElement('meta');
-      ogUrlTag.setAttribute('property', 'og:url');
-      document.head.appendChild(ogUrlTag);
-    }
-    ogUrlTag.setAttribute('content', canonicalUrl);
-  }, [currentPath, isNotFound]);
-
-  return null;
-}
-
-function AppContent() {
+export default function App() {
   const [currentPath, setCurrentPath] = useState<string>(() => enforceCanonicalBrowserUrl());
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
 
@@ -205,6 +164,37 @@ function AppContent() {
     !isHome &&
     !matchedStandalonePage;
 
+  // Automatic Self-Referencing Dynamic Canonical & og:url (excluded on 404)
+  useEffect(() => {
+    const existingCanonical = document.querySelector('link[rel="canonical"]');
+    const existingOgUrl = document.querySelector('meta[property="og:url"]');
+
+    if (isNotFound) {
+      if (existingCanonical) existingCanonical.remove();
+      if (existingOgUrl) existingOgUrl.remove();
+      return;
+    }
+
+    const canonicalPath = getCanonicalPathname(currentPath);
+    const canonicalUrl = `https://www.udmideasusa.com${canonicalPath}`;
+
+    let canonicalTag = existingCanonical as HTMLLinkElement | null;
+    if (!canonicalTag) {
+      canonicalTag = document.createElement('link');
+      canonicalTag.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalTag);
+    }
+    canonicalTag.setAttribute('href', canonicalUrl);
+
+    let ogUrlTag = existingOgUrl as HTMLMetaElement | null;
+    if (!ogUrlTag) {
+      ogUrlTag = document.createElement('meta');
+      ogUrlTag.setAttribute('property', 'og:url');
+      document.head.appendChild(ogUrlTag);
+    }
+    ogUrlTag.setAttribute('content', canonicalUrl);
+  }, [currentPath, isNotFound]);
+
   useEffect(() => {
     if (isHome) {
       const homeTitle =
@@ -219,9 +209,6 @@ function AppContent() {
 
   return (
     <div className="min-h-screen bg-white text-[#475569] flex flex-col font-sans selection:bg-[#1D4ED8] selection:text-white">
-      {/* Automatic Self-Referencing Dynamic Canonical & og:url (excluded on 404) */}
-      <CanonicalHead currentPath={currentPath} isNotFound={isNotFound} />
-
       {/* Universal Top Navigation with Mega/Submenus & New Tab Links */}
       <Navbar currentPath={currentPath} />
 
@@ -342,13 +329,5 @@ function AppContent() {
         onClose={() => setIsContactModalOpen(false)}
       />
     </div>
-  );
-}
-
-export default function App() {
-  return (
-    <BrowserRouter>
-      <AppContent />
-    </BrowserRouter>
   );
 }
