@@ -21,39 +21,73 @@ import { BlogDetailPage } from './components/BlogDetailPage';
 import { CaseStudiesPage } from './components/CaseStudiesPage';
 import { CaseStudyDetailPage } from './components/CaseStudyDetailPage';
 import { StandalonePageView } from './components/StandalonePageView';
+import { NotFound } from './components/NotFound';
 import { ContactModal } from './components/ContactModal';
 import { BLOG_POSTS, CASE_STUDIES } from './data/contentData';
-import { ALL_PAGES } from './data/routesData';
-import { BlogPost, CaseStudy } from './types';
+import { findPageMetadata, isLegacyBloggerPath, normalizeSlug } from './data/routesData';
+
+const STATIC_FILE_REGEX = /\.(xml|txt|png|jpg|jpeg|gif|webp|ico|svg|js|css|json|woff2?|ttf|map)$/i;
+const STRICT_SLUG_REGEX = /^[a-z0-9-]+$/;
+
+/**
+ * Enforces lowercase + trailing slash (`/`) for all non-root, non-static-file paths.
+ * Never adds trailing slashes to `/` or static asset/file URLs (`.xml`, `.txt`, `.png`, `.jpg`, `.svg`, `.js`, `.css`, etc.).
+ */
+function getCanonicalPathname(rawPathname: string): string {
+  if (!rawPathname || rawPathname === '/') return '/';
+  if (STATIC_FILE_REGEX.test(rawPathname)) return rawPathname;
+
+  const stripped = rawPathname
+    .trim()
+    .replace(/^\/+|\/+$/g, '')
+    .replace(/\/{2,}/g, '/')
+    .toLowerCase();
+
+  if (!stripped) return '/';
+  return `/${stripped}/`;
+}
+
+/**
+ * Synchronizes window.location.pathname to lowercase with a trailing slash
+ * via window.history.replaceState (preserving search and hash) without reloading.
+ */
+function enforceCanonicalBrowserUrl(): string {
+  if (typeof window === 'undefined') return '/';
+
+  const rawPathname = window.location.pathname;
+  const canonicalPath = getCanonicalPathname(rawPathname);
+
+  if (!STATIC_FILE_REGEX.test(rawPathname) && rawPathname !== canonicalPath) {
+    window.history.replaceState(
+      window.history.state,
+      '',
+      `${canonicalPath}${window.location.search}${window.location.hash}`
+    );
+  }
+
+  return canonicalPath;
+}
 
 export default function App() {
-  const [currentPath, setCurrentPath] = useState<string>(() => {
-    if (typeof window !== 'undefined') {
-      const p = window.location.pathname.toLowerCase();
-      // Handle root or normalized trailing slash
-      if (!p || p === '/') return '/';
-      return p.endsWith('/') ? p : `${p}/`;
-    }
-    return '/';
-  });
-
+  const [currentPath, setCurrentPath] = useState<string>(() => enforceCanonicalBrowserUrl());
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
 
-  // Sync state with browser location on popstate
+  // Enforce canonical lowercase + trailing slash URL on initial load and popstate changes
   useEffect(() => {
-    const handlePopState = () => {
-      const p = window.location.pathname.toLowerCase();
-      const normalized = !p || p === '/' ? '/' : (p.endsWith('/') ? p : `${p}/`);
-      setCurrentPath(normalized);
+    const syncAndNormalizeLocation = () => {
+      const canonical = enforceCanonicalBrowserUrl();
+      setCurrentPath(canonical);
     };
 
-    window.addEventListener('popstate', handlePopState);
-    return () => window.removeEventListener('popstate', handlePopState);
+    syncAndNormalizeLocation();
+    window.addEventListener('popstate', syncAndNormalizeLocation);
+    return () => window.removeEventListener('popstate', syncAndNormalizeLocation);
   }, []);
 
   const navigateTo = (path: string, newTab: boolean = false) => {
-    const cleanPath = path.toLowerCase().replace(/%20/g, '-').replace(/ /g, '-');
-    const normalized = cleanPath.endsWith('/') ? cleanPath : `${cleanPath}/`;
+    const normalized = getCanonicalPathname(
+      path.replace(/%20/g, '-').replace(/ /g, '-')
+    );
 
     if (newTab) {
       window.open(normalized, '_blank');
@@ -67,32 +101,60 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Route matching logic
-  // Check if currentPath is a blog detail page
-  const matchedBlog = BLOG_POSTS.find((b) => {
-    const slug = b.slug.toLowerCase();
-    const custom = b.customUrl ? b.customUrl.toLowerCase() : '';
-    return (
-      currentPath === `/blog/${slug}/` ||
-      currentPath === `/${slug}/` ||
-      (custom && currentPath === custom) ||
-      currentPath.includes(slug)
-    );
-  });
+  // Strict slash-stripped path normalization for whitelist matching
+  const normalizedFullPath = normalizeSlug(currentPath);
+  const pathSegments = normalizedFullPath ? normalizedFullPath.split('/') : [];
+  const isLegacyOrExplicit404 =
+    normalizedFullPath === '404' || isLegacyBloggerPath(currentPath);
 
-  // Check if currentPath is a case study detail page
-  const matchedCaseStudy = CASE_STUDIES.find((cs) => {
-    const slug = (cs.slug || cs.id).toLowerCase();
-    return (
-      currentPath === `/case-study/${slug}/` ||
-      currentPath === `/${slug}/` ||
-      currentPath.includes(slug)
-    );
-  });
+  const isHome = normalizedFullPath === '';
+  const isBlogListing = normalizedFullPath === 'blog';
+  const isCaseStudiesListing = normalizedFullPath === 'case-studies';
 
-  const isHome = currentPath === '/';
-  const isBlogListing = currentPath === '/blog/';
-  const isCaseStudiesListing = currentPath === '/case-studies/';
+  // Strict whitelist check for Blog detail routes: `/blog/:slug/` OR explicit root `customUrl`
+  const matchedBlog = (() => {
+    if (isLegacyOrExplicit404 || isHome || isBlogListing || isCaseStudiesListing) {
+      return undefined;
+    }
+
+    if (pathSegments.length === 2 && pathSegments[0] === 'blog') {
+      const slug = pathSegments[1];
+      if (!STRICT_SLUG_REGEX.test(slug)) return undefined;
+      return BLOG_POSTS.find((b) => normalizeSlug(b.slug) === slug);
+    }
+
+    if (pathSegments.length === 1 && STRICT_SLUG_REGEX.test(pathSegments[0])) {
+      const slug = pathSegments[0];
+      return BLOG_POSTS.find(
+        (b) => Boolean(b.customUrl) && normalizeSlug(b.customUrl!) === slug
+      );
+    }
+
+    return undefined;
+  })();
+
+  // Strict whitelist check for Case Study detail routes: `/case-study/:slug/`
+  const matchedCaseStudy = (() => {
+    if (isLegacyOrExplicit404 || pathSegments.length !== 2 || pathSegments[0] !== 'case-study') {
+      return undefined;
+    }
+
+    const slug = pathSegments[1];
+    if (!STRICT_SLUG_REGEX.test(slug)) return undefined;
+    return CASE_STUDIES.find((cs) => normalizeSlug(cs.slug || cs.id) === slug);
+  })();
+
+  // Strict whitelist check for Standalone pages (explicit entries in ALL_PAGES only)
+  const matchedStandalonePage =
+    !isLegacyOrExplicit404 &&
+    !isHome &&
+    !isBlogListing &&
+    !isCaseStudiesListing &&
+    !matchedBlog &&
+    !matchedCaseStudy &&
+    pathSegments.length === 1
+      ? findPageMetadata(pathSegments[0])
+      : null;
 
   useEffect(() => {
     if (isHome) {
@@ -111,7 +173,7 @@ export default function App() {
       {/* Universal Top Navigation with Mega/Submenus & New Tab Links */}
       <Navbar currentPath={currentPath} />
 
-      {/* Main View Router */}
+      {/* Strict Whitelist View Router */}
       {isCaseStudiesListing ? (
         <main className="flex-grow">
           <CaseStudiesPage
@@ -171,19 +233,19 @@ export default function App() {
           {/* 4. Reviews Section Slider with 10 reviews moving in 5 seconds */}
           <ReviewsSlider />
 
-          {/* 4. SMM Services Section with all social media marketing services */}
+          {/* 5. SMM Services Section with all social media marketing services */}
           <SmmServicesSection onOpenContact={() => setIsContactModalOpen(true)} />
 
-          {/* 5. Empowers By Companies Slider */}
+          {/* 6. Empowers By Companies Slider */}
           <EmpoweredBySlider />
 
-          {/* 6. Our Latest Blogs Section (4 Blogs in Slider) */}
+          {/* 7. Our Latest Blogs Section (4 Blogs in Slider) */}
           <LatestBlogsSection
             onOpenBlogReader={(b) => navigateTo(b.customUrl || `/blog/${b.slug}/`, true)}
             onOpenBlogPage={() => navigateTo('/blog/', true)}
           />
 
-          {/* 12. Map USA with Location NYC 10001 */}
+          {/* 8. Map USA with Location NYC 10001 */}
           <MapUsaSection
             onSelectState={(stateName) => {
               const slug = '/' + stateName.toLowerCase().replace(/\s+/g, '-') + '/';
@@ -192,21 +254,31 @@ export default function App() {
             onOpenContact={() => setIsContactModalOpen(true)}
           />
 
-          {/* Frequently Asked Questions Section (Added before Footer with 20 unique Q&As) */}
+          {/* 9. Frequently Asked Questions Section */}
           <FaqSection onOpenContact={() => setIsContactModalOpen(true)} />
         </main>
-      ) : (
-        /* Standalone Separate Web Page for any of the requested URLs */
+      ) : matchedStandalonePage ? (
+        /* Verified Whitelisted Standalone Page */
         <main className="flex-grow">
           <StandalonePageView
-            path={currentPath}
+            path={matchedStandalonePage.path}
             onNavigateHome={() => navigateTo('/')}
+            onNavigateTo={(p) => navigateTo(p)}
+          />
+        </main>
+      ) : (
+        /* Render 404 NotFound directly on any non-existent URL (no redirect to /) */
+        <main className="flex-grow">
+          <NotFound
+            requestedPath={currentPath}
+            onGoHome={() => navigateTo('/')}
+            onGoServices={() => navigateTo('/services/')}
             onNavigateTo={(p) => navigateTo(p)}
           />
         </main>
       )}
 
-      {/* 13. Footer Menu with all required links to separate web pages */}
+      {/* Footer Menu with all required links to separate web pages */}
       <Footer />
 
       {/* Persistent WhatsApp Button at Bottom Right Corner */}
