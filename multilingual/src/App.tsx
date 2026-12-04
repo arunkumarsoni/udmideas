@@ -4,7 +4,6 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter, useLocation, useNavigate } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { AboutUsSection } from './components/AboutUsSection';
@@ -24,37 +23,69 @@ import { CaseStudyDetailPage } from './components/CaseStudyDetailPage';
 import { StandalonePageView } from './components/StandalonePageView';
 import { NotFound } from './components/NotFound';
 import { ContactModal } from './components/ContactModal';
-import {
-  DynamicCanonical,
-  STATIC_FILE_REGEX,
-  normalizeCanonicalPath
-} from './components/DynamicCanonical';
 import { BLOG_POSTS, CASE_STUDIES } from './data/contentData';
 import { findPageMetadata, isLegacyBloggerPath, normalizeSlug } from './data/routesData';
 
+const STATIC_FILE_REGEX = /\.(xml|txt|png|jpg|jpeg|gif|webp|ico|svg|js|css|json|woff2?|ttf|map)$/i;
 const STRICT_SLUG_REGEX = /^[a-z0-9-]+$/;
 
-function AppContent() {
-  const location = useLocation();
-  const navigate = useNavigate();
+/**
+ * Enforces lowercase + trailing slash (`/`) for all non-root, non-static-file paths.
+ * Never adds trailing slashes to `/` or static asset/file URLs (`.xml`, `.txt`, `.png`, `.jpg`, `.svg`, `.js`, `.css`, etc.).
+ */
+function getCanonicalPathname(rawPathname: string): string {
+  if (!rawPathname || rawPathname === '/') return '/';
+  if (STATIC_FILE_REGEX.test(rawPathname)) return rawPathname;
+
+  const stripped = rawPathname
+    .trim()
+    .replace(/^\/+|\/+$/g, '')
+    .replace(/\/{2,}/g, '/')
+    .toLowerCase();
+
+  if (!stripped) return '/';
+  return `/${stripped}/`;
+}
+
+/**
+ * Synchronizes window.location.pathname to lowercase with a trailing slash
+ * via window.history.replaceState (preserving search and hash) without reloading.
+ */
+function enforceCanonicalBrowserUrl(): string {
+  if (typeof window === 'undefined') return '/';
+
+  const rawPathname = window.location.pathname;
+  const canonicalPath = getCanonicalPathname(rawPathname);
+
+  if (!STATIC_FILE_REGEX.test(rawPathname) && rawPathname !== canonicalPath) {
+    window.history.replaceState(
+      window.history.state,
+      '',
+      `${canonicalPath}${window.location.search}${window.location.hash}`
+    );
+  }
+
+  return canonicalPath;
+}
+
+export default function App() {
+  const [currentPath, setCurrentPath] = useState<string>(() => enforceCanonicalBrowserUrl());
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
 
-  const currentPath = normalizeCanonicalPath(location.pathname);
-
-  // Enforce canonical lowercase + trailing slash URL on initial load and route changes
+  // Enforce canonical lowercase + trailing slash URL on initial load and popstate changes
   useEffect(() => {
-    if (
-      !STATIC_FILE_REGEX.test(location.pathname) &&
-      location.pathname !== currentPath
-    ) {
-      navigate(`${currentPath}${location.search}${location.hash}`, {
-        replace: true
-      });
-    }
-  }, [location.pathname, location.search, location.hash, currentPath, navigate]);
+    const syncAndNormalizeLocation = () => {
+      const canonical = enforceCanonicalBrowserUrl();
+      setCurrentPath(canonical);
+    };
+
+    syncAndNormalizeLocation();
+    window.addEventListener('popstate', syncAndNormalizeLocation);
+    return () => window.removeEventListener('popstate', syncAndNormalizeLocation);
+  }, []);
 
   const navigateTo = (path: string, newTab: boolean = false) => {
-    const normalized = normalizeCanonicalPath(
+    const normalized = getCanonicalPathname(
       path.replace(/%20/g, '-').replace(/ /g, '-')
     );
 
@@ -63,9 +94,10 @@ function AppContent() {
       return;
     }
 
-    if (location.pathname !== normalized) {
-      navigate(normalized);
+    if (window.location.pathname !== normalized) {
+      window.history.pushState({}, '', normalized);
     }
+    setCurrentPath(normalized);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -124,14 +156,6 @@ function AppContent() {
       ? findPageMetadata(pathSegments[0])
       : null;
 
-  const isNotFound =
-    !isCaseStudiesListing &&
-    !matchedCaseStudy &&
-    !matchedBlog &&
-    !isBlogListing &&
-    !isHome &&
-    !matchedStandalonePage;
-
   useEffect(() => {
     if (isHome) {
       const homeTitle =
@@ -146,9 +170,6 @@ function AppContent() {
 
   return (
     <div className="min-h-screen bg-white text-[#475569] flex flex-col font-sans selection:bg-[#1D4ED8] selection:text-white">
-      {/* Automatic Self-Referencing Dynamic Canonical & og:url (excluded on 404) */}
-      <DynamicCanonical isNotFound={isNotFound} />
-
       {/* Universal Top Navigation with Mega/Submenus & New Tab Links */}
       <Navbar currentPath={currentPath} />
 
@@ -271,12 +292,3 @@ function AppContent() {
     </div>
   );
 }
-
-export default function App() {
-  return (
-    <BrowserRouter>
-      <AppContent />
-    </BrowserRouter>
-  );
-}
-

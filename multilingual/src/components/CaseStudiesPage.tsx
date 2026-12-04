@@ -65,6 +65,14 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({
       ogDesc.setAttribute('content', pageDescription);
     }
 
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute('href', 'https://www.udmideasusa.com/case-studies/');
+
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, []);
 
