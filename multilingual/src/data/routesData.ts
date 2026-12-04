@@ -1313,29 +1313,28 @@ export const ALL_PAGES: Record<string, PageSEO> = {
   },
   '/services/': {
     path: '/services/',
-    title: 'Custom Web Design & Multilingual Marketing Services | UDMIDEAS',
-    description: 'Explore comprehensive web design, custom development (React, WordPress, Laravel, Magento), and digital marketing (SEO, AEO, GEO, SMM, PPC) services by UDMIDEAS.',
-    kicker: 'Full-Service Suite',
-    heading: 'Custom Web Engineering & Multilingual Digital Marketing.',
-    subheading: 'From custom-coded web architectures that achieve sub-second speeds to full-funnel digital marketing driving international qualified leads.',
+    title: 'Multilingual Digital Marketing Services | UDMIDEAS',
+    description: 'UDMIDEAS offers multilingual SEO, web development, PPC, AEO and GEO for businesses worldwide. Website packages from $500. Hire our experts today.',
+    kicker: 'Multilingual Multi-Country Services',
+    heading: 'Multilingual Multi-country UDMIDEAS Services to Grow Business',
+    subheading: 'We provide multilingual digital marketing services that help businesses win customers in more than one country across the USA, Israel, the Gulf, Latin America, Europe and Australia.',
     category: 'core',
     canonicalUrl: `${CANONICAL_BASE}/services/`,
     schemaType: 'Service',
     keyHighlights: [
-      'Bespoke Web Development: React, WordPress, CodeIgniter, Laravel, Magento, PHP',
-      'International Multilingual SEO & hreflang multi-region indexing',
-      'AEO (Answer Engine Optimization) & GEO (Generative AI search optimization)',
-      'High-ROAS Google Search, Shopping, Meta Ads, and LinkedIn B2B funnels'
+      '20 connected web design, custom development, SEO, PPC, AEO, GEO, and social media services',
+      'Website packages from $500 to $50,000 including 1 year of free cloud hosting and maintenance support',
+      'Multilingual campaigns in English, Spanish, French, German, Arabic and Polish led by Founder Arun (15+ years SEO experience)',
+      'Dedicated coverage across the USA, Israel, Gulf countries, Latin America, Europe, Australia and India'
     ],
     features: [
-      { title: 'Website Design & Development', desc: '100% custom coding tailored to your business logic with zero bloated templates.' },
-      { title: 'Digital Marketing & Growth', desc: 'Data-backed search optimization, social campaigns, and performance advertising.' },
-      { title: 'AEO & Generative Engine SEO', desc: 'Ensuring your business is cited by ChatGPT, Perplexity, and voice assistants.' },
-      { title: 'Bi-Directional RTL Engineering', desc: 'Authentic Arabic and Hebrew layouts built with CSS logical properties.' }
+      { title: 'Custom Web Design & Full-Stack Engineering', desc: 'Custom-coded websites, React JS frontends, backend APIs, speed optimization and CMS development.' },
+      { title: 'Multilingual SEO, AEO & GEO', desc: 'Country-by-country keyword research, technical SEO, direct-answer AEO and generative AI visibility.' },
+      { title: 'PPC, Social, Video & Reputation', desc: 'Google Ads, organic and paid social media, localised video creation, branding and ORM.' }
     ],
-    languages: ['All 28+ supported languages'],
+    languages: ['English', 'Spanish', 'French', 'German', 'Arabic', 'Polish'],
     faq: [
-      { q: 'Do you offer combined development and marketing packages?', a: 'Yes. Most of our enterprise clients leverage our unified custom code architecture paired with dedicated multilingual SEO and PPC retainers.' }
+      { q: 'What are multilingual digital marketing services?', a: 'They are SEO, advertising, content and web services planned for buyers in different languages and countries. We localise keywords, messages and user experience instead of only translating words.' }
     ]
   },
   '/blog/': {

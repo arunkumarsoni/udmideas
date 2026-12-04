@@ -70,6 +70,7 @@ import { LatamServicesContent } from './LatamServicesContent';
 import { EuServicesContent } from './EuServicesContent';
 import { UsaServicesContent } from './UsaServicesContent';
 import { ArabWorldServicesContent } from './ArabWorldServicesContent';
+import { ServicesOverviewContent } from './ServicesOverviewContent';
 import { ConsultationForm } from './ConsultationForm';
 
 interface StandalonePageViewProps {
@@ -137,7 +138,8 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
     pagePath === '/latam/' ||
     pagePath === '/eu/' ||
     pagePath === '/usa/' ||
-    pagePath === '/arab-world/';
+    pagePath === '/arab-world/' ||
+    pagePath === '/services/';
 
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   void openFaqIndex;
@@ -234,8 +236,8 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
           </a>
         </nav>
 
-        {/* Hero Section (omitted on dedicated custom country pages that render their own hero section) */}
-        {page.path !== '/arab-world/' && page.path !== '/usa/' && page.path !== '/eu/' && page.path !== '/latam/' && page.path !== '/ecuador/' && page.path !== '/israel/' && page.path !== '/mexico/' && page.path !== '/argentina/' && page.path !== '/peru/' && page.path !== '/costa-rica/' && page.path !== '/uruguay/' && page.path !== '/dominican-republic/' && page.path !== '/guatemala/' && page.path !== '/france/' && page.path !== '/germany/' && page.path !== '/spain/' && page.path !== '/switzerland/' && page.path !== '/poland/' && page.path !== '/uae/' && page.path !== '/oman/' && page.path !== '/iran/' && page.path !== '/bahrain/' && page.path !== '/yemen/' && page.path !== '/saudi-arabia/' && page.path !== '/qatar/' && page.path !== '/morocco/' && page.path !== '/egypt/' && page.path !== '/iraq/' && page.path !== '/about-us/' && page.path !== '/new-york/' && page.path !== '/california/' && page.path !== '/texas/' && page.path !== '/florida/' && page.path !== '/illinois/' && page.path !== '/pennsylvania/' && page.path !== '/ohio/' && page.path !== '/georgia/' && page.path !== '/north-carolina/' && page.path !== '/michigan/' && (
+        {/* Hero Section (omitted on dedicated custom country/service pages that render their own hero section) */}
+        {page.path !== '/services/' && page.path !== '/arab-world/' && page.path !== '/usa/' && page.path !== '/eu/' && page.path !== '/latam/' && page.path !== '/ecuador/' && page.path !== '/israel/' && page.path !== '/mexico/' && page.path !== '/argentina/' && page.path !== '/peru/' && page.path !== '/costa-rica/' && page.path !== '/uruguay/' && page.path !== '/dominican-republic/' && page.path !== '/guatemala/' && page.path !== '/france/' && page.path !== '/germany/' && page.path !== '/spain/' && page.path !== '/switzerland/' && page.path !== '/poland/' && page.path !== '/uae/' && page.path !== '/oman/' && page.path !== '/iran/' && page.path !== '/bahrain/' && page.path !== '/yemen/' && page.path !== '/saudi-arabia/' && page.path !== '/qatar/' && page.path !== '/morocco/' && page.path !== '/egypt/' && page.path !== '/iraq/' && page.path !== '/about-us/' && page.path !== '/new-york/' && page.path !== '/california/' && page.path !== '/texas/' && page.path !== '/florida/' && page.path !== '/illinois/' && page.path !== '/pennsylvania/' && page.path !== '/ohio/' && page.path !== '/georgia/' && page.path !== '/north-carolina/' && page.path !== '/michigan/' && (
           <header className="max-w-4xl space-y-4 mb-12">
             <div className="flex flex-wrap items-center gap-2 text-xs text-[#475569]">
               <span className="font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200/80 uppercase tracking-[0.06em]">
@@ -276,6 +278,13 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
               </a>
             </div>
           </header>
+        )}
+
+        {/* Multilingual Services Overview Comprehensive Content */}
+        {page.path === '/services/' && (
+          <div className="mb-16">
+            <ServicesOverviewContent />
+          </div>
         )}
 
         {/* Website Design & Development Comprehensive Content */}
