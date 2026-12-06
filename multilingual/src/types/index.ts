@@ -103,6 +103,8 @@ export interface BlogFaq {
 export interface BlogPost {
   id: string;
   title: string;
+  metaTitle?: string;
+  metaDescription?: string;
   slug: string;
   customUrl?: string;
   excerpt: string;
@@ -113,6 +115,7 @@ export interface BlogPost {
   category: 'Multilingual SEO' | 'AEO & GEO' | 'Custom Development' | 'PPC & Growth' | 'eCommerce Architecture';
   readTime: string;
   date: string;
+  datePublished?: string;
   author: string;
   tags: string[];
   disableInternalLinks?: boolean;

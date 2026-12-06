@@ -53,7 +53,11 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
 
   // Update dynamic SEO & AEO/GEO meta tags in head for this exact article
   useEffect(() => {
-    document.title = `${blog.title} | UDMIDEAS NYC Digital Marketing Agency`;
+    const seoTitle = blog.metaTitle || `${blog.title} | UDMIDEAS NYC Digital Marketing Agency`;
+    const seoDescription = blog.metaDescription || blog.excerpt;
+    const publishedIso = blog.datePublished || '2026-11-02T10:05:44+00:00';
+
+    document.title = seoTitle;
 
     // Update or insert meta description
     let metaDesc = document.querySelector('meta[name="description"]');
@@ -62,31 +66,20 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
       metaDesc.setAttribute('name', 'description');
       document.head.appendChild(metaDesc);
     }
-    metaDesc.setAttribute('content', blog.excerpt);
+    metaDesc.setAttribute('content', seoDescription);
 
-    // Update OpenGraph tags
+    // Update OpenGraph & Twitter tags
     let ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute('content', blog.title);
+    if (ogTitle) ogTitle.setAttribute('content', seoTitle);
 
     let ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute('content', blog.excerpt);
+    if (ogDesc) ogDesc.setAttribute('content', seoDescription);
 
-    let ogUrl = document.querySelector('meta[property="og:url"]');
-    if (!ogUrl) {
-      ogUrl = document.createElement('meta');
-      ogUrl.setAttribute('property', 'og:url');
-      document.head.appendChild(ogUrl);
-    }
-    ogUrl.setAttribute('content', canonicalUrl);
+    let twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twitterTitle) twitterTitle.setAttribute('content', seoTitle);
 
-    // Update Canonical Link
-    let canonical = document.querySelector('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement('link');
-      canonical.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonical);
-    }
-    canonical.setAttribute('href', canonicalUrl);
+    let twitterDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twitterDesc) twitterDesc.setAttribute('content', seoDescription);
 
     // Inject BlogPosting JSON-LD Schema
     const scriptId = 'blog-jsonld-schema';
@@ -105,9 +98,9 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
           '@type': 'BlogPosting',
           '@id': `${canonicalUrl}#article`,
           'headline': blog.title,
-          'description': blog.excerpt,
-          'datePublished': '2026-11-02T10:05:44+00:00',
-          'dateModified': '2026-11-02T10:05:44+00:00',
+          'description': seoDescription,
+          'datePublished': publishedIso,
+          'dateModified': publishedIso,
           'mainEntityOfPage': canonicalUrl,
           'author': {
             '@type': 'Person',
@@ -310,12 +303,13 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
     <article className="pt-28 pb-24 min-h-screen bg-[#F8FAFC] text-[#475569] text-left">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="flex items-center justify-between gap-3 pb-6 mb-8 border-b border-[#E2E8F0] text-xs">
+        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-[#E2E8F0] text-xs">
           <button
+            type="button"
             onClick={onBack}
             className="inline-flex items-center gap-2 text-[#475569] hover:text-[#0F172A] hover:border-[#1D4ED8]/40 transition-all py-1.5 px-3 rounded-lg bg-white border border-[#E2E8F0] shadow-xs cursor-pointer font-medium"
           >
-            <ArrowLeft className="w-3.5 h-3.5" />
+            <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Back to All Blogs</span>
           </button>
 
@@ -381,6 +375,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
               </a>
 
               <button
+                type="button"
                 onClick={handleCopyLink}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-[#E2E8F0] text-[#475569] text-xs font-medium hover:text-[#0F172A] hover:border-[#1D4ED8]/40 transition-colors cursor-pointer"
                 title="Copy article link"
@@ -417,6 +412,19 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
         {/* Prose Article Content with Semantic HTML & Headings */}
         <div className="space-y-6 text-[#475569] text-base leading-[1.7]">
           {blog.content.map((paragraph, pIdx) => {
+            // Check if paragraph is an H3 subheading
+            if (paragraph.startsWith('### ')) {
+              const subHeadingText = paragraph.replace('### ', '');
+              return (
+                <h3
+                  key={pIdx}
+                  className="pt-4 text-xl sm:text-2xl font-bold text-[#0F172A] tracking-tight leading-snug"
+                >
+                  {subHeadingText}
+                </h3>
+              );
+            }
+
             // Check if paragraph is an H2 heading
             if (paragraph.startsWith('## ')) {
               const headingText = paragraph.replace('## ', '');
@@ -429,7 +437,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                     </span>
                   )}
                   <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight flex items-center gap-2.5">
-                    <span className="text-[#1D4ED8] font-extrabold">#</span>
+                    <span className="text-[#1D4ED8] font-extrabold" aria-hidden="true">#</span>
                     <span>{headingText}</span>
                   </h2>
                 </div>
@@ -544,14 +552,14 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                     </div>
                     <div className="grid grid-cols-1 gap-4">
                       {blog.faqs.map((faq, fIdx) => (
-                        <div key={fIdx} className="p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 hover:shadow-md transition-all space-y-3">
-                          <h4 className="text-base font-bold text-[#0F172A] flex items-start gap-2.5">
+                        <div key={fIdx} className="p-5 sm:p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 hover:shadow-md transition-all space-y-3">
+                          <h3 className="text-base font-bold text-[#0F172A] flex items-start gap-2.5">
                             <span className="text-[#1D4ED8] font-mono text-xs font-bold bg-blue-50 px-2 py-0.5 rounded-md border border-blue-200 shrink-0 mt-0.5">
                               Q{fIdx + 1}
                             </span>
                             <span>{faq.question}</span>
-                          </h4>
-                          <p className="text-sm text-[#475569] pl-6 leading-relaxed border-l-2 border-[#1D4ED8]/30 ml-2">
+                          </h3>
+                          <p className="text-sm text-[#475569] pl-4 sm:pl-6 leading-relaxed border-l-2 border-[#1D4ED8]/30 ml-1 sm:ml-2">
                             {faq.answer}
                           </p>
                         </div>
@@ -794,6 +802,38 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                       <span>Inquire on WhatsApp (+91-9521186150)</span>
                       <ArrowRight className="w-3 h-3" />
                     </a>
+                  </div>
+                </div>
+              );
+            }
+
+            // Check if paragraph is a checklist item (`[ ] ...`)
+            if (paragraph.startsWith('[ ] ')) {
+              const raw = paragraph.replace('[ ] ', '');
+              const periodIdx = raw.indexOf('.');
+              const leadPart = periodIdx > -1 ? raw.slice(0, periodIdx + 1) : '';
+              const restPart = periodIdx > -1 ? raw.slice(periodIdx + 1).trim() : raw;
+
+              return (
+                <div
+                  key={pIdx}
+                  className="flex items-start gap-3 p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-colors"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="w-5 h-5 rounded border-2 border-[#1D4ED8] bg-blue-50/70 flex items-center justify-center shrink-0 mt-0.5 text-[11px] font-bold text-[#1D4ED8]"
+                  >
+                    ✓
+                  </span>
+                  <div className="text-sm leading-relaxed">
+                    {leadPart ? (
+                      <>
+                        <strong className="text-[#0F172A] font-semibold">{leadPart}</strong>{' '}
+                        <span className="text-[#475569]">{renderFormattedText(restPart)}</span>
+                      </>
+                    ) : (
+                      <span className="text-[#475569]">{renderFormattedText(restPart)}</span>
+                    )}
                   </div>
                 </div>
               );

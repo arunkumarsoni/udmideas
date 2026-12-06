@@ -17,6 +17,234 @@ export interface PageSEO {
 export const CANONICAL_BASE = 'https://www.udmideasusa.com';
 
 export const ALL_PAGES: Record<string, PageSEO> = {
+  '/seo-vs-google-ads-roi/': {
+    path: '/seo-vs-google-ads-roi/',
+    title: 'SEO vs Google Ads: Where Should You Invest Your First $2,000 for Fast ROI?',
+    description: 'SEO vs Google Ads: Where Should You Invest Your First $2,000 for Fast ROI?',
+    kicker: 'Growth Strategy · SEO vs. Google Ads ROI',
+    heading: 'SEO vs Google Ads: Where Should You Invest Your First $2,000 for Fast ROI?',
+    subheading: 'An honest comparison of Google Ads speed versus SEO compounding value—and how UDMIDEAS allocates your first $2,000 for fast, measurable leads.',
+    category: 'blog',
+    canonicalUrl: `${CANONICAL_BASE}/seo-vs-google-ads-roi/`,
+    schemaType: 'BlogPosting',
+    keyHighlights: [
+      'Honest Speed vs. Compounding Comparison: Match Google Ads and SEO to your cash flow and timeline',
+      '3 Actionable $2,000 Split Scenarios: Fast leads, long-term SEO foundation, or 60-day hybrid test',
+      'Conversion-First Audits: Fix site speed, landing pages, and tracking before spending on clicks',
+      'Unified SEO, PPC, AEO & GEO: Turn paid keyword winners directly into compounding organic & AI search content'
+    ],
+    features: [
+      { title: 'High-Intent Google Ads', desc: 'Tight keyword targeting and conversion-ready landing pages to prevent wasted spend.' },
+      { title: 'Compounding SEO & AI Search', desc: 'Technical clean-up, answer-first content, and AEO/GEO entity signals.' },
+      { title: 'Call & Form Conversion Tracking', desc: 'Measure cost per lead and booked consultations rather than vanity clicks.' },
+      { title: 'In-House Web & PPC Execution', desc: '15+ years of SEO paired with in-house PPC and web development.' }
+    ],
+    languages: ['English', 'Arabic', 'Spanish', 'French', 'German', 'Polish'],
+    faq: [
+      {
+        q: 'Is $2,000 enough to get results from Google Ads?',
+        a: 'It can be, if your keywords are specific and your page converts. In competitive industries, $2,000 works best as a focused test, not a long-term campaign.'
+      },
+      {
+        q: 'How long does SEO take to show ROI?',
+        a: 'Most businesses see early movement in three to six months. Local or low-competition markets can move faster, while competitive ones take longer.'
+      },
+      {
+        q: 'Can I run SEO and Google Ads together?',
+        a: 'Yes, and it often works best. Ads give fast data on which keywords convert, and we at UDMIDEAS use that data to guide your SEO content.'
+      }
+    ]
+  },
+  '/website-redesign-seo-checklist/': {
+    path: '/website-redesign-seo-checklist/',
+    title: 'We Redesign Your Website Without Losing Your Google Rankings',
+    description: 'We Redesign Your Website Without Losing Your Google Rankings: A Complete Checklist',
+    kicker: 'Global Website Redesign & SEO Migration Checklist',
+    heading: 'We Redesign Your Website Without Losing Your Google Rankings: A Complete Checklist from a Global Website Redesign Company',
+    subheading: 'Protect your Google rankings, traffic, and leads during a website redesign with UDMIDEAS\'s 3-phase SEO migration checklist—before design, during build, and post-launch.',
+    category: 'blog',
+    canonicalUrl: `${CANONICAL_BASE}/website-redesign-seo-checklist/`,
+    schemaType: 'BlogPosting',
+    keyHighlights: [
+      'Pre-Redesign SEO Benchmarks & 301 Redirect Mapping: Protect money pages and link equity before design starts',
+      'Staging-Safe React JS & Modern Builds: Carry over metadata, headings, alt text, schema, and Core Web Vitals',
+      'Post-Launch Search Console Monitoring: Validate every 301 redirect, sitemap submission, and indexation signal',
+      'AI Search Readiness: FAQ structured data and answer-first content built into every redesign'
+    ],
+    features: [
+      { title: 'Pre-Migration Crawl & Redirect Plan', desc: 'Map every legacy URL cleanly with zero redirect chains, loops, or 404s.' },
+      { title: 'In-House React JS & SEO Engineering', desc: 'SEO and development under one roof so speed and metadata ship intact.' },
+      { title: 'Core Web Vitals & Mobile-First', desc: 'Compressed media, lean scripts, and fast mobile performance.' },
+      { title: '14-Day Post-Launch GSC Monitoring', desc: 'Daily benchmark checks to catch and fix any dip immediately.' }
+    ],
+    languages: ['English', 'Arabic', 'Spanish', 'French', 'German', 'Polish'],
+    faq: [
+      {
+        q: 'Will a website redesign hurt my Google rankings?',
+        a: 'It can, if it is done without an SEO plan. With proper 301 redirects, preserved content and post-launch monitoring, rankings usually stay stable.'
+      },
+      {
+        q: 'How long does it take to recover rankings after a redesign?',
+        a: 'With a careful migration, many sites see little or no drop. Poorly managed ones can take several months to recover, which is why we plan the SEO before design begins.'
+      },
+      {
+        q: 'What should I check before launching a new website?',
+        a: 'Confirm your 301 redirects, indexing settings, metadata, schema and page speed. Then submit the new sitemap and watch Google Search Console closely.'
+      }
+    ]
+  },
+  '/is-seo-dead/': {
+    path: '/is-seo-dead/',
+    title: 'Is SEO Dead? How Smart B2B Companies Are Adapting to AI Search',
+    description: 'Is SEO Dead? How Smart B2B Companies Are Adapting to AI Search',
+    kicker: 'B2B Search Evolution · SEO, AEO & GEO',
+    heading: 'Is SEO Dead? How Smart B2B Companies Are Adapting to AI Search',
+    subheading: 'SEO has shifted from chasing clicks to earning AI trust. Learn how smart B2B companies combine SEO, AEO, and GEO to win AI shortlists and pipeline.',
+    category: 'blog',
+    canonicalUrl: `${CANONICAL_BASE}/is-seo-dead/`,
+    schemaType: 'BlogPosting',
+    keyHighlights: [
+      'Answer-First B2B Pages: Clear direct answers backed by proof, examples, and conversion steps',
+      'Brand Entity Consistency: Aligned profiles, bios, reviews, and citations across the web',
+      'Structured Data & Technical Health: Fast, crawlable pages with validated schema markup',
+      'Pipeline-Focused Measurement: Enquiries, demo requests, booked calls, and AI prompt visibility'
+    ],
+    features: [
+      { title: 'Top-Page Answer Audits', desc: 'Audit your top 10 pages for direct answers that win snippets and AI Overviews.' },
+      { title: 'Technical SEO & Schema Fixes', desc: 'In-house web development to fix speed, crawl errors, and broken schema rapidly.' },
+      { title: 'AI Visibility Benchmarking', desc: 'Test how ChatGPT, Gemini, and Google AI describe and shortlist your brand.' },
+      { title: 'Lead & Pipeline Tracking', desc: 'Measure enquiries, demos, and booked consultations rather than vanity clicks.' }
+    ],
+    languages: ['English', 'Arabic', 'Spanish', 'French', 'German', 'Polish'],
+    faq: [
+      {
+        q: 'Is SEO still worth investing in for B2B companies?',
+        a: 'Yes. AI tools rely on well-optimised, trusted websites, so SEO is the base for AI visibility. We at UDMIDEAS combine it with AEO and GEO for stronger returns.'
+      },
+      {
+        q: 'What is the difference between AEO and GEO?',
+        a: 'AEO helps your content win direct answers in snippets and AI Overviews. GEO helps AI tools like ChatGPT and Gemini mention and cite your brand.'
+      },
+      {
+        q: 'How do I know if AI tools recommend my business?',
+        a: 'Ask ChatGPT, Gemini and Google AI the questions your buyers ask, and note who gets named. Our free audit does this for you and shows the gaps.'
+      }
+    ]
+  },
+  '/seo-vs-aeo-vs-geo/': {
+    path: '/seo-vs-aeo-vs-geo/',
+    title: 'SEO vs. AEO vs. GEO: What Your Business Actually Needs',
+    description: 'SEO vs. AEO vs. GEO: What Your Business Actually Needs and How We Rank Your Website',
+    kicker: 'Search Strategy · SEO, AEO & GEO Explained',
+    heading: 'SEO vs. AEO vs. GEO: What Your Business Actually Needs',
+    subheading: 'A plain-English breakdown of SEO, AEO, and GEO—and how UDMIDEAS combines all three with in-house web development to rank your website and drive qualified leads.',
+    category: 'blog',
+    canonicalUrl: `${CANONICAL_BASE}/seo-vs-aeo-vs-geo/`,
+    schemaType: 'BlogPosting',
+    keyHighlights: [
+      'SEO Foundation: Speed, crawl health, site architecture, and high-authority links',
+      'AEO Answer Ownership: Direct two-line answers built for snippets, voice search, and AI Overviews',
+      'GEO AI Citations: Entity consistency, reviews, and off-site authority trusted by ChatGPT, Gemini, and Perplexity',
+      'In-House Web Engineering: Technical fixes and schema markup shipped directly without agency bottlenecks'
+    ],
+    features: [
+      { title: 'Technical SEO Health', desc: 'Resolve speed, crawlability, site structure, and weak-page gaps first.' },
+      { title: 'Answer-First Page Rewrites', desc: 'Structure key pages to win featured snippets and AI answer boxes.' },
+      { title: 'Structured Schema Markup', desc: 'FAQ, Service, Organization, and LocalBusiness JSON-LD markup.' },
+      { title: 'Revenue-Focused Tracking', desc: 'Track calls, form enquiries, and consultations instead of vanity traffic.' }
+    ],
+    languages: ['English', 'Arabic', 'Spanish', 'French', 'German', 'Polish'],
+    faq: [
+      {
+        q: 'Is SEO dead because of AI search?',
+        a: 'No. AI tools pull from well-optimised, trusted websites, so SEO remains the foundation. AEO and GEO build on top of it.'
+      },
+      {
+        q: 'Should I choose AEO or GEO first?',
+        a: 'It depends on how your buyers search. Local and quick-answer queries favour AEO. Vendor shortlists and high-ticket decisions favour GEO. We at UDMIDEAS audit your market before recommending a starting point.'
+      },
+      {
+        q: 'How long before I see results from SEO, AEO and GEO?',
+        a: 'Most clients see early gains in snippets and AI mentions within two to three months. Stronger lead growth usually builds over the following three to six months.'
+      }
+    ]
+  },
+  '/get-business-recommended-by-ai/': {
+    path: '/get-business-recommended-by-ai/',
+    title: 'How to Get Business Recommended by AI',
+    description: 'How to Get Your Business Recommended by AI, talk to UDMIDEAS in detail to grow business',
+    kicker: 'AI Search Visibility · ChatGPT, Gemini & Google AI',
+    heading: 'How to Get Your Business Recommended by AI: ChatGPT, Gemini & Google AI',
+    subheading: 'How AI models choose which businesses to name—and UDMIDEAS\'s 5-step entity, AEO, GEO, and technical SEO process to earn AI recommendations.',
+    category: 'blog',
+    canonicalUrl: `${CANONICAL_BASE}/get-business-recommended-by-ai/`,
+    schemaType: 'BlogPosting',
+    keyHighlights: [
+      'Entity & Business Data Alignment: Consistent name, services, location, and profile data across the web',
+      'Answer-First Content: Key pages rebuilt so the first two lines directly answer high-intent buyer questions',
+      'Schema & Structured Data: Organization, Service, FAQ, and LocalBusiness JSON-LD markup',
+      'AI Visibility Tracking: Monthly prompt testing across ChatGPT, Gemini, and Google AI Overviews'
+    ],
+    features: [
+      { title: 'Entity & Directory Consistency', desc: 'Audit and align business name, address, services, and profiles everywhere.' },
+      { title: 'Answer-First AEO Content', desc: 'Direct, expert answers paired with depth, proof, and clear next steps.' },
+      { title: 'Third-Party Proof & Authority', desc: 'Reviews, citations, and trusted mentions that AI models verify.' },
+      { title: 'Prompt & Citation Tracking', desc: 'Measure real AI recommendations across ChatGPT, Gemini, and Google AI.' }
+    ],
+    languages: ['English', 'Arabic', 'Spanish', 'French', 'German', 'Polish'],
+    faq: [
+      {
+        q: 'Can I pay ChatGPT or Gemini to recommend my business?',
+        a: 'No. These tools do not sell recommendations. They surface businesses with strong, verifiable signals, which is why we focus on content, data and authority.'
+      },
+      {
+        q: 'How long does it take to get recommended by AI?',
+        a: 'Most clients see early movement within two to three months. Competitive markets and newer websites can take longer, so we track progress monthly.'
+      },
+      {
+        q: 'Is this different from traditional SEO?',
+        a: 'It builds on SEO but goes further. Rankings help, yet AI also weighs entity data, citations and answer quality. We at UDMIDEAS handle SEO, AEO and GEO together as one strategy.'
+      }
+    ]
+  },
+  '/website-traffic-dropping-geo-aeo/': {
+    path: '/website-traffic-dropping-geo-aeo/',
+    title: 'How We Grow Your Website Traffic with GEO & AEO in 2027',
+    description: 'UDMIDEAS agency Grow Your Website Traffic with GEO & AEO in 2027 with SEO also',
+    kicker: 'GEO, AEO & Technical SEO Growth Strategy',
+    heading: 'Why Your Website Traffic Is Dropping in 2026 (And How We Grow Your Website Traffic with GEO & AEO)',
+    subheading: 'Discover why search traffic is shifting to AI answers in 2026 and how UDMIDEAS combines GEO, AEO, and SEO to grow qualified traffic and leads.',
+    category: 'blog',
+    canonicalUrl: `${CANONICAL_BASE}/website-traffic-dropping-geo-aeo/`,
+    schemaType: 'BlogPosting',
+    keyHighlights: [
+      'Answer-First Content Architecture: Key pages rewritten so AI Overviews and LLMs quote your brand directly',
+      'Schema & Structured Data: FAQ, Organization, Service, and LocalBusiness JSON-LD markup',
+      'Entity & Authority Building: Aligned business details, reviews, expert authorship, and citations across the web',
+      'Revenue-Tied Reporting: Calls, form fills, and booked consultations tracked alongside rankings and AI visibility'
+    ],
+    features: [
+      { title: 'Answer Engine Optimization (AEO)', desc: 'Win direct answers in search results, featured snippets, and voice assistants.' },
+      { title: 'Generative Engine Optimization (GEO)', desc: 'Get your brand cited inside ChatGPT, Gemini, and Perplexity responses.' },
+      { title: 'Technical SEO Clean-Up', desc: 'Fix page speed, crawl issues, schema gaps, and internal linking.' },
+      { title: 'Conversion & Lead Tracking', desc: 'Measure real business enquiries and ROI rather than vanity traffic metrics.' }
+    ],
+    languages: ['English', 'Arabic', 'Spanish', 'French', 'German', 'Polish'],
+    faq: [
+      {
+        q: 'What is the difference between GEO and AEO?',
+        a: 'AEO helps your content win the direct answer in search results and voice assistants. GEO helps AI tools like ChatGPT, Gemini and Perplexity mention and cite your brand. We at UDMIDEAS run both together.'
+      },
+      {
+        q: 'How long does it take to recover lost website traffic?',
+        a: 'Most clients see early movement in visibility within two to three months. Steady traffic and lead growth usually follow over the next three to six months, depending on your market and competition.'
+      },
+      {
+        q: 'Do I still need traditional SEO in 2026?',
+        a: 'Yes. Strong technical SEO, quality content and backlinks are the foundation GEO and AEO build on. We treat all three as one strategy, not separate services.'
+      }
+    ]
+  },
   '/bakersfield-website-development-company/': {
     path: '/bakersfield-website-development-company/',
     title: 'Bakersfield Website Development Company: Your Partner in Digital Success | UDMIDEAS',
