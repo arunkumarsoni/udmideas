@@ -1,6 +1,32 @@
 User-agent: *
 Allow: /
+
+# Block legacy Blogger search, labels, and pagination URLs
 Disallow: /search
 Disallow: /search/
+
+# Block legacy Blogger static pages (except privacy policy redirect)
+Allow: /p/our-privacy-policy.html
+Disallow: /p/
+
+# Block legacy Blogger date-archive posts (2016 to 2026)
+Disallow: /2016/
+Disallow: /2017/
+Disallow: /2018/
+Disallow: /2019/
+Disallow: /2020/
+Disallow: /2021/
+Disallow: /2022/
+Disallow: /2023/
+Disallow: /2024/
+Disallow: /2025/
+Disallow: /2026/
+
+# Block legacy Blogger mobile & internal search query parameters
+Disallow: /*?m=
+Disallow: /*&m=
+Disallow: /*?s=
+Disallow: /*&s=
+Disallow: /*?updated-max=
 
 Sitemap: https://www.udmideasusa.com/sitemap.xml
