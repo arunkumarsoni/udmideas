@@ -72,10 +72,26 @@ function cloudflarePages404AndRedirectsPlugin(): Plugin {
         }
       }
 
-      // 3. Emit explicit HTTP 200 rewrites ONLY for valid whitelisted routes
+      // 3. Preserve explicit redirect & legacy 404 rules from public/_redirects first
+      const publicRedirectsPath = path.resolve(outDir, '..', 'public', '_redirects');
+      const staticRedirectRules: string[] = [];
+      if (fs.existsSync(publicRedirectsPath)) {
+        const rawRules = fs.readFileSync(publicRedirectsPath, 'utf8').split(/\r?\n/);
+        for (const line of rawRules) {
+          const trimmed = line.trim();
+          if (trimmed && !trimmed.startsWith('#')) {
+            staticRedirectRules.push(trimmed);
+          }
+        }
+      }
+
+      // 4. Emit explicit rules: legacy 301s & immediate 404s first, then HTTP 200 rewrites ONLY for valid whitelisted routes
       const lines: string[] = [
         '# Auto-generated at build time by vite.config.ts for Cloudflare Pages',
-        '# Explicit HTTP 200 rewrites ONLY for valid whitelisted routes (no /* catch-all)',
+        '# 1. Legacy Blogger 301 redirects & immediate HTTP 404 rules (from public/_redirects)',
+        ...staticRedirectRules,
+        '',
+        '# 2. Explicit HTTP 200 rewrites ONLY for valid whitelisted routes (no /* catch-all)',
         '/ /index.html 200'
       ];
 

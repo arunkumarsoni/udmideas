@@ -28,17 +28,88 @@ import { findPageMetadata, isLegacyBloggerPath, normalizeSlug } from './data/rou
 
 const STATIC_FILE_REGEX = /\.(xml|txt|png|jpg|jpeg|gif|webp|ico|svg|js|css|json|woff2?|ttf|map)$/i;
 const STRICT_SLUG_REGEX = /^[a-z0-9-]+$/;
+const LEGACY_REDIRECT_EXCLUSION_REGEX =
+  /^(\/search(\/|$)|\/p(\/|$)|\/20(1[6-9]|2[0-6])(\/|$))|\.(html?|xml|txt)\/?$/i;
 
 /**
- * Enforces lowercase + trailing slash (`/`) for all non-root, non-static-file paths.
- * Never adds trailing slashes to `/` or static asset/file URLs (`.xml`, `.txt`, `.png`, `.jpg`, `.svg`, `.js`, `.css`, etc.).
+ * Returns true if the URL query string contains legacy/parameterized search or mobile
+ * parameters (`?s=`, `?m=1`, `?m=0`) that should be `noindex, follow` with a clean canonical.
+ */
+function hasParameterizedQuery(search: string): boolean {
+  if (!search) return false;
+  const params = new URLSearchParams(search);
+  for (const [rawKey, rawVal] of params.entries()) {
+    const key = rawKey.toLowerCase();
+    const val = rawVal.trim();
+    if (key === 's') return true;
+    if (key === 'm' && (val === '1' || val === '0')) return true;
+  }
+  return false;
+}
+
+/**
+ * Returns true for static assets, legacy Blogger URLs (`/search`, `/p/`, `/2016/`–`/2026/`,
+ * `.html`/`.html/`), or explicit `/404` paths that must NEVER trigger a trailing-slash redirect.
+ */
+function isLegacyOrExcludedPath(rawPathname: string): boolean {
+  if (!rawPathname || rawPathname === '/') return false;
+  const cleanPath = rawPathname.split('#')[0].split('?')[0].trim();
+  if (!cleanPath || cleanPath === '/') return false;
+  return (
+    STATIC_FILE_REGEX.test(cleanPath) ||
+    LEGACY_REDIRECT_EXCLUSION_REGEX.test(cleanPath) ||
+    isLegacyBloggerPath(cleanPath)
+  );
+}
+
+/**
+ * Resolves whether a raw pathname matches an explicitly whitelisted active route in the app.
+ */
+function isWhitelistedActiveRoute(rawPathname: string): boolean {
+  if (!rawPathname || rawPathname === '/') return true;
+  if (isLegacyOrExcludedPath(rawPathname)) return false;
+
+  const normalizedFull = normalizeSlug(rawPathname);
+  if (!normalizedFull) return true;
+  if (normalizedFull === 'blog' || normalizedFull === 'case-studies') return true;
+
+  const segments = normalizedFull.split('/');
+
+  if (segments.length === 2 && segments[0] === 'blog') {
+    const slug = segments[1];
+    return STRICT_SLUG_REGEX.test(slug) && BLOG_POSTS.some((b) => normalizeSlug(b.slug) === slug);
+  }
+
+  if (segments.length === 2 && segments[0] === 'case-study') {
+    const slug = segments[1];
+    return (
+      STRICT_SLUG_REGEX.test(slug) &&
+      CASE_STUDIES.some((cs) => normalizeSlug(cs.slug || cs.id) === slug)
+    );
+  }
+
+  if (segments.length === 1 && STRICT_SLUG_REGEX.test(segments[0])) {
+    const slug = segments[0];
+    if (BLOG_POSTS.some((b) => Boolean(b.customUrl) && normalizeSlug(b.customUrl!) === slug)) {
+      return true;
+    }
+    return findPageMetadata(slug) !== null;
+  }
+
+  return false;
+}
+
+/**
+ * Enforces lowercase + trailing slash (`/`) for valid active non-root paths.
+ * Never adds trailing slashes to `/`, static files (`.xml`, `.txt`, etc.),
+ * legacy Blogger paths (`/search`, `/p/`, `/2016/`–`/2026/`, `.html`/`.html/`), or 404 paths.
  */
 function getCanonicalPathname(rawPathname: string): string {
-  if (!rawPathname || rawPathname === '/') return '/';
-  if (STATIC_FILE_REGEX.test(rawPathname)) return rawPathname;
+  const cleanPath = (rawPathname || '/').split('#')[0].split('?')[0].trim();
+  if (!cleanPath || cleanPath === '/') return '/';
+  if (isLegacyOrExcludedPath(cleanPath)) return cleanPath;
 
-  const stripped = rawPathname
-    .trim()
+  const stripped = cleanPath
     .replace(/^\/+|\/+$/g, '')
     .replace(/\/{2,}/g, '/')
     .toLowerCase();
@@ -49,15 +120,20 @@ function getCanonicalPathname(rawPathname: string): string {
 
 /**
  * Synchronizes window.location.pathname to lowercase with a trailing slash
- * via window.history.replaceState (preserving search and hash) without reloading.
+ * ONLY for valid active whitelisted routes via window.history.replaceState (preserving search and hash).
+ * Legacy Blogger URLs, static files, and unmatched 404 routes are left untouched without redirect hops.
  */
 function enforceCanonicalBrowserUrl(): string {
   if (typeof window === 'undefined') return '/';
 
   const rawPathname = window.location.pathname;
+  if (isLegacyOrExcludedPath(rawPathname) || !isWhitelistedActiveRoute(rawPathname)) {
+    return rawPathname;
+  }
+
   const canonicalPath = getCanonicalPathname(rawPathname);
 
-  if (!STATIC_FILE_REGEX.test(rawPathname) && rawPathname !== canonicalPath) {
+  if (rawPathname !== canonicalPath) {
     window.history.replaceState(
       window.history.state,
       '',
@@ -70,6 +146,9 @@ function enforceCanonicalBrowserUrl(): string {
 
 export default function App() {
   const [currentPath, setCurrentPath] = useState<string>(() => enforceCanonicalBrowserUrl());
+  const [currentSearch, setCurrentSearch] = useState<string>(() =>
+    typeof window !== 'undefined' ? window.location.search : ''
+  );
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
 
   // Enforce canonical lowercase + trailing slash URL on initial load and popstate changes
@@ -77,6 +156,7 @@ export default function App() {
     const syncAndNormalizeLocation = () => {
       const canonical = enforceCanonicalBrowserUrl();
       setCurrentPath(canonical);
+      setCurrentSearch(typeof window !== 'undefined' ? window.location.search : '');
     };
 
     syncAndNormalizeLocation();
@@ -94,10 +174,11 @@ export default function App() {
       return;
     }
 
-    if (window.location.pathname !== normalized) {
+    if (window.location.pathname !== normalized || window.location.search) {
       window.history.pushState({}, '', normalized);
     }
     setCurrentPath(normalized);
+    setCurrentSearch('');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -105,11 +186,13 @@ export default function App() {
   const normalizedFullPath = normalizeSlug(currentPath);
   const pathSegments = normalizedFullPath ? normalizedFullPath.split('/') : [];
   const isLegacyOrExplicit404 =
-    normalizedFullPath === '404' || isLegacyBloggerPath(currentPath);
+    normalizedFullPath === '404' ||
+    isLegacyOrExcludedPath(currentPath) ||
+    isLegacyBloggerPath(currentPath);
 
-  const isHome = normalizedFullPath === '';
-  const isBlogListing = normalizedFullPath === 'blog';
-  const isCaseStudiesListing = normalizedFullPath === 'case-studies';
+  const isHome = !isLegacyOrExplicit404 && normalizedFullPath === '';
+  const isBlogListing = !isLegacyOrExplicit404 && normalizedFullPath === 'blog';
+  const isCaseStudiesListing = !isLegacyOrExplicit404 && normalizedFullPath === 'case-studies';
 
   // Strict whitelist check for Blog detail routes: `/blog/:slug/` OR explicit root `customUrl`
   const matchedBlog = (() => {
@@ -157,28 +240,46 @@ export default function App() {
       : null;
 
   const isNotFound =
-    !isCaseStudiesListing &&
-    !matchedCaseStudy &&
-    !matchedBlog &&
-    !isBlogListing &&
-    !isHome &&
-    !matchedStandalonePage;
+    isLegacyOrExplicit404 ||
+    (!isCaseStudiesListing &&
+      !matchedCaseStudy &&
+      !matchedBlog &&
+      !isBlogListing &&
+      !isHome &&
+      !matchedStandalonePage);
 
-  // Automatic Self-Referencing Dynamic Canonical & og:url (excluded on 404)
+  // Automatic Self-Referencing Dynamic Canonical, og:url & robots meta management
   useEffect(() => {
-    const existingCanonical = document.querySelector('link[rel="canonical"]');
-    const existingOgUrl = document.querySelector('meta[property="og:url"]');
+    const allCanonicals = Array.from(document.querySelectorAll('link[rel="canonical"]'));
+    const allOgUrls = Array.from(document.querySelectorAll('meta[property="og:url"]'));
+    const allRobots = Array.from(document.querySelectorAll('meta[name="robots"]'));
 
-    if (isNotFound) {
-      if (existingCanonical) existingCanonical.remove();
-      if (existingOgUrl) existingOgUrl.remove();
+    // Keep at most one <meta name="robots"> tag in <head>
+    const setRobotsMeta = (content: string) => {
+      allRobots.slice(1).forEach((el) => el.remove());
+      let robotsTag = allRobots[0] as HTMLMetaElement | undefined;
+      if (!robotsTag) {
+        robotsTag = document.createElement('meta');
+        robotsTag.setAttribute('name', 'robots');
+        document.head.appendChild(robotsTag);
+      }
+      robotsTag.setAttribute('content', content);
+    };
+
+    // On 404 or any legacy Blogger path: remove canonical & og:url completely and set noindex, nofollow
+    if (isNotFound || isLegacyOrExplicit404) {
+      allCanonicals.forEach((el) => el.remove());
+      allOgUrls.forEach((el) => el.remove());
+      setRobotsMeta('noindex, nofollow');
       return;
     }
 
+    // Active valid route: strip all query params & hashes from canonical and og:url
     const canonicalPath = getCanonicalPathname(currentPath);
     const canonicalUrl = `https://www.udmideasusa.com${canonicalPath}`;
 
-    let canonicalTag = existingCanonical as HTMLLinkElement | null;
+    allCanonicals.slice(1).forEach((el) => el.remove());
+    let canonicalTag = allCanonicals[0] as HTMLLinkElement | undefined;
     if (!canonicalTag) {
       canonicalTag = document.createElement('link');
       canonicalTag.setAttribute('rel', 'canonical');
@@ -186,14 +287,19 @@ export default function App() {
     }
     canonicalTag.setAttribute('href', canonicalUrl);
 
-    let ogUrlTag = existingOgUrl as HTMLMetaElement | null;
+    allOgUrls.slice(1).forEach((el) => el.remove());
+    let ogUrlTag = allOgUrls[0] as HTMLMetaElement | undefined;
     if (!ogUrlTag) {
       ogUrlTag = document.createElement('meta');
       ogUrlTag.setAttribute('property', 'og:url');
       document.head.appendChild(ogUrlTag);
     }
     ogUrlTag.setAttribute('content', canonicalUrl);
-  }, [currentPath, isNotFound]);
+
+    // Parameterized URLs (?s=, ?m=1, ?m=0) get noindex, follow; clean active routes get index, follow
+    const isParameterized = hasParameterizedQuery(currentSearch);
+    setRobotsMeta(isParameterized ? 'noindex, follow' : 'index, follow');
+  }, [currentPath, currentSearch, isNotFound, isLegacyOrExplicit404]);
 
   useEffect(() => {
     if (isHome) {

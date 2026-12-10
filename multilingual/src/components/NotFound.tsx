@@ -48,9 +48,8 @@ export const NotFound: React.FC<NotFoundProps> = ({
       aria-labelledby="not-found-heading"
       className="relative min-h-[82vh] bg-[#0D0E12] text-slate-200 pt-32 pb-24 px-4 sm:px-6 lg:px-8 flex items-center justify-center overflow-hidden"
     >
-      {/* Native React 19 Document Metadata: prevents soft-404 indexing in Search Console */}
+      {/* Native React 19 Document Title (robots noindex, nofollow & canonical removal handled centrally in App.tsx) */}
       <title>404 - Page Not Found | UDMIDEAS</title>
-      <meta name="robots" content="noindex, follow" />
 
       {/* Pure Tailwind Ambient Glows */}
       <div
