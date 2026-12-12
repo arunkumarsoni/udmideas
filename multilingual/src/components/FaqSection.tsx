@@ -49,7 +49,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onOpenContact }) => {
   };
 
   return (
-    <section id="faq" className="pt-16 pb-20 lg:pt-20 lg:pb-24 bg-[#F8FAFC] relative">
+    <section id="faq" className="py-20 lg:py-24 bg-[#F8FAFC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-3xl mb-12 text-left">

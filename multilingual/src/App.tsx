@@ -12,6 +12,7 @@ import { ReviewsSlider } from './components/ReviewsSlider';
 import { SmmServicesSection } from './components/SmmServicesSection';
 import { EmpoweredBySlider } from './components/EmpoweredBySlider';
 import { LatestBlogsSection } from './components/LatestBlogsSection';
+import { MapUsaSection } from './components/MapUsaSection';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
@@ -389,7 +390,16 @@ export default function App() {
             onOpenBlogPage={() => navigateTo('/blog/', true)}
           />
 
-          {/* 8. Frequently Asked Questions Section */}
+          {/* 8. Map USA with Location NYC 10001 */}
+          <MapUsaSection
+            onSelectState={(stateName) => {
+              const slug = '/' + stateName.toLowerCase().replace(/\s+/g, '-') + '/';
+              navigateTo(slug, true);
+            }}
+            onOpenContact={() => setIsContactModalOpen(true)}
+          />
+
+          {/* 9. Frequently Asked Questions Section */}
           <FaqSection onOpenContact={() => setIsContactModalOpen(true)} />
         </main>
       ) : matchedStandalonePage ? (
