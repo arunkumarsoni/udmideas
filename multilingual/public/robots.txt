@@ -6,7 +6,6 @@ Disallow: /search
 Disallow: /search/
 
 # Block legacy Blogger static pages (except privacy policy redirect)
-Allow: /p/our-privacy-policy.html
 Disallow: /p/
 
 # Block legacy Blogger date-archive posts (2016 to 2026)
