@@ -263,7 +263,7 @@ export const AboutUsServicesContent: React.FC = () => {
           {principles.map((item, idx) => (
             <div
               key={idx}
-              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-xs font-mono text-emerald-700 font-bold">
                 PRINCIPLE 0{idx + 1}
@@ -304,7 +304,7 @@ export const AboutUsServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {sevenServices.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -343,7 +343,7 @@ export const AboutUsServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {platforms.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.platform}
                   </td>
@@ -415,7 +415,7 @@ export const AboutUsServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {searchDisciplines.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.discipline}
                   </td>
@@ -439,7 +439,7 @@ export const AboutUsServicesContent: React.FC = () => {
       {/* Social Media Marketing and PPC + All Solutions Under One Roof */}
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="p-6 sm:p-8 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
-          <div className="flex items-center gap-2 text-purple-700 font-mono text-xs font-bold uppercase tracking-wider">
+          <div className="flex items-center gap-2 text-indigo-700 font-mono text-xs font-bold uppercase tracking-wider">
             <Share2 className="w-4 h-4" />
             <span>Demand & Paid Acquisition</span>
           </div>
@@ -468,7 +468,7 @@ export const AboutUsServicesContent: React.FC = () => {
           </p>
         </div>
 
-        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-4">
+        <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-4">
           <div className="flex items-center gap-2 text-[#1D4ED8] font-mono text-xs font-bold uppercase tracking-wider">
             <ShieldCheck className="w-4 h-4" />
             <span>Single Accountable Partner</span>
@@ -520,7 +520,7 @@ export const AboutUsServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {regions.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.region}
                   </td>
@@ -570,7 +570,7 @@ export const AboutUsServicesContent: React.FC = () => {
       {/* Why Clients Choose UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-2">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Award className="w-4 h-4" />
             <span>Proven Track Record</span>
           </div>
@@ -614,14 +614,14 @@ export const AboutUsServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -636,7 +636,7 @@ export const AboutUsServicesContent: React.FC = () => {
       </section>
 
       {/* Let's Talk */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />
@@ -670,7 +670,7 @@ export const AboutUsServicesContent: React.FC = () => {
                 info@udmideasusa.com
               </a>
             </div>
-            <div className="text-xs text-[#64748B]">
+            <div className="text-xs text-[#475569]">
               UDMIDEAS – Custom Code, React JS, WordPress, Laravel, CodeIgniter, Magento, SEO, AEO, GEO, SMM & PPC.
             </div>
           </div>

@@ -396,7 +396,7 @@ export const UruguayServicesContent: React.FC = () => {
           <p>
             We help Uruguayan businesses build professional websites, improve Google search rankings, attract potential customers, and expand their digital presence through customized digital marketing strategies.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             Whether you operate a startup, local business, professional service company, retail brand, tourism business, or eCommerce store, UDMIDEAS offers complete digital solutions to connect your brand with Spanish-speaking customers across Uruguay.
           </p>
         </div>
@@ -480,7 +480,7 @@ export const UruguayServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {uruguayStats.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-medium text-[#0F172A]">
                     {row.metric}
                   </td>
@@ -512,7 +512,7 @@ export const UruguayServicesContent: React.FC = () => {
           <p>
             These figures demonstrate the importance of having a professional website and a strong digital marketing strategy.
           </p>
-          <p className="text-xs text-[#64748B] italic">
+          <p className="text-xs text-[#475569] italic">
             Note: Mobile connections can exceed the population because individuals may have multiple connections. Social media user identities do not necessarily represent unique individuals. (DataReportal – Global Digital Insights)
           </p>
         </div>
@@ -544,7 +544,7 @@ export const UruguayServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {departments.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.department}
                   </td>
@@ -560,7 +560,7 @@ export const UruguayServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           Geographic reference: Uruguay's 19-department administrative division. Locations listed are examples of important cities and commercial areas, not an exhaustive list. (www5.ine.gub.uy)
         </p>
 
@@ -656,7 +656,7 @@ export const UruguayServicesContent: React.FC = () => {
       {/* Spanish eCommerce SEO & Digital Marketing Solutions */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-3">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <ShoppingCart className="w-4 h-4" />
             <span>Online Store Growth</span>
           </div>
@@ -674,7 +674,7 @@ export const UruguayServicesContent: React.FC = () => {
               key={idx}
               className="p-3.5 rounded-xl bg-white border border-[#E2E8F0] flex items-start gap-2.5 text-xs sm:text-sm text-[#0F172A]"
             >
-              <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
               <span>{item}</span>
             </div>
           ))}
@@ -702,7 +702,7 @@ export const UruguayServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
             <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A]">
-              <div className="w-8 h-8 rounded-lg bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-700 shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-700 shrink-0">
                 <Share2 className="w-4 h-4" />
               </div>
               <span>Social Media Marketing (SMM)</span>
@@ -710,7 +710,7 @@ export const UruguayServicesContent: React.FC = () => {
             <ul className="space-y-2">
               {smmItems.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-[#475569]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -765,7 +765,7 @@ export const UruguayServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {pricingRows.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -810,7 +810,7 @@ export const UruguayServicesContent: React.FC = () => {
           {growthSteps.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-xs font-mono text-emerald-700 font-bold">
                 0{idx + 1}
@@ -833,7 +833,7 @@ export const UruguayServicesContent: React.FC = () => {
       {/* Benefits of Choosing UDMIDEAS & Why Choose UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-2">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Award className="w-4 h-4" />
             <span>Partner Advantages</span>
           </div>
@@ -859,7 +859,7 @@ export const UruguayServicesContent: React.FC = () => {
           ))}
         </div>
 
-        <div className="p-6 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-4">
+        <div className="p-6 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-4">
           <h3 className="text-lg sm:text-xl font-bold text-[#0F172A]">
             Why Choose UDMIDEAS as Your Uruguay Digital Marketing Company?
           </h3>
@@ -908,14 +908,14 @@ export const UruguayServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -930,7 +930,7 @@ export const UruguayServicesContent: React.FC = () => {
       </section>
 
       {/* Grow Your Business in Uruguay with UDMIDEAS */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />
@@ -967,7 +967,7 @@ export const UruguayServicesContent: React.FC = () => {
                 info@udmideasusa.com
               </a>
             </div>
-            <div className="text-xs text-[#64748B]">
+            <div className="text-xs text-[#475569]">
               UDMIDEAS – Spanish Website Design, Development, SEO & Digital Marketing Solutions for Businesses in Uruguay.
             </div>
           </div>

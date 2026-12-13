@@ -123,9 +123,9 @@ export const EcuadorServicesContent: React.FC = () => {
   ];
 
   const trafficShares = [
-    { channel: 'Organic search (SEO)', share: '53%', color: 'text-emerald-700', bar: 'w-[53%]' },
+    { channel: 'Organic search (SEO)', share: '53%', color: 'text-emerald-400', bar: 'w-[53%]' },
     { channel: 'Paid search (PPC)', share: '15%', color: 'text-[#1D4ED8]', bar: 'w-[15%]' },
-    { channel: 'Organic social (SMM)', share: '5%', color: 'text-purple-700', bar: 'w-[5%]' }
+    { channel: 'Organic social (SMM)', share: '5%', color: 'text-indigo-400', bar: 'w-[5%]' }
   ];
 
   const regions = [
@@ -178,7 +178,7 @@ export const EcuadorServicesContent: React.FC = () => {
             <p>
               Ecuador multilingual web design development SEO digital marketing services from UDMIDEAS help Ecuadorian businesses rank higher in Spanish and English, then turn those visitors into customers. Whether you run a clinic in Quito, a shipping company in Guayaquil or a hotel in Cuenca, your next customer searches Google first. We design the website, optimize it and promote it, all with one accountable team.
             </p>
-            <p className="text-[#64748B]">
+            <p className="text-[#475569]">
               In this guide you will see what we offer, how SEO, SMM and PPC compare, and how to pick the right mix for your budget.
             </p>
           </div>
@@ -209,19 +209,19 @@ export const EcuadorServicesContent: React.FC = () => {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-emerald-700 font-mono">15.6M</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Internet Users (84.2% of Pop.)</div>
+            <div className="text-[11px] text-[#475569] mt-1">Internet Users (84.2% of Pop.)</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-[#1D4ED8] font-mono">17.2M</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Social Media User Identities</div>
+            <div className="text-[11px] text-[#475569] mt-1">Social Media User Identities</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-purple-700 font-mono">12.4M</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Facebook Active Users</div>
+            <div className="text-2xl font-extrabold text-indigo-700 font-mono">12.4M</div>
+            <div className="text-[11px] text-[#475569] mt-1">Facebook Active Users</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-amber-700 font-mono">76%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Prefer Products in Native Language</div>
+            <div className="text-2xl font-extrabold text-[#B45309] font-mono">76%</div>
+            <div className="text-[11px] text-[#475569] mt-1">Prefer Products in Native Language</div>
           </div>
         </div>
       </section>
@@ -248,13 +248,13 @@ export const EcuadorServicesContent: React.FC = () => {
                 <th className="py-3.5 px-4 sm:px-6">Service</th>
                 <th className="py-3.5 px-4 sm:px-6 text-[#1D4ED8]">Main Goal</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">Time to Results</th>
-                <th className="py-3.5 px-4 sm:px-6 text-purple-700">Cost Pattern</th>
+                <th className="py-3.5 px-4 sm:px-6 text-indigo-700">Cost Pattern</th>
                 <th className="py-3.5 px-4 sm:px-6">Best For</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {comparisonServices.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -264,7 +264,7 @@ export const EcuadorServicesContent: React.FC = () => {
                   <td className="py-3.5 px-4 sm:px-6 font-mono text-emerald-700 text-xs whitespace-nowrap">
                     {row.time}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-purple-700 text-xs whitespace-nowrap">
+                  <td className="py-3.5 px-4 sm:px-6 text-indigo-700 text-xs whitespace-nowrap">
                     {row.cost}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
@@ -291,7 +291,7 @@ export const EcuadorServicesContent: React.FC = () => {
               Ecuador's online market is large enough that guessing no longer works. According to <strong className="text-[#0F172A] font-semibold">DataReportal's Digital 2027 report</strong>, the country had <strong className="text-emerald-700 font-semibold">15.6 million internet users</strong> at the end of 2026, which is <strong className="text-[#0F172A] font-semibold">84.2% of the population</strong>. It also counted <strong className="text-[#1D4ED8] font-semibold">17.2 million social media user identities</strong> and <strong className="text-[#1D4ED8] font-semibold">12.4 million Facebook users</strong> in late 2026.
             </p>
             <p>
-              Language decides who buys. A <strong className="text-[#0F172A] font-semibold">CSA Research survey</strong> of 8,709 consumers in 29 countries found that <strong className="text-emerald-700 font-semibold">76% prefer products with information in their own language</strong>, and <strong className="text-rose-700 font-semibold">40% will not buy from sites in other languages</strong>.
+              Language decides who buys. A <strong className="text-[#0F172A] font-semibold">CSA Research survey</strong> of 8,709 consumers in 29 countries found that <strong className="text-emerald-700 font-semibold">76% prefer products with information in their own language</strong>, and <strong className="text-rose-400 font-semibold">40% will not buy from sites in other languages</strong>.
             </p>
           </div>
         </div>
@@ -302,7 +302,7 @@ export const EcuadorServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A] mb-2">
@@ -342,13 +342,13 @@ export const EcuadorServicesContent: React.FC = () => {
           {industries.map((ind, idx) => (
             <div
               key={idx}
-              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all space-y-2"
+              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all space-y-2"
             >
               <div className="flex items-center gap-2 text-sm font-bold text-[#0F172A]">
                 <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
                 <span>{ind.name}</span>
               </div>
-              <p className="text-xs text-[#64748B] pl-6 leading-relaxed">
+              <p className="text-xs text-[#475569] pl-6 leading-relaxed">
                 {ind.desc}
               </p>
             </div>
@@ -357,7 +357,7 @@ export const EcuadorServicesContent: React.FC = () => {
       </section>
 
       {/* 5. Hire Arun, Spanish SEO Expert with 15+ Years of Experience */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 shadow-sm space-y-6">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 shadow-sm space-y-6">
         <div className="max-w-3xl">
           <div className="text-xs font-mono font-bold text-[#1D4ED8] uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <ShieldCheck className="w-4 h-4 text-[#1D4ED8]" />
@@ -373,7 +373,7 @@ export const EcuadorServicesContent: React.FC = () => {
 
         {/* 6 Months Diagnostic */}
         <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-amber-200 space-y-4">
-          <div className="flex items-center gap-2 text-amber-700 font-bold text-sm">
+          <div className="flex items-center gap-2 text-[#B45309] font-bold text-sm">
             <AlertTriangle className="w-4 h-4 shrink-0" />
             <span>Example: Six Months of SEO and No Results</span>
           </div>
@@ -382,27 +382,27 @@ export const EcuadorServicesContent: React.FC = () => {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
             <div className="p-2.5 rounded-lg bg-white border border-[#E2E8F0] text-xs text-[#475569] flex items-start gap-2">
-              <span className="text-rose-700 font-bold">1.</span>
+              <span className="text-rose-400 font-bold">1.</span>
               <span>Keywords targeted in English while customers search in Spanish</span>
             </div>
             <div className="p-2.5 rounded-lg bg-white border border-[#E2E8F0] text-xs text-[#475569] flex items-start gap-2">
-              <span className="text-rose-700 font-bold">2.</span>
+              <span className="text-rose-400 font-bold">2.</span>
               <span>No hreflang tags, so Google mixes up language versions</span>
             </div>
             <div className="p-2.5 rounded-lg bg-white border border-[#E2E8F0] text-xs text-[#475569] flex items-start gap-2">
-              <span className="text-rose-700 font-bold">3.</span>
+              <span className="text-rose-400 font-bold">3.</span>
               <span>Thin, translated content with no local intent</span>
             </div>
             <div className="p-2.5 rounded-lg bg-white border border-[#E2E8F0] text-xs text-[#475569] flex items-start gap-2">
-              <span className="text-rose-700 font-bold">4.</span>
+              <span className="text-rose-400 font-bold">4.</span>
               <span>Slow, template-based pages that fail Core Web Vitals</span>
             </div>
             <div className="p-2.5 rounded-lg bg-white border border-[#E2E8F0] text-xs text-[#475569] flex items-start gap-2 sm:col-span-2">
-              <span className="text-rose-700 font-bold">5.</span>
+              <span className="text-rose-400 font-bold">5.</span>
               <span>No Google Business Profile or local citations across Ecuadorian cities</span>
             </div>
           </div>
-          <p className="text-xs text-[#64748B] pt-1">
+          <p className="text-xs text-[#475569] pt-1">
             We fix these in order, then track rankings and leads monthly. If this sounds familiar, contact UDMIDEAS today and we will show you exactly what is holding your site back.
           </p>
         </div>
@@ -411,7 +411,7 @@ export const EcuadorServicesContent: React.FC = () => {
       {/* 6. Improve Your Ranking with AEO and GEO */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Next-Generation Search
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -420,7 +420,7 @@ export const EcuadorServicesContent: React.FC = () => {
           <p className="mt-2 text-sm text-[#475569] leading-relaxed">
             Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) make your business the source that Google AI Overviews, ChatGPT and Perplexity quote.
           </p>
-          <div className="p-4 rounded-xl bg-purple-50 border border-purple-200 text-xs text-purple-700 mt-2">
+          <div className="p-4 rounded-xl bg-indigo-50 border border-indigo-200 text-xs text-indigo-700 mt-2">
             <strong>Critical Market Insight:</strong> A Pew Research Center study found users clicked a traditional result in <strong className="text-[#0F172A]">8% of searches with an AI summary</strong>, versus <strong className="text-[#0F172A]">15% without one</strong>. If you are not in the AI summary, you lose nearly half your potential clicks.
           </div>
         </div>
@@ -431,7 +431,7 @@ export const EcuadorServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>Direct-Answer Paragraphs</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               Structured 40-to-60 word answer blocks placed directly under question-style H2/H3 headings.
             </p>
           </div>
@@ -441,7 +441,7 @@ export const EcuadorServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>Comprehensive JSON-LD Schema</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               FAQ, Organization, LocalBusiness, and Person schema connecting your business entities for AI models.
             </p>
           </div>
@@ -451,7 +451,7 @@ export const EcuadorServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>Consistent Multi-Directory NAP</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               Identical name, address, phone number, and service data across directories and your Google Business Profile.
             </p>
           </div>
@@ -461,7 +461,7 @@ export const EcuadorServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>Expert Author E-E-A-T Architecture</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               Verified author profiles, verifiable credentials, and industry citations that establish domain trust.
             </p>
           </div>
@@ -530,7 +530,7 @@ export const EcuadorServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {regions.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.country}
                   </td>
@@ -569,14 +569,14 @@ export const EcuadorServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -591,7 +591,7 @@ export const EcuadorServicesContent: React.FC = () => {
       </section>
 
       {/* 10. Get Your Free Audit Today (Final CTA) */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-4 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-4 shadow-sm">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
           Get Your Free Audit Today
         </h2>

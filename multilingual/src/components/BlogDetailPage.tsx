@@ -304,14 +304,19 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation Breadcrumb */}
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-[#E2E8F0] text-xs">
-          <button
-            type="button"
-            onClick={onBack}
+          <a
+            href="/blog/"
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                e.preventDefault();
+                onBack();
+              }
+            }}
             className="inline-flex items-center gap-2 text-[#475569] hover:text-[#0F172A] hover:border-[#1D4ED8]/40 transition-all py-1.5 px-3 rounded-lg bg-white border border-[#E2E8F0] shadow-xs cursor-pointer font-medium"
           >
             <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Back to All Blogs</span>
-          </button>
+          </a>
 
           <div className="flex items-center gap-2 text-[#64748B] flex-wrap">
             <a href="/" target="_blank" rel="noopener noreferrer" className="hover:text-[#1D4ED8] transition-colors">Home</a>
@@ -1028,11 +1033,15 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {relatedBlogs.map((rel) => (
-              <div
+              <a
                 key={rel.id}
-                onClick={() => {
-                  onSelectBlog(rel);
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                href={rel.customUrl || `/blog/${rel.slug}/`}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                    e.preventDefault();
+                    onSelectBlog(rel);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }
                 }}
                 className="p-5 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col justify-between"
               >
@@ -1051,7 +1060,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                   <span>Read Article</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" />
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </div>

@@ -255,7 +255,7 @@ export const ChileServicesContent: React.FC = () => {
             <p>
               The opportunity is large. Chile has <strong className="text-[#0F172A] font-semibold">18.8 million internet users</strong>, representing a <strong className="text-emerald-700 font-semibold">94.5% penetration rate</strong> (DataReportal, October 2025), and <strong className="text-[#0F172A] font-semibold">91.9% of them use search engines every month</strong> (Statista, Q2 2025). If your site does not rank in Spanish, those buyers never see you.
             </p>
-            <p className="text-[#64748B]">
+            <p className="text-[#475569]">
               This guide shows what we provide, how SEO, SMM and PPC differ, and how to start getting results.
             </p>
           </div>
@@ -265,19 +265,19 @@ export const ChileServicesContent: React.FC = () => {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-emerald-700 font-mono">18.8M</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Internet Users (94.5% Penetration)</div>
+            <div className="text-[11px] text-[#475569] mt-1">Internet Users (94.5% Penetration)</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-[#1D4ED8] font-mono">91.9%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Monthly Search Engine Usage</div>
+            <div className="text-[11px] text-[#475569] mt-1">Monthly Search Engine Usage</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-purple-700 font-mono">95.3%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Mobile Internet Connections</div>
+            <div className="text-2xl font-extrabold text-indigo-700 font-mono">95.3%</div>
+            <div className="text-[11px] text-[#475569] mt-1">Mobile Internet Connections</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-amber-700 font-mono">US$10B+</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Chilean eCommerce Volume</div>
+            <div className="text-2xl font-extrabold text-[#B45309] font-mono">US$10B+</div>
+            <div className="text-[11px] text-[#475569] mt-1">Chilean eCommerce Volume</div>
           </div>
         </div>
       </section>
@@ -303,7 +303,7 @@ export const ChileServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A] mb-2">
@@ -332,7 +332,7 @@ export const ChileServicesContent: React.FC = () => {
             SEO vs SMM vs PPC: Which Service Fits Your Chile Business?
           </h2>
           <p className="mt-2 text-sm text-[#475569] leading-relaxed">
-            SEO builds lasting organic traffic, SMM builds audience and trust, and PPC buys immediate clicks. BrightEdge research found <strong className="text-emerald-700 font-semibold">organic search drives 53% of trackable website traffic</strong>, paid search <strong className="text-[#1D4ED8] font-semibold">15%</strong> and organic social <strong className="text-purple-700 font-semibold">5%</strong>.
+            SEO builds lasting organic traffic, SMM builds audience and trust, and PPC buys immediate clicks. BrightEdge research found <strong className="text-emerald-700 font-semibold">organic search drives 53% of trackable website traffic</strong>, paid search <strong className="text-[#1D4ED8] font-semibold">15%</strong> and organic social <strong className="text-indigo-700 font-semibold">5%</strong>.
           </p>
         </div>
 
@@ -343,13 +343,13 @@ export const ChileServicesContent: React.FC = () => {
               <tr>
                 <th className="py-3.5 px-4 sm:px-6">Factor</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">SEO</th>
-                <th className="py-3.5 px-4 sm:px-6 text-purple-700">SMM</th>
+                <th className="py-3.5 px-4 sm:px-6 text-indigo-700">SMM</th>
                 <th className="py-3.5 px-4 sm:px-6 text-[#1D4ED8]">PPC</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {comparisonTable.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.factor}
                   </td>
@@ -376,7 +376,7 @@ export const ChileServicesContent: React.FC = () => {
       {/* 4. Why Chile Business Owners Hire UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Proven Competitive Edge
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -393,7 +393,7 @@ export const ChileServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A] mb-2">
@@ -434,13 +434,13 @@ export const ChileServicesContent: React.FC = () => {
           {industries.map((ind, idx) => (
             <div
               key={idx}
-              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all space-y-2"
+              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all space-y-2"
             >
               <div className="flex items-center gap-2 text-sm font-bold text-[#0F172A]">
                 <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
                 <span>{ind.name}</span>
               </div>
-              <p className="text-xs text-[#64748B] pl-6 leading-relaxed">
+              <p className="text-xs text-[#475569] pl-6 leading-relaxed">
                 {ind.desc}
               </p>
             </div>
@@ -449,7 +449,7 @@ export const ChileServicesContent: React.FC = () => {
       </section>
 
       {/* 6. Spanish Website SEO (SEO en Español) */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-3xl">
           <div className="text-xs font-mono font-bold text-[#1D4ED8] uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <Search className="w-4 h-4 text-[#1D4ED8]" />
@@ -481,7 +481,7 @@ export const ChileServicesContent: React.FC = () => {
           </div>
 
           <div className="p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
-            <div className="text-xs font-mono text-purple-700 font-semibold uppercase">Geographic Trust</div>
+            <div className="text-xs font-mono text-indigo-700 font-semibold uppercase">Geographic Trust</div>
             <div className="font-bold text-[#0F172A] text-sm">Local Chilean SEO</div>
             <p className="text-xs text-[#475569] leading-relaxed">
               Google Business Profile optimization, local citations, and regional landing pages across Santiago, Valparaíso, and Biobío.
@@ -504,10 +504,10 @@ export const ChileServicesContent: React.FC = () => {
       </section>
 
       {/* 7. Six Months of SEO and No Results? */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-amber-50/70 via-white to-[#F8FAFC] border border-amber-200 space-y-6">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-amber-50/80 via-white to-[#F8FAFC] border border-amber-200 space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-amber-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
-            <AlertTriangle className="w-4 h-4 text-amber-700" />
+          <div className="text-xs font-mono font-bold text-[#B45309] uppercase tracking-wider mb-1 flex items-center gap-1.5">
+            <AlertTriangle className="w-4 h-4 text-[#B45309]" />
             Performance Recovery Diagnostic
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -557,7 +557,7 @@ export const ChileServicesContent: React.FC = () => {
           <p className="mt-2 text-sm text-[#475569] leading-relaxed">
             <strong className="text-[#0F172A]">AEO (Answer Engine Optimization)</strong> structures your content so search engines can quote it as a direct answer. <strong className="text-[#0F172A]">GEO (Generative Engine Optimization)</strong> makes your brand easier for AI tools such as ChatGPT, Gemini and Perplexity to cite.
           </p>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We improve both with FAQ schema, clear definitions, entity-rich copy and consistent business details across the web.
           </p>
         </div>
@@ -574,7 +574,7 @@ export const ChileServicesContent: React.FC = () => {
           </div>
 
           <div className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2">
-            <div className="flex items-center gap-2 text-purple-700 font-bold text-sm">
+            <div className="flex items-center gap-2 text-indigo-700 font-bold text-sm">
               <Sparkles className="w-4 h-4" />
               <span>GEO (Generative Engine Optimization)</span>
             </div>
@@ -597,7 +597,7 @@ export const ChileServicesContent: React.FC = () => {
           <p className="mt-2 text-sm text-[#475569] leading-relaxed">
             Demand is still rising. The Santiago Chamber of Commerce expects online sales to approach <strong className="text-[#0F172A] font-semibold">US$10.5 billion by the end of 2026</strong>, and organic search remains the largest traffic channel at 53% of trackable visits. Businesses that start SEO now can hold strong rankings when 2027 demand arrives.
           </p>
-          <p className="text-xs text-[#64748B] italic">
+          <p className="text-xs text-[#475569] italic">
             Here is the typical roadmap we follow (a planning guide, not a guaranteed result):
           </p>
         </div>
@@ -614,7 +614,7 @@ export const ChileServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {roadmap.map((step, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold font-mono text-[#0F172A] whitespace-nowrap">
                     {step.period}
                   </td>
@@ -657,7 +657,7 @@ export const ChileServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {regions.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.region}
                   </td>
@@ -675,7 +675,7 @@ export const ChileServicesContent: React.FC = () => {
       </section>
 
       {/* 11. Hire Arun, Your Spanish SEO Expert Near You */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 shadow-sm space-y-6">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 shadow-sm space-y-6">
         <div className="max-w-3xl">
           <div className="text-xs font-mono font-bold text-[#1D4ED8] uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <ShieldCheck className="w-4 h-4 text-[#1D4ED8]" />
@@ -739,14 +739,14 @@ export const ChileServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -761,7 +761,7 @@ export const ChileServicesContent: React.FC = () => {
       </section>
 
       {/* 13. Final Contact Action Banner */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-4 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-4 shadow-sm">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
           Book Your Free Multilingual SEO Audit for Chile
         </h2>

@@ -391,7 +391,7 @@ export const TexasServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {pricingPackages.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.pkg}
                   </td>
@@ -431,7 +431,7 @@ export const TexasServicesContent: React.FC = () => {
           {multilingualLanguages.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-1.5 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-1.5 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-sm sm:text-base font-bold text-emerald-700 font-mono">
                 {item.lang}
@@ -479,7 +479,7 @@ export const TexasServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {searchVisibilityRows.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -503,7 +503,7 @@ export const TexasServicesContent: React.FC = () => {
       {/* Multilingual SMM & PPC Advertising Services */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-2">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Megaphone className="w-4 h-4" />
             <span>Paid &amp; Social Acquisition</span>
           </div>
@@ -518,20 +518,20 @@ export const TexasServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 sm:p-8 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
             <div className="flex items-center gap-2 font-bold text-lg text-[#0F172A]">
-              <Share2 className="w-5 h-5 text-purple-700 shrink-0" />
+              <Share2 className="w-5 h-5 text-indigo-700 shrink-0" />
               <h3>Social Media Marketing (SMM)</h3>
             </div>
             <ul className="space-y-2.5 text-xs sm:text-sm text-[#0F172A]">
               {smmPoints.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-4">
+          <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-4">
             <div className="flex items-center gap-2 font-bold text-lg text-[#0F172A]">
               <TrendingUp className="w-5 h-5 text-[#1D4ED8] shrink-0" />
               <h3>Pay-Per-Click (PPC) Advertising</h3>
@@ -571,7 +571,7 @@ export const TexasServicesContent: React.FC = () => {
           {texasIndustries.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-1.5 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-1.5 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-sm sm:text-base font-bold text-[#0F172A]">
                 {item.industry}
@@ -610,7 +610,7 @@ export const TexasServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {texasRegions.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.region}
                   </td>
@@ -656,7 +656,7 @@ export const TexasServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {texasStats.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold text-[#0F172A]">
                     {row.indicator}
                   </td>
@@ -699,7 +699,7 @@ export const TexasServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {futureTrends.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.trend}
                   </td>
@@ -716,7 +716,7 @@ export const TexasServicesContent: React.FC = () => {
           <p>
             Between 2027 and 2030, Texas businesses should consider combining SEO, AEO, GEO, SMM, PPC, video creation and multilingual website development. Businesses that build a strong digital foundation can prepare for changing customer discovery and purchasing behaviour.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             These are strategic opportunities, not guaranteed growth forecasts.
           </p>
         </div>
@@ -744,14 +744,14 @@ export const TexasServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -766,7 +766,7 @@ export const TexasServicesContent: React.FC = () => {
       </section>
 
       {/* Grow Your Texas Business with UDMIDEAS */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />
@@ -809,7 +809,7 @@ export const TexasServicesContent: React.FC = () => {
                 info@udmideasusa.com
               </a>
             </div>
-            <div className="text-xs text-[#64748B]">
+            <div className="text-xs text-[#475569]">
               UDMIDEAS – Your Website Development &amp; Multilingual Digital Marketing Partner in Texas, USA.
             </div>
           </div>

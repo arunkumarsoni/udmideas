@@ -21,7 +21,7 @@ export const RegionalDetailModal: React.FC<RegionalDetailModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0F172A]/75 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-white/80 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="regional-modal-title"
@@ -29,7 +29,7 @@ export const RegionalDetailModal: React.FC<RegionalDetailModalProps> = ({
       <div className="relative bg-white border border-[#E2E8F0] rounded-2xl max-w-xl w-full p-6 sm:p-8 max-h-[90vh] overflow-y-auto shadow-2xl text-left">
         <button
           onClick={onClose}
-          className="absolute top-5 right-5 text-[#64748B] hover:text-[#0F172A] p-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] transition-colors cursor-pointer"
+          className="absolute top-5 right-5 text-[#475569] hover:text-[#0F172A] p-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] transition-colors cursor-pointer"
           aria-label="Close dialog"
         >
           <X className="w-5 h-5" />
@@ -67,7 +67,7 @@ export const RegionalDetailModal: React.FC<RegionalDetailModalProps> = ({
             <ul className="space-y-1.5 text-xs text-[#475569]">
               {baseMarketInfo.topServices.map((svc, sIdx) => (
                 <li key={sIdx} className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
                   <span>{svc}</span>
                 </li>
               ))}

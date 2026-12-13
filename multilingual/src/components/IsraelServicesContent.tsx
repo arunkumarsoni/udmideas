@@ -228,7 +228,7 @@ export const IsraelServicesContent: React.FC = () => {
           <p>
             We specialize in developing websites for Hebrew-language businesses, optimizing Hebrew websites for search engines, and creating digital marketing strategies that help businesses reach their target audiences across Israel.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             Whether you operate a local business, professional service company, online store, or growing enterprise, UDMIDEAS offers customized digital solutions to improve your online visibility, generate qualified leads, and increase business opportunities.
           </p>
         </div>
@@ -312,7 +312,7 @@ export const IsraelServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {israelStats.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-medium text-[#0F172A]">
                     {row.metric}
                   </td>
@@ -326,13 +326,13 @@ export const IsraelServicesContent: React.FC = () => {
         </div>
 
         <div className="max-w-4xl space-y-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
-          <p className="text-[#64748B] font-mono text-xs">
+          <p className="text-[#475569] font-mono text-xs">
             Source: DataReportal, Digital 2026 Israel.
           </p>
           <p>
             These figures demonstrate the importance of having a strong digital presence. Businesses that invest in Hebrew website development, SEO, and social media marketing can build better opportunities to connect with online audiences.
           </p>
-          <p className="text-xs text-[#64748B] italic">
+          <p className="text-xs text-[#475569] italic">
             Note: Social media user identities and mobile connections are not necessarily equivalent to unique individual users.
           </p>
         </div>
@@ -372,7 +372,7 @@ export const IsraelServicesContent: React.FC = () => {
           <p>
             Our development approach focuses on clean coding, responsive layouts, website speed, security, and scalable website structures.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             We also build websites with SEO-friendly URLs, structured headings, metadata, schema markup, and search engine accessibility in mind.
           </p>
         </div>
@@ -412,7 +412,7 @@ export const IsraelServicesContent: React.FC = () => {
           <p>
             We also provide eCommerce SEO for Hebrew online stores, helping businesses optimize product pages, category pages, product descriptions, and website navigation.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             Our goal is to improve organic search visibility and attract visitors who are actively searching for your products and services.
           </p>
         </div>
@@ -421,7 +421,7 @@ export const IsraelServicesContent: React.FC = () => {
       {/* 5. Hebrew eCommerce SEO & Digital Marketing Solutions */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-3">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <ShoppingCart className="w-4 h-4" />
             <span>Section 05 · Online Retail Growth</span>
           </div>
@@ -439,7 +439,7 @@ export const IsraelServicesContent: React.FC = () => {
               key={idx}
               className="p-3.5 rounded-xl bg-white border border-[#E2E8F0] flex items-start gap-2.5 text-xs sm:text-sm text-[#0F172A]"
             >
-              <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
               <span>{item}</span>
             </div>
           ))}
@@ -467,7 +467,7 @@ export const IsraelServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
             <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A]">
-              <div className="w-8 h-8 rounded-lg bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-700 shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-700 shrink-0">
                 <Share2 className="w-4 h-4" />
               </div>
               <span>Social Media Marketing (SMM)</span>
@@ -475,7 +475,7 @@ export const IsraelServicesContent: React.FC = () => {
             <ul className="space-y-2">
               {smmItems.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-[#475569]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -530,7 +530,7 @@ export const IsraelServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {pricingRows.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -575,7 +575,7 @@ export const IsraelServicesContent: React.FC = () => {
           {growthStages.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-xs font-mono text-emerald-700 font-bold">
                 0{idx + 1}
@@ -594,7 +594,7 @@ export const IsraelServicesContent: React.FC = () => {
       {/* 9. Benefits of Choosing UDMIDEAS & 10. Why Choose UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-2">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Award className="w-4 h-4" />
             <span>Section 09 & 10 · Why Partner With UDMIDEAS</span>
           </div>
@@ -623,7 +623,7 @@ export const IsraelServicesContent: React.FC = () => {
           ))}
         </div>
 
-        <div className="p-6 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-3">
+        <div className="p-6 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-3">
           <h3 className="text-lg sm:text-xl font-bold text-[#0F172A]">
             Why UDMIDEAS Works for the Israeli Market
           </h3>
@@ -637,7 +637,7 @@ export const IsraelServicesContent: React.FC = () => {
       </section>
 
       {/* 11. Grow Your Business in Israel with UDMIDEAS */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />
@@ -689,7 +689,7 @@ export const IsraelServicesContent: React.FC = () => {
                 info@udmideasusa.com
               </a>
             </div>
-            <div className="text-xs text-[#64748B]">
+            <div className="text-xs text-[#475569]">
               UDMIDEAS – Hebrew Website Development, SEO & Digital Marketing Solutions for Israeli Businesses.
             </div>
           </div>

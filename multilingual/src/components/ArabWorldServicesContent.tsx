@@ -263,7 +263,7 @@ export const ArabWorldServicesContent: React.FC = () => {
       {/* 1. Hero Section */}
       <header className="space-y-6">
         <div className="flex flex-wrap items-center gap-2 text-xs text-[#475569]">
-          <span className="font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200/80 uppercase tracking-[0.08em]">
+          <span className="font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200 uppercase tracking-[0.08em]">
             – ARAB WORLD · RTL ECOMMERCE &amp; ARABIC SEO
           </span>
           <span aria-hidden="true">·</span>
@@ -281,7 +281,7 @@ export const ArabWorldServicesContent: React.FC = () => {
         </p>
 
         {/* Regional Reality Callout */}
-        <div className="p-5 sm:p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm max-w-4xl">
+        <div className="p-5 sm:p-6 rounded-2xl bg-white border border-blue-200 shadow-sm max-w-4xl">
           <div className="text-[11px] font-bold text-[#1D4ED8] uppercase tracking-[0.08em] mb-2">
             – PLANNED FOR EVERY ARAB REGION ON ITS OWN TERMS
           </div>
@@ -304,9 +304,9 @@ export const ArabWorldServicesContent: React.FC = () => {
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20a%20free%20Arabic%20eCommerce%20and%20SEO%20audit."
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-[#0F172A] bg-white hover:bg-slate-50 border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200 w-full sm:w-auto"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-[#0F172A] bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200 w-full sm:w-auto"
           >
-            <MessageCircle className="w-4 h-4 text-emerald-600" />
+            <MessageCircle className="w-4 h-4 text-emerald-700" />
             <span>WhatsApp: +91-9521186150</span>
           </a>
         </div>
@@ -417,7 +417,7 @@ export const ArabWorldServicesContent: React.FC = () => {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[600px]">
               <thead>
-                <tr className="bg-[#0F172A] text-white text-xs uppercase tracking-[0.06em]">
+                <tr className="bg-[#F8FAFC] text-[#0F172A] text-xs uppercase tracking-[0.06em]">
                   <th className="py-3.5 px-5 font-semibold">Platform</th>
                   <th className="py-3.5 px-5 font-semibold">UDMIDEAS recommends it when</th>
                   <th className="py-3.5 px-5 font-semibold">Trade-off</th>
@@ -425,7 +425,7 @@ export const ArabWorldServicesContent: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-[#E2E8F0] text-sm">
                 {platforms.map((row) => (
-                  <tr key={row.platform} className="hover:bg-[#F8FAFC] transition-colors">
+                  <tr key={row.platform} className="hover:bg-[#F1F5F9] transition-colors">
                     <td className="py-4 px-5 font-bold text-[#0F172A] whitespace-nowrap">
                       {row.platform}
                     </td>
@@ -489,7 +489,7 @@ export const ArabWorldServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs flex flex-col justify-between space-y-4">
             <div className="space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8]">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8]">
                 <Target className="w-5 h-5" />
               </div>
               <h3 className="text-xl font-bold text-[#0F172A]">
@@ -512,7 +512,7 @@ export const ArabWorldServicesContent: React.FC = () => {
 
           <div className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs flex flex-col justify-between space-y-4">
             <div className="space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8]">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8]">
                 <Film className="w-5 h-5" />
               </div>
               <h3 className="text-xl font-bold text-[#0F172A]">
@@ -562,13 +562,13 @@ export const ArabWorldServicesContent: React.FC = () => {
           <div className="flex flex-wrap gap-2 pt-2 border-t border-[#E2E8F0]">
             <a
               href="/answer-engine-optimization/"
-              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-100 transition-colors"
+              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-500/20 transition-colors"
             >
               Explore AEO Services →
             </a>
             <a
               href="/generative-engine-optimization/"
-              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-100 transition-colors"
+              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-500/20 transition-colors"
             >
               Explore GEO Services →
             </a>
@@ -596,14 +596,14 @@ export const ArabWorldServicesContent: React.FC = () => {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[540px]">
               <thead>
-                <tr className="bg-[#0F172A] text-white text-xs uppercase tracking-[0.06em]">
+                <tr className="bg-[#F8FAFC] text-[#0F172A] text-xs uppercase tracking-[0.06em]">
                   <th className="py-3.5 px-5 font-semibold w-52">Region</th>
                   <th className="py-3.5 px-5 font-semibold">Payment methods UDMIDEAS integrates</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#E2E8F0] text-sm">
                 {paymentMethods.map((row) => (
-                  <tr key={row.region} className="hover:bg-[#F8FAFC] transition-colors">
+                  <tr key={row.region} className="hover:bg-[#F1F5F9] transition-colors">
                     <td className="py-4 px-5 font-bold text-[#0F172A] whitespace-nowrap">
                       {row.href ? (
                         <a href={row.href} className="text-[#1D4ED8] hover:underline">
@@ -688,7 +688,7 @@ export const ArabWorldServicesContent: React.FC = () => {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[740px]">
               <thead>
-                <tr className="bg-[#0F172A] text-white text-xs uppercase tracking-[0.06em]">
+                <tr className="bg-[#F8FAFC] text-[#0F172A] text-xs uppercase tracking-[0.06em]">
                   <th className="py-3.5 px-5 font-semibold">Region</th>
                   <th className="py-3.5 px-5 font-semibold">Countries</th>
                   <th className="py-3.5 px-5 font-semibold">Main cities</th>
@@ -697,7 +697,7 @@ export const ArabWorldServicesContent: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-[#E2E8F0] text-sm">
                 {arabRegionsTable.map((row) => (
-                  <tr key={row.region} className="hover:bg-[#F8FAFC] transition-colors">
+                  <tr key={row.region} className="hover:bg-[#F1F5F9] transition-colors">
                     <td className="py-4 px-5 font-bold text-[#0F172A] whitespace-nowrap">
                       {row.region}
                     </td>
@@ -734,7 +734,7 @@ export const ArabWorldServicesContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="p-6 sm:p-8 rounded-2xl bg-white border border-blue-200/80 shadow-xs space-y-3">
+          <div className="p-6 sm:p-8 rounded-2xl bg-white border border-blue-200 shadow-xs space-y-3">
             <h3 className="text-xl font-bold text-[#0F172A]">
               UDMIDEAS for Sellers Outside the Region
             </h3>
@@ -803,7 +803,7 @@ export const ArabWorldServicesContent: React.FC = () => {
           {processSteps.map((stepText, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-xl bg-white border border-[#E2E8F0] shadow-xs flex items-start gap-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-blue-600/30"
+              className="p-5 rounded-xl bg-white border border-[#E2E8F0] shadow-xs flex items-start gap-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-[#1D4ED8]/30"
             >
               <span className="text-xs font-mono font-bold text-white bg-[#1D4ED8] px-2.5 py-1 rounded-lg tabular-nums shrink-0">
                 0{idx + 1}
@@ -847,7 +847,7 @@ export const ArabWorldServicesContent: React.FC = () => {
           </a>
           <a
             href="tel:+919521186150"
-            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/15 transition-colors w-full sm:w-auto"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-white/10 hover:bg-[#0F172A]/15 border border-white/15 transition-colors w-full sm:w-auto"
           >
             <Phone className="w-4 h-4 text-emerald-400" />
             <span>Call / WhatsApp +91-9521186150</span>
@@ -876,13 +876,13 @@ export const ArabWorldServicesContent: React.FC = () => {
                   type="button"
                   onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
                   aria-expanded={isOpen}
-                  className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <span className="text-sm sm:text-base font-bold text-[#0F172A] leading-snug">
                     {item.q}
                   </span>
                   <ChevronDown
-                    className={`w-4 h-4 text-[#1D4ED8] shrink-0 transition-transform duration-200 ${
+                    className={`w-4 h-4 text-blue-400 shrink-0 transition-transform duration-200 ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                   />

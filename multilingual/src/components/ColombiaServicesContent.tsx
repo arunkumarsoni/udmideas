@@ -251,19 +251,19 @@ export const ColombiaServicesContent: React.FC = () => {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-emerald-700 font-mono">44.0M</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Social Identities (81.4% of Pop.)</div>
+            <div className="text-[11px] text-[#475569] mt-1">Social Identities (81.4% of Pop.)</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-[#1D4ED8] font-mono">96.5%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Mobile Phone Access in Colombia</div>
+            <div className="text-[11px] text-[#475569] mt-1">Mobile Phone Access in Colombia</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-purple-700 font-mono">76%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Shoppers Prefer Native Language</div>
+            <div className="text-2xl font-extrabold text-indigo-700 font-mono">76%</div>
+            <div className="text-[11px] text-[#475569] mt-1">Shoppers Prefer Native Language</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-amber-700 font-mono">53%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Organic Traffic Share (BrightEdge)</div>
+            <div className="text-2xl font-extrabold text-[#B45309] font-mono">53%</div>
+            <div className="text-[11px] text-[#475569] mt-1">Organic Traffic Share (BrightEdge)</div>
           </div>
         </div>
       </section>
@@ -289,7 +289,7 @@ export const ColombiaServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A] mb-2">
@@ -327,8 +327,8 @@ export const ColombiaServicesContent: React.FC = () => {
           <p className="mt-2 text-sm text-[#475569] leading-relaxed">
             SEO earns lasting Google rankings, PPC buys instant clicks, and SMM builds an audience; most Colombian businesses grow fastest when SEO leads and the other two support it.
           </p>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-            In a widely cited <strong className="text-[#0F172A] font-semibold">BrightEdge study</strong>, organic search drove <strong className="text-emerald-700 font-semibold">53% of trackable website traffic</strong>, paid search <strong className="text-[#1D4ED8] font-semibold">15%</strong> and organic social <strong className="text-purple-700 font-semibold">5%</strong>.
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
+            In a widely cited <strong className="text-[#0F172A] font-semibold">BrightEdge study</strong>, organic search drove <strong className="text-emerald-700 font-semibold">53% of trackable website traffic</strong>, paid search <strong className="text-[#1D4ED8] font-semibold">15%</strong> and organic social <strong className="text-indigo-700 font-semibold">5%</strong>.
           </p>
         </div>
 
@@ -339,13 +339,13 @@ export const ColombiaServicesContent: React.FC = () => {
               <tr>
                 <th className="py-3.5 px-4 sm:px-6">Factor</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">SEO</th>
-                <th className="py-3.5 px-4 sm:px-6 text-purple-700">SMM (Social Media Marketing)</th>
+                <th className="py-3.5 px-4 sm:px-6 text-indigo-700">SMM (Social Media Marketing)</th>
                 <th className="py-3.5 px-4 sm:px-6 text-[#1D4ED8]">PPC (Paid Ads)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {comparisonTable.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.factor}
                   </td>
@@ -368,7 +368,7 @@ export const ColombiaServicesContent: React.FC = () => {
       {/* 4. Why Colombia and Brazil Business Owners Hire a Professional from UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Proven Competitive Advantage
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -385,7 +385,7 @@ export const ColombiaServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A] mb-2">
@@ -426,13 +426,13 @@ export const ColombiaServicesContent: React.FC = () => {
           {industries.map((ind, idx) => (
             <div
               key={idx}
-              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all space-y-2"
+              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all space-y-2"
             >
               <div className="flex items-center gap-2 text-sm font-bold text-[#0F172A]">
                 <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
                 <span>{ind.name}</span>
               </div>
-              <p className="text-xs text-[#64748B] pl-6 leading-relaxed">
+              <p className="text-xs text-[#475569] pl-6 leading-relaxed">
                 {ind.desc}
               </p>
             </div>
@@ -445,7 +445,7 @@ export const ColombiaServicesContent: React.FC = () => {
       </section>
 
       {/* 6. Hire Arun, Your Spanish SEO Expert with 15+ Years of Experience */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 shadow-sm space-y-6">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 shadow-sm space-y-6">
         <div className="max-w-3xl">
           <div className="text-xs font-mono font-bold text-[#1D4ED8] uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <ShieldCheck className="w-4 h-4 text-[#1D4ED8]" />
@@ -465,7 +465,7 @@ export const ColombiaServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>Senior Specialist on Your Account</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               You collaborate directly with founder Arun, never handed off to a junior intern or sales representative.
             </p>
           </div>
@@ -475,7 +475,7 @@ export const ColombiaServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>Colombian Spanish Intent</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               Spanish keyword research built around Colombian search behavior, local terminology, and regional dialect patterns.
             </p>
           </div>
@@ -485,7 +485,7 @@ export const ColombiaServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>Clear Monthly Reporting</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               Transparent metrics tracking organic keyword rankings, trackable traffic, and qualified inbound leads.
             </p>
           </div>
@@ -495,7 +495,7 @@ export const ColombiaServicesContent: React.FC = () => {
               <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
               <span>AEO & GEO AI Citations</span>
             </div>
-            <p className="text-xs text-[#64748B] pl-6">
+            <p className="text-xs text-[#475569] pl-6">
               Direct answer optimization and entity structure so AI tools like ChatGPT, Gemini, and Google Overviews cite your business.
             </p>
           </div>
@@ -544,7 +544,7 @@ export const ColombiaServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {regions.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.region}
                   </td>
@@ -612,10 +612,10 @@ export const ColombiaServicesContent: React.FC = () => {
       </section>
 
       {/* 9. 6 Months of SEO and No Results? We Improve Your Ranking, AEO and GEO */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-amber-50/70 via-white to-[#F8FAFC] border border-amber-200 space-y-6">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-amber-50/80 via-white to-[#F8FAFC] border border-amber-200 space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-amber-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
-            <AlertTriangle className="w-4 h-4 text-amber-700" />
+          <div className="text-xs font-mono font-bold text-[#B45309] uppercase tracking-wider mb-1 flex items-center gap-1.5">
+            <AlertTriangle className="w-4 h-4 text-[#B45309]" />
             Second-Opinion Diagnostic
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -688,14 +688,14 @@ export const ColombiaServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -710,7 +710,7 @@ export const ColombiaServicesContent: React.FC = () => {
       </section>
 
       {/* 11. Final Contact Banner */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-4 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-4 shadow-sm">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
           Contact UDMIDEAS Today for Colombia Web Design and Spanish SEO
         </h2>

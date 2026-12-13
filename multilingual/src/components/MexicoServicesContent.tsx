@@ -213,7 +213,7 @@ export const MexicoServicesContent: React.FC = () => {
           <p>
             We help Mexican businesses build professional websites, improve Google search rankings, attract potential customers, and develop their online presence through customized digital marketing strategies.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             Whether you operate a local business, startup, professional service company, retail business, or eCommerce store, UDMIDEAS offers complete digital solutions designed to connect your brand with Spanish-speaking customers.
           </p>
         </div>
@@ -297,7 +297,7 @@ export const MexicoServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {mexicoStats.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-medium text-[#0F172A]">
                     {row.metric}
                   </td>
@@ -317,7 +317,7 @@ export const MexicoServicesContent: React.FC = () => {
           <p>
             These statistics demonstrate the importance of having a professional digital presence in Mexico. Businesses can use websites, search engines, and social media platforms to reach potential customers.
           </p>
-          <p className="text-xs text-[#64748B] italic">
+          <p className="text-xs text-[#475569] italic">
             Note: Figures use different reporting methodologies and population reference groups. Social media identities and mobile connections do not necessarily represent unique individuals.
           </p>
         </div>
@@ -396,7 +396,7 @@ export const MexicoServicesContent: React.FC = () => {
       {/* 5. Spanish eCommerce SEO & Digital Marketing Solutions */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-3">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <ShoppingCart className="w-4 h-4" />
             <span>Section 05 · Online Store Growth</span>
           </div>
@@ -414,7 +414,7 @@ export const MexicoServicesContent: React.FC = () => {
               key={idx}
               className="p-3.5 rounded-xl bg-white border border-[#E2E8F0] flex items-start gap-2.5 text-xs sm:text-sm text-[#0F172A]"
             >
-              <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
               <span>{item}</span>
             </div>
           ))}
@@ -442,7 +442,7 @@ export const MexicoServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
             <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A]">
-              <div className="w-8 h-8 rounded-lg bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-700 shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-700 shrink-0">
                 <Share2 className="w-4 h-4" />
               </div>
               <span>Social Media Marketing (SMM)</span>
@@ -450,7 +450,7 @@ export const MexicoServicesContent: React.FC = () => {
             <ul className="space-y-2">
               {smmItems.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-[#475569]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -505,7 +505,7 @@ export const MexicoServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {pricingRows.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -550,7 +550,7 @@ export const MexicoServicesContent: React.FC = () => {
           {growthSteps.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-xs font-mono text-emerald-700 font-bold">
                 0{idx + 1}
@@ -569,7 +569,7 @@ export const MexicoServicesContent: React.FC = () => {
       {/* 9. Benefits & Why Choose UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-2">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Award className="w-4 h-4" />
             <span>Section 09 · Partner Advantages</span>
           </div>
@@ -598,7 +598,7 @@ export const MexicoServicesContent: React.FC = () => {
           ))}
         </div>
 
-        <div className="p-6 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-3">
+        <div className="p-6 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-3">
           <h3 className="text-lg sm:text-xl font-bold text-[#0F172A]">
             Why UDMIDEAS Fits Mexican Businesses
           </h3>
@@ -612,7 +612,7 @@ export const MexicoServicesContent: React.FC = () => {
       </section>
 
       {/* 10. Grow Your Business in Mexico with UDMIDEAS */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />
@@ -649,7 +649,7 @@ export const MexicoServicesContent: React.FC = () => {
                 info@udmideasusa.com
               </a>
             </div>
-            <div className="text-xs text-[#64748B]">
+            <div className="text-xs text-[#475569]">
               UDMIDEAS – Spanish Website Design, Development, SEO & Digital Marketing Solutions for Businesses in Mexico.
             </div>
           </div>

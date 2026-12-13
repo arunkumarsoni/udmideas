@@ -385,7 +385,7 @@ export const AeoServicesContent: React.FC = () => {
                   <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-[#0F172A]">{item.title}:</strong>{' '}
-                    <span className="text-[#64748B]">{item.desc}</span>
+                    <span className="text-[#475569]">{item.desc}</span>
                   </div>
                 </div>
               ))}
@@ -406,7 +406,7 @@ export const AeoServicesContent: React.FC = () => {
                   </span>
                   <div>
                     <strong className="text-[#0F172A]">{item.title}:</strong>{' '}
-                    <span className="text-[#64748B]">{item.desc}</span>
+                    <span className="text-[#475569]">{item.desc}</span>
                   </div>
                 </div>
               ))}
@@ -428,7 +428,7 @@ export const AeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             AEO Statistics: Why Answers Matter in 2026
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             The fundamental shift from scrolling links to reading answers is already evident in global search analytics. These figures explain why AEO is now mandatory for high-converting search visibility:
           </p>
         </div>
@@ -445,14 +445,14 @@ export const AeoServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {aeoStats.map((stat, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold text-[#0F172A]">
                     {stat.stat}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-emerald-700 whitespace-nowrap">
                     {stat.figure}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] text-xs whitespace-nowrap">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs whitespace-nowrap">
                     {stat.source}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
@@ -464,7 +464,7 @@ export const AeoServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           <strong>The core takeaway:</strong> Search is not dying, but the click is moving. Brands that supply the definitive answer capture buyer trust, even before the visitor ever clicks through to a page.
         </p>
       </section>
@@ -478,7 +478,7 @@ export const AeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Benefits of AEO Services for Modern Businesses
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             For service businesses like dental practices, legal firms, and home contractors, the ROI is direct. When someone searches <em>"who is the best dentist near me"</em> and an AI assistant names your clinic, the phone call comes to you:
           </p>
         </div>
@@ -487,7 +487,7 @@ export const AeoServicesContent: React.FC = () => {
           {benefits.map((b) => (
             <div
               key={b.num}
-              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all space-y-2 flex flex-col justify-between"
+              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all space-y-2 flex flex-col justify-between"
             >
               <div>
                 <div className="font-mono text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded border border-emerald-200 w-fit mb-3">
@@ -514,7 +514,7 @@ export const AeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Our AEO Services Process: 8 Systematic Steps
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             This 8-step framework functions across every industry and language we support, transforming standard content into authoritative direct-answer assets:
           </p>
         </div>
@@ -523,7 +523,7 @@ export const AeoServicesContent: React.FC = () => {
           {eightStepsProcess.map((step) => (
             <div
               key={step.step}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 flex flex-col justify-between hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all"
             >
               <div>
                 <div className="font-mono text-xs font-bold text-[#1D4ED8] mb-1">
@@ -544,13 +544,13 @@ export const AeoServicesContent: React.FC = () => {
       {/* 5. Our 90-Day AEO Services Plan */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Execution Timeline
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Our 90-Day AEO Services Plan
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Most websites show early snippet captures and AI citations within 90 days. We establish a clear, predictable quarterly timeline from audit to measurable revenue:
           </p>
         </div>
@@ -559,14 +559,14 @@ export const AeoServicesContent: React.FC = () => {
           {ninetyDayPlan.map((phase, idx) => (
             <div
               key={idx}
-              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 transition-all relative overflow-hidden"
+              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all relative overflow-hidden"
             >
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-mono text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded border border-emerald-200">
                     {phase.timeline}
                   </span>
-                  <span className="text-xs font-mono text-[#64748B] font-bold">
+                  <span className="text-xs font-mono text-[#475569] font-bold">
                     {phase.phase}
                   </span>
                 </div>
@@ -596,7 +596,7 @@ export const AeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             AEO vs SEO vs GEO: What Is the Difference?
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             The three disciplines overlap, and an elite search strategy integrates all three. SEO is the foundation, AEO formats the answers, and GEO establishes the brand authority:
           </p>
         </div>
@@ -608,12 +608,12 @@ export const AeoServicesContent: React.FC = () => {
                 <th className="py-3.5 px-4 sm:px-6">Strategic Factor</th>
                 <th className="py-3.5 px-4 sm:px-6 text-[#1D4ED8]">SEO</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">AEO</th>
-                <th className="py-3.5 px-4 sm:px-6 text-purple-700">GEO</th>
+                <th className="py-3.5 px-4 sm:px-6 text-indigo-700">GEO</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {comparisonData.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.factor}
                   </td>
@@ -623,7 +623,7 @@ export const AeoServicesContent: React.FC = () => {
                   <td className="py-3.5 px-4 sm:px-6 text-emerald-700">
                     {row.aeo}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-purple-700">
+                  <td className="py-3.5 px-4 sm:px-6 text-indigo-700">
                     {row.geo}
                   </td>
                 </tr>
@@ -677,7 +677,7 @@ export const AeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Industries We Serve with AEO Solutions
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We adapt question research and schema models to your industry's specific commercial buying questions:
           </p>
         </div>
@@ -693,7 +693,7 @@ export const AeoServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {industriesServed.map((ind, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {ind.industry}
                   </td>
@@ -709,7 +709,7 @@ export const AeoServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           <strong>Honesty pledge:</strong> We do not make false promises to control what an AI algorithm outputs. No legitimate agency can. We promise a proven, rigorous process, superior content, and steady, measured progress.
         </p>
       </section>
@@ -735,7 +735,7 @@ export const AeoServicesContent: React.FC = () => {
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <div className="flex items-start gap-3">
                     <span className="text-xs font-mono font-bold text-[#1D4ED8] shrink-0 mt-0.5">
@@ -745,7 +745,7 @@ export const AeoServicesContent: React.FC = () => {
                       {faq.q}
                     </span>
                   </div>
-                  <div className="text-[#64748B] shrink-0">
+                  <div className="text-[#475569] shrink-0">
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-emerald-700" />
                     ) : (
@@ -766,7 +766,7 @@ export const AeoServicesContent: React.FC = () => {
       </section>
 
       {/* 10. Conclusion: Be the Answer Your Customers Hear */}
-      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-6">
+      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-xs font-semibold">
           <Clock className="w-3.5 h-3.5" />
           <span>Full-Spectrum AEO & GEO Architecture</span>

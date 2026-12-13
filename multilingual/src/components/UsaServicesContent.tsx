@@ -254,7 +254,7 @@ export const UsaServicesContent: React.FC = () => {
       {/* 1. Hero Section */}
       <header className="space-y-6">
         <div className="flex flex-wrap items-center gap-2 text-xs text-[#475569]">
-          <span className="font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200/80 uppercase tracking-[0.08em]">
+          <span className="font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200 uppercase tracking-[0.08em]">
             – UNITED STATES · ALL 50 STATES &amp; CITIES
           </span>
           <span aria-hidden="true">·</span>
@@ -272,7 +272,7 @@ export const UsaServicesContent: React.FC = () => {
         </p>
 
         {/* Core Problem Callout */}
-        <div className="p-5 sm:p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm max-w-4xl">
+        <div className="p-5 sm:p-6 rounded-2xl bg-white border border-blue-200 shadow-sm max-w-4xl">
           <div className="text-[11px] font-bold text-[#1D4ED8] uppercase tracking-[0.08em] mb-2">
             – BUILT TO FIX WHY US STORES LOSE SALES
           </div>
@@ -295,9 +295,9 @@ export const UsaServicesContent: React.FC = () => {
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20a%20free%20USA%20eCommerce%20and%20SEO%20audit."
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-[#0F172A] bg-white hover:bg-slate-50 border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200 w-full sm:w-auto"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-[#0F172A] bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200 w-full sm:w-auto"
           >
-            <MessageCircle className="w-4 h-4 text-emerald-600" />
+            <MessageCircle className="w-4 h-4 text-emerald-700" />
             <span>WhatsApp: +91-9521186150</span>
           </a>
         </div>
@@ -384,7 +384,7 @@ export const UsaServicesContent: React.FC = () => {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[600px]">
               <thead>
-                <tr className="bg-[#0F172A] text-white text-xs uppercase tracking-[0.06em]">
+                <tr className="bg-[#F8FAFC] text-[#0F172A] text-xs uppercase tracking-[0.06em]">
                   <th className="py-3.5 px-5 font-semibold">Platform</th>
                   <th className="py-3.5 px-5 font-semibold">UDMIDEAS recommends it when</th>
                   <th className="py-3.5 px-5 font-semibold">Trade-off</th>
@@ -392,7 +392,7 @@ export const UsaServicesContent: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-[#E2E8F0] text-sm">
                 {platforms.map((row) => (
-                  <tr key={row.platform} className="hover:bg-[#F8FAFC] transition-colors">
+                  <tr key={row.platform} className="hover:bg-[#F1F5F9] transition-colors">
                     <td className="py-4 px-5 font-bold text-[#0F172A] whitespace-nowrap">
                       {row.platform}
                     </td>
@@ -456,7 +456,7 @@ export const UsaServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs flex flex-col justify-between space-y-4">
             <div className="space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8]">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8]">
                 <Store className="w-5 h-5" />
               </div>
               <h3 className="text-xl font-bold text-[#0F172A]">
@@ -479,7 +479,7 @@ export const UsaServicesContent: React.FC = () => {
 
           <div className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs flex flex-col justify-between space-y-4">
             <div className="space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8]">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8]">
                 <Target className="w-5 h-5" />
               </div>
               <h3 className="text-xl font-bold text-[#0F172A]">
@@ -497,7 +497,7 @@ export const UsaServicesContent: React.FC = () => {
                 <span>See our PPC management services</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </a>
-              <span className="text-slate-300" aria-hidden="true">·</span>
+              <span className="text-[#334155]" aria-hidden="true">·</span>
               <a
                 href="/social-media-marketing/"
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1D4ED8] hover:text-[#1E40AF] transition-colors group"
@@ -537,13 +537,13 @@ export const UsaServicesContent: React.FC = () => {
           <div className="flex flex-wrap gap-2 pt-2 border-t border-[#E2E8F0]">
             <a
               href="/answer-engine-optimization/"
-              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-100 transition-colors"
+              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-500/20 transition-colors"
             >
               Explore AEO Services →
             </a>
             <a
               href="/generative-engine-optimization/"
-              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-100 transition-colors"
+              className="px-3.5 py-2 rounded-lg text-xs font-semibold text-[#1D4ED8] bg-blue-50 hover:bg-blue-500/20 transition-colors"
             >
               Explore GEO Services →
             </a>
@@ -570,14 +570,14 @@ export const UsaServicesContent: React.FC = () => {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[560px]">
               <thead>
-                <tr className="bg-[#0F172A] text-white text-xs uppercase tracking-[0.06em]">
+                <tr className="bg-[#F8FAFC] text-[#0F172A] text-xs uppercase tracking-[0.06em]">
                   <th className="py-3.5 px-5 font-semibold w-52">Area</th>
                   <th className="py-3.5 px-5 font-semibold">What UDMIDEAS implements</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#E2E8F0] text-sm">
                 {checkoutAreas.map((row) => (
-                  <tr key={row.area} className="hover:bg-[#F8FAFC] transition-colors">
+                  <tr key={row.area} className="hover:bg-[#F1F5F9] transition-colors">
                     <td className="py-4 px-5 font-bold text-[#0F172A] whitespace-nowrap">
                       {row.area}
                     </td>
@@ -618,7 +618,7 @@ export const UsaServicesContent: React.FC = () => {
               placeholder="Filter state or city..."
               value={stateSearch}
               onChange={(e) => setStateSearch(e.target.value)}
-              className="w-full pl-9 pr-3 py-2 text-xs rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] placeholder-slate-400 focus:outline-none focus:border-[#1D4ED8] focus:ring-2 focus:ring-[#1D4ED8]/15"
+              className="w-full pl-9 pr-3 py-2 text-xs rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] placeholder-[#9CA3AF]/60 focus:outline-none focus:border-[#1D4ED8] focus:ring-2 focus:ring-[#1D4ED8]/15"
             />
           </div>
         </div>
@@ -628,7 +628,7 @@ export const UsaServicesContent: React.FC = () => {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[520px]">
               <thead>
-                <tr className="bg-[#0F172A] text-white text-xs uppercase tracking-[0.06em]">
+                <tr className="bg-[#F8FAFC] text-[#0F172A] text-xs uppercase tracking-[0.06em]">
                   <th className="py-3.5 px-5 font-semibold w-56">State</th>
                   <th className="py-3.5 px-5 font-semibold">Cities UDMIDEAS serves</th>
                 </tr>
@@ -642,7 +642,7 @@ export const UsaServicesContent: React.FC = () => {
                   </tr>
                 ) : (
                   filteredStates.map((row) => (
-                    <tr key={row.state} className="hover:bg-[#F8FAFC] transition-colors">
+                    <tr key={row.state} className="hover:bg-[#F1F5F9] transition-colors">
                       <td className="py-3.5 px-5 font-bold text-[#0F172A] whitespace-nowrap">
                         {row.href ? (
                           <a href={row.href} className="text-[#1D4ED8] hover:underline">
@@ -683,7 +683,7 @@ export const UsaServicesContent: React.FC = () => {
         </div>
 
         {/* How UDMIDEAS Handles City-Level Search */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-white border border-blue-200/80 shadow-xs space-y-2.5">
+        <div className="p-6 sm:p-8 rounded-2xl bg-white border border-blue-200 shadow-xs space-y-2.5">
           <h3 className="text-xl font-bold text-[#0F172A]">
             How UDMIDEAS Handles City-Level Search
           </h3>
@@ -736,7 +736,7 @@ export const UsaServicesContent: React.FC = () => {
           {processSteps.map((stepText, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-xl bg-white border border-[#E2E8F0] shadow-xs flex items-start gap-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-blue-600/30"
+              className="p-5 rounded-xl bg-white border border-[#E2E8F0] shadow-xs flex items-start gap-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-[#1D4ED8]/30"
             >
               <span className="text-xs font-mono font-bold text-white bg-[#1D4ED8] px-2.5 py-1 rounded-lg tabular-nums shrink-0">
                 0{idx + 1}
@@ -780,7 +780,7 @@ export const UsaServicesContent: React.FC = () => {
           </a>
           <a
             href="tel:+919521186150"
-            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/15 transition-colors w-full sm:w-auto"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-white/10 hover:bg-[#0F172A]/15 border border-white/15 transition-colors w-full sm:w-auto"
           >
             <Phone className="w-4 h-4 text-emerald-400" />
             <span>Call / WhatsApp +91-9521186150</span>
@@ -809,13 +809,13 @@ export const UsaServicesContent: React.FC = () => {
                   type="button"
                   onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
                   aria-expanded={isOpen}
-                  className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <span className="text-sm sm:text-base font-bold text-[#0F172A] leading-snug">
                     {item.q}
                   </span>
                   <ChevronDown
-                    className={`w-4 h-4 text-[#1D4ED8] shrink-0 transition-transform duration-200 ${
+                    className={`w-4 h-4 text-blue-400 shrink-0 transition-transform duration-200 ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                   />

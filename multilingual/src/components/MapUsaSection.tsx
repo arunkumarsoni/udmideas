@@ -129,7 +129,7 @@ export const MapUsaSection: React.FC<MapUsaSectionProps> = ({
                         className={`text-left px-2.5 py-1.5 text-xs rounded-lg border transition-all truncate flex items-center justify-between ${
                           state === 'New York'
                             ? 'bg-[#1D4ED8] text-white border-[#1D4ED8] font-semibold'
-                            : 'bg-white text-[#475569] border-[#E2E8F0] hover:border-[#1D4ED8]/50 hover:text-[#1D4ED8]'
+                            : 'bg-white text-[#475569] border-[#E2E8F0] hover:border-[#1D4ED8]/50 hover:text-[#1E40AF]'
                         }`}
                       >
                         <span className="truncate">{state}</span>
@@ -197,9 +197,9 @@ export const MapUsaSection: React.FC<MapUsaSectionProps> = ({
                   href="https://wa.me/919521186150?text=Hello%20UDMIDEAS%20NYC,%20I%20would%20like%20to%20schedule%20a%20strategy%20call%20for%20multilingual%20website%20services."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-semibold text-xs shadow-sm hover:shadow-md transition-all duration-200"
+                  className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white font-semibold text-xs shadow-sm hover:shadow-md transition-all duration-200"
                 >
-                  <MessageCircle className="w-4 h-4 text-emerald-400" />
+                  <MessageCircle className="w-4 h-4 text-emerald-700" />
                   <span>Message Arun on WhatsApp (+91-9521186150)</span>
                 </a>
 

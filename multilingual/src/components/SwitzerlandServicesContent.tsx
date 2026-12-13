@@ -407,7 +407,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
           <p>
             Our objective is to help Swiss business owners build professional multilingual websites, improve search engine visibility, attract qualified visitors, generate enquiries, and grow online sales.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             We combine custom-coded website development with multilingual SEO, AEO, GEO, content marketing, social media marketing, and paid advertising.
           </p>
         </div>
@@ -457,7 +457,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {swissStats.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-medium text-[#0F172A]">
                     {row.indicator}
                   </td>
@@ -490,7 +490,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
                 {fourLangOpp.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                  <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                     <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                       {row.language}
                     </td>
@@ -526,7 +526,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
             {futureDevelopments.map((item, idx) => (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
               >
                 <div className="text-xs font-mono text-emerald-700 font-bold">
                   0{idx + 1}
@@ -541,7 +541,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
             ))}
           </div>
 
-          <p className="text-xs text-[#64748B] italic">
+          <p className="text-xs text-[#475569] italic">
             These are strategic opportunities rather than guaranteed numerical forecasts.
           </p>
         </div>
@@ -573,7 +573,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {cantons.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.canton}
                   </td>
@@ -619,7 +619,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {servicesPricingRows.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -674,7 +674,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
           <p>
             We work with React JS, PHP, Laravel, CodeIgniter, WordPress, and other suitable development technologies.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             Our goal is to create websites where visitors can easily switch languages and access relevant information without confusion.
           </p>
         </div>
@@ -722,7 +722,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
                 {urlStructure.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                  <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                     <td className="py-3 px-4 sm:px-6 font-bold text-[#0F172A]">{row.lang}</td>
                     <td className="py-3 px-4 sm:px-6 font-mono text-emerald-700">{row.url}</td>
                   </tr>
@@ -730,7 +730,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
               </tbody>
             </table>
           </div>
-          <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
             This structure helps organize multilingual content and supports search engines in understanding the language and intended audience of each page.
           </p>
         </div>
@@ -739,7 +739,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
       {/* Multilingual eCommerce SEO Solutions */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-3">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <ShoppingCart className="w-4 h-4" />
             <span>Online Store Growth</span>
           </div>
@@ -757,7 +757,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
               key={idx}
               className="p-3.5 rounded-xl bg-white border border-[#E2E8F0] flex items-start gap-2.5 text-xs sm:text-sm text-[#0F172A]"
             >
-              <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
               <span>{item}</span>
             </div>
           ))}
@@ -767,7 +767,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
           <p>
             We support WooCommerce, Magento, Shopify, and custom eCommerce development platforms.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             Whether you sell electronics, fashion, furniture, cosmetics, automotive products, home accessories, or industrial equipment, our objective is to improve product visibility and generate more sales opportunities.
           </p>
         </div>
@@ -790,7 +790,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
             <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A]">
-              <div className="w-8 h-8 rounded-lg bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-700 shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-700 shrink-0">
                 <Share2 className="w-4 h-4" />
               </div>
               <span>Social Media Marketing (SMM)</span>
@@ -798,7 +798,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
             <ul className="space-y-2">
               {smmItems.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-[#475569]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -847,7 +847,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
           {growthSteps.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-xs font-mono text-emerald-700 font-bold">
                 0{idx + 1}
@@ -870,7 +870,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
       {/* Benefits of Choosing UDMIDEAS & Why Swiss Business Owners Should Choose UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-2">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Award className="w-4 h-4" />
             <span>Partner Advantages</span>
           </div>
@@ -891,7 +891,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
           ))}
         </div>
 
-        <div className="p-6 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-4">
+        <div className="p-6 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-4">
           <h3 className="text-lg sm:text-xl font-bold text-[#0F172A]">
             Why Swiss Business Owners Should Choose UDMIDEAS
           </h3>
@@ -940,7 +940,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {supportedIndustries.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.industry}
                   </td>
@@ -976,14 +976,14 @@ export const SwitzerlandServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -998,7 +998,7 @@ export const SwitzerlandServicesContent: React.FC = () => {
       </section>
 
       {/* Grow Your Business Across Switzerland with UDMIDEAS */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />

@@ -95,7 +95,7 @@ export const MultilingualServicesSection: React.FC<MultilingualServicesSectionPr
   return (
     <section
       id="multilingual-services"
-      className="py-16 sm:py-20 lg:py-24 bg-[#F8FAFC] border-b border-[#E2E8F0]"
+      className="py-16 sm:py-20 lg:py-24 bg-white border-b border-[#E2E8F0]"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -133,7 +133,7 @@ export const MultilingualServicesSection: React.FC<MultilingualServicesSectionPr
             return (
               <article
                 key={service.number}
-                className={`bg-white rounded-xl border border-[#E2E8F0] p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30 text-left group ${
+                className={`bg-white rounded-xl border border-white/10 p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30 text-left group ${
                   isSeventhWide
                     ? 'sm:col-span-2 lg:col-span-6 lg:flex-row lg:items-center lg:gap-8'
                     : 'lg:col-span-2'
@@ -143,7 +143,7 @@ export const MultilingualServicesSection: React.FC<MultilingualServicesSectionPr
                   {/* Top Row: Icon + Numbered Prefix */}
                   <div className="flex items-center justify-between gap-3 mb-5 pb-4 border-b border-[#E2E8F0]">
                     <div className="flex items-center gap-3">
-                      <div className="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8] group-hover:bg-[#1D4ED8] group-hover:text-white transition-colors duration-200 shrink-0">
+                      <div className="w-11 h-11 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8] group-hover:bg-[#1D4ED8] group-hover:text-white transition-colors duration-200 shrink-0">
                         <Icon className="w-5 h-5" />
                       </div>
                       <span className="text-xs font-mono font-bold text-[#1D4ED8] tabular-nums">

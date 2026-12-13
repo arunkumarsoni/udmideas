@@ -172,7 +172,7 @@ export const BrazilServicesContent: React.FC = () => {
           <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Brazil has about 185 million internet users, and Google handles about 88% of searches there. If your business wants those customers, you need a fast website and a search plan in Brazilian Portuguese. UDMIDEAS provides Brazil web design, development, SEO, and digital marketing services for business owners.
           </p>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We build custom-coded React JS websites, run multilingual SEO, and manage PPC and social media. Arun, our founder with 15+ years of SEO experience, leads every project. Below we compare SEO, SMM, and PPC, share Brazil market statistics, and explain why business owners hire us. We write and optimize in Brazilian Portuguese and English.
           </p>
         </div>
@@ -182,7 +182,7 @@ export const BrazilServicesContent: React.FC = () => {
           {brazilServices.map((svc, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center gap-2 text-sm font-bold text-[#0F172A] mb-2">
@@ -225,7 +225,7 @@ export const BrazilServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {comparisonTable.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -244,7 +244,7 @@ export const BrazilServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           * Time ranges are typical estimates for this kind of work; confirm them against your own project specifications before publishing.
         </p>
       </section>
@@ -258,7 +258,7 @@ export const BrazilServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Why Brazil Business Owners Hire UDMIDEAS
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We adapt every technical and creative touchpoint to the distinct realities of the Brazilian digital marketplace:
           </p>
         </div>
@@ -269,7 +269,7 @@ export const BrazilServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all flex flex-col justify-between space-y-3"
+                className="p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between space-y-3"
               >
                 <div>
                   <div className="w-9 h-9 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-700 mb-3">
@@ -310,7 +310,7 @@ export const BrazilServicesContent: React.FC = () => {
             >
               <div className="text-xs font-bold text-[#0F172A]">{item.city}</div>
               <div className="text-[10px] font-mono text-emerald-700">{item.state}</div>
-              <div className="text-[10px] text-[#64748B] leading-tight">{item.role}</div>
+              <div className="text-[10px] text-[#475569] leading-tight">{item.role}</div>
             </div>
           ))}
         </div>
@@ -319,7 +319,7 @@ export const BrazilServicesContent: React.FC = () => {
       {/* 5. Custom Coded React JS Websites for Every Industry */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Zero Template Bloat
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -344,7 +344,7 @@ export const BrazilServicesContent: React.FC = () => {
       </section>
 
       {/* 6. Multilingual SEO and Digital Marketing Company */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-emerald-50/70 via-white to-blue-50/40 border border-emerald-200 space-y-3">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-emerald-50/80 via-white to-blue-50/80 border border-emerald-200 space-y-3">
         <h3 className="text-lg font-bold text-[#0F172A] flex items-center gap-2">
           <Globe2 className="w-5 h-5 text-emerald-700" />
           <span>Multilingual SEO & Digital Marketing Company</span>
@@ -393,7 +393,7 @@ export const BrazilServicesContent: React.FC = () => {
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <div className="flex items-start gap-3">
                     <span className="text-xs font-mono font-bold text-emerald-700 shrink-0 mt-0.5">
@@ -403,7 +403,7 @@ export const BrazilServicesContent: React.FC = () => {
                       {faq.q}
                     </span>
                   </div>
-                  <div className="text-[#64748B] shrink-0">
+                  <div className="text-[#475569] shrink-0">
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-emerald-700" />
                     ) : (
@@ -424,7 +424,7 @@ export const BrazilServicesContent: React.FC = () => {
       </section>
 
       {/* 9. Direct Contact & Consultation CTA */}
-      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-emerald-50/70 via-white to-blue-50/40 border border-emerald-200 text-center space-y-6">
+      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-emerald-50/80 via-white to-blue-50/80 border border-emerald-200 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-xs font-semibold">
           <Clock className="w-3.5 h-3.5" />
           <span>Brazil Web & Search Growth Plan</span>

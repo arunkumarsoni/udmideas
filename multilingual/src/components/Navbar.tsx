@@ -149,11 +149,15 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 <ChevronDown className="w-3.5 h-3.5 text-[#94A3B8] transition-transform duration-200" />
               </a>
 
-              {activeDropdown === 'services' && (
-                <div
-                  className="absolute left-0 mt-2 w-84 rounded-xl bg-white border border-[#E2E8F0] p-2 shadow-xl z-50"
-                  role="menu"
-                >
+              <div
+                className={`absolute left-0 mt-2 w-84 rounded-xl bg-white border border-[#E2E8F0] p-2 shadow-xl z-50 ${
+                  activeDropdown === 'services'
+                    ? 'opacity-100 visible pointer-events-auto'
+                    : 'opacity-0 invisible pointer-events-none'
+                }`}
+                aria-hidden={activeDropdown !== 'services'}
+                role="menu"
+              >
                   <div className="px-3 py-2 border-b border-[#E2E8F0] mb-1 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#475569] uppercase tracking-[0.08em]">
                       Custom Coding &amp; Growth
@@ -192,8 +196,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                       </a>
                     );
                   })}
-                </div>
-              )}
+              </div>
             </div>
 
             {/* Blog Link */}
@@ -252,11 +255,15 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 <ChevronDown className="w-3 h-3 text-[#94A3B8]" />
               </a>
 
-              {activeDropdown === 'usa' && (
-                <div
-                  className="absolute left-0 mt-2 w-72 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50"
-                  role="menu"
-                >
+              <div
+                className={`absolute left-0 mt-2 w-72 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50 ${
+                  activeDropdown === 'usa'
+                    ? 'opacity-100 visible pointer-events-auto'
+                    : 'opacity-0 invisible pointer-events-none'
+                }`}
+                aria-hidden={activeDropdown !== 'usa'}
+                role="menu"
+              >
                   <div className="flex flex-col gap-1.5 pb-2.5 border-b border-[#E2E8F0] mb-2">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
                       Top 20 USA States &amp; NY Hubs
@@ -330,8 +337,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                       );
                     })}
                   </div>
-                </div>
-              )}
+              </div>
             </div>
 
             {/* LATAM Dropdown */}
@@ -352,11 +358,15 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 <ChevronDown className="w-3 h-3 text-[#94A3B8]" />
               </a>
 
-              {activeDropdown === 'latam' && (
-                <div
-                  className="absolute left-0 mt-2 w-64 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50"
-                  role="menu"
-                >
+              <div
+                className={`absolute left-0 mt-2 w-64 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50 ${
+                  activeDropdown === 'latam'
+                    ? 'opacity-100 visible pointer-events-auto'
+                    : 'opacity-0 invisible pointer-events-none'
+                }`}
+                aria-hidden={activeDropdown !== 'latam'}
+                role="menu"
+              >
                   <div className="pb-2 border-b border-[#E2E8F0] mb-2 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
                       Latin American Markets
@@ -379,8 +389,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                       </a>
                     ))}
                   </div>
-                </div>
-              )}
+              </div>
             </div>
 
             {/* EU Dropdown */}
@@ -401,11 +410,15 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 <ChevronDown className="w-3 h-3 text-[#94A3B8]" />
               </a>
 
-              {activeDropdown === 'eu' && (
-                <div
-                  className="absolute left-0 mt-2 w-56 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50"
-                  role="menu"
-                >
+              <div
+                className={`absolute left-0 mt-2 w-56 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50 ${
+                  activeDropdown === 'eu'
+                    ? 'opacity-100 visible pointer-events-auto'
+                    : 'opacity-0 invisible pointer-events-none'
+                }`}
+                aria-hidden={activeDropdown !== 'eu'}
+                role="menu"
+              >
                   <div className="pb-2 border-b border-[#E2E8F0] mb-2 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
                       European Union &amp; DACH
@@ -428,8 +441,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                       </a>
                     ))}
                   </div>
-                </div>
-              )}
+              </div>
             </div>
 
             {/* Arabic Dropdown */}
@@ -450,11 +462,15 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 <ChevronDown className="w-3 h-3 text-[#94A3B8]" />
               </a>
 
-              {activeDropdown === 'arabic' && (
-                <div
-                  className="absolute right-0 mt-2 w-64 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50"
-                  role="menu"
-                >
+              <div
+                className={`absolute right-0 mt-2 w-64 rounded-xl bg-white border border-[#E2E8F0] p-3 shadow-xl z-50 ${
+                  activeDropdown === 'arabic'
+                    ? 'opacity-100 visible pointer-events-auto'
+                    : 'opacity-0 invisible pointer-events-none'
+                }`}
+                aria-hidden={activeDropdown !== 'arabic'}
+                role="menu"
+              >
                   <div className="pb-2 border-b border-[#E2E8F0] mb-2 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
                       Arab World &amp; GCC
@@ -475,8 +491,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                       </a>
                     ))}
                   </div>
-                </div>
-              )}
+              </div>
             </div>
           </nav>
 
@@ -515,8 +530,12 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
       </div>
 
       {/* Mobile Menu Drawer */}
-      {mobileMenuOpen && (
-        <div className="xl:hidden bg-[#0F172A] border-b border-slate-800 max-h-[85vh] overflow-y-auto px-4 py-4 space-y-3 shadow-2xl">
+      <div
+        className={`xl:hidden bg-[#0F172A] border-b border-slate-800 max-h-[85vh] overflow-y-auto px-4 py-4 space-y-3 shadow-2xl ${
+          mobileMenuOpen ? '' : 'hidden'
+        }`}
+        aria-hidden={!mobileMenuOpen}
+      >
           <div className="grid grid-cols-2 gap-2 pb-3 border-b border-slate-800 text-sm">
             <a href="/" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">Home</a>
             <a href="/about-us/" target="_blank" rel="noopener noreferrer" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">About Us</a>
@@ -535,22 +554,20 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <span>Services (Separate Web Pages)</span>
               <ChevronDown className={`w-4 h-4 text-[#94A3B8] transition-transform ${mobileExpandedSection === 'services' ? 'rotate-180' : ''}`} />
             </button>
-            {mobileExpandedSection === 'services' && (
-              <div className="pl-2 space-y-1 mt-1 border-l-2 border-[#1D4ED8]">
-                {servicesList.map((svc) => (
-                  <a
-                    key={svc.path}
-                    href={svc.path}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full text-left py-1.5 px-2 text-xs text-[#94A3B8] hover:text-white flex items-center justify-between"
-                  >
-                    <span>{svc.name}</span>
-                    <ExternalLink className="w-2.5 h-2.5 text-slate-500" />
-                  </a>
-                ))}
-              </div>
-            )}
+            <div className={`pl-2 space-y-1 mt-1 border-l-2 border-[#1D4ED8] ${mobileExpandedSection === 'services' ? '' : 'hidden'}`}>
+              {servicesList.map((svc) => (
+                <a
+                  key={svc.path}
+                  href={svc.path}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full text-left py-1.5 px-2 text-xs text-[#94A3B8] hover:text-white flex items-center justify-between"
+                >
+                  <span>{svc.name}</span>
+                  <ExternalLink className="w-2.5 h-2.5 text-slate-500" />
+                </a>
+              ))}
+            </div>
           </div>
 
           {/* Accordion: USA States */}
@@ -562,8 +579,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <span>🇺🇸 USA (Top 20 States Pages)</span>
               <ChevronDown className={`w-4 h-4 text-[#94A3B8] transition-transform ${mobileExpandedSection === 'usa' ? 'rotate-180' : ''}`} />
             </button>
-            {mobileExpandedSection === 'usa' && (
-              <div className="pl-2 mt-1 border-l-2 border-[#1D4ED8] space-y-2">
+            <div className={`pl-2 mt-1 border-l-2 border-[#1D4ED8] space-y-2 ${mobileExpandedSection === 'usa' ? '' : 'hidden'}`}>
                 <div className="flex items-center flex-wrap gap-2 pt-1 pb-1 text-xs">
                   <a href="/new-york/" target="_blank" rel="noopener noreferrer" className="text-blue-300 font-semibold hover:underline">NYC 10001</a>
                   <span className="text-slate-600">·</span>
@@ -624,8 +640,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     </a>
                   ))}
                 </div>
-              </div>
-            )}
+            </div>
           </div>
 
           {/* Accordion: LATAM Countries */}
@@ -637,21 +652,19 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <span>🌎 LATAM Countries Pages</span>
               <ChevronDown className={`w-4 h-4 text-[#94A3B8] transition-transform ${mobileExpandedSection === 'latam' ? 'rotate-180' : ''}`} />
             </button>
-            {mobileExpandedSection === 'latam' && (
-              <div className="grid grid-cols-2 gap-1 pl-2 mt-1 border-l-2 border-[#1D4ED8]">
-                {LATAM_COUNTRIES.map((ct) => (
-                  <a
-                    key={ct}
-                    href={formatSlug(ct)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white truncate"
-                  >
-                    {ct}
-                  </a>
-                ))}
-              </div>
-            )}
+            <div className={`grid-cols-2 gap-1 pl-2 mt-1 border-l-2 border-[#1D4ED8] ${mobileExpandedSection === 'latam' ? 'grid' : 'hidden'}`}>
+              {LATAM_COUNTRIES.map((ct) => (
+                <a
+                  key={ct}
+                  href={formatSlug(ct)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white truncate"
+                >
+                  {ct}
+                </a>
+              ))}
+            </div>
           </div>
 
           {/* Accordion: EU */}
@@ -663,21 +676,19 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <span>🇪🇺 EU (France, Germany, Spain, Swiss, Poland)</span>
               <ChevronDown className={`w-4 h-4 text-[#94A3B8] transition-transform ${mobileExpandedSection === 'eu' ? 'rotate-180' : ''}`} />
             </button>
-            {mobileExpandedSection === 'eu' && (
-              <div className="grid grid-cols-2 gap-1 pl-2 mt-1 border-l-2 border-[#1D4ED8]">
-                {EU_COUNTRIES.map((ct) => (
-                  <a
-                    key={ct}
-                    href={formatSlug(ct)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white"
-                  >
-                    {ct}
-                  </a>
-                ))}
-              </div>
-            )}
+            <div className={`grid-cols-2 gap-1 pl-2 mt-1 border-l-2 border-[#1D4ED8] ${mobileExpandedSection === 'eu' ? 'grid' : 'hidden'}`}>
+              {EU_COUNTRIES.map((ct) => (
+                <a
+                  key={ct}
+                  href={formatSlug(ct)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white"
+                >
+                  {ct}
+                </a>
+              ))}
+            </div>
           </div>
 
           {/* Accordion: Arabic */}
@@ -689,21 +700,19 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <span>🌍 Arab World (GCC &amp; MENA)</span>
               <ChevronDown className={`w-4 h-4 text-[#94A3B8] transition-transform ${mobileExpandedSection === 'arabic' ? 'rotate-180' : ''}`} />
             </button>
-            {mobileExpandedSection === 'arabic' && (
-              <div className="grid grid-cols-2 gap-1 pl-2 mt-1 border-l-2 border-[#1D4ED8]">
-                {ARABIC_COUNTRIES.map((ct) => (
-                  <a
-                    key={ct}
-                    href={formatSlug(ct)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white truncate"
-                  >
-                    {ct}
-                  </a>
-                ))}
-              </div>
-            )}
+            <div className={`grid-cols-2 gap-1 pl-2 mt-1 border-l-2 border-[#1D4ED8] ${mobileExpandedSection === 'arabic' ? 'grid' : 'hidden'}`}>
+              {ARABIC_COUNTRIES.map((ct) => (
+                <a
+                  key={ct}
+                  href={formatSlug(ct)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white truncate"
+                >
+                  {ct}
+                </a>
+              ))}
+            </div>
           </div>
 
           {/* WhatsApp Direct Action in mobile */}
@@ -718,8 +727,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <span>Chat on WhatsApp (+91-9521186150)</span>
             </a>
           </div>
-        </div>
-      )}
+      </div>
     </header>
   );
 };

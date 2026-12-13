@@ -575,9 +575,9 @@ export const ServicesOverviewContent: React.FC = () => {
             <span className="font-semibold text-blue-300 bg-blue-950/80 px-3 py-1 rounded-md border border-blue-700/60 uppercase tracking-[0.06em]">
               Multilingual Digital Marketing &amp; Custom Engineering
             </span>
-            <span aria-hidden="true" className="text-slate-500">·</span>
+            <span aria-hidden="true" className="text-slate-400">·</span>
             <span className="text-amber-300 font-mono font-semibold">Packages from $500</span>
-            <span aria-hidden="true" className="text-slate-500">·</span>
+            <span aria-hidden="true" className="text-slate-400">·</span>
             <span className="text-slate-300 font-medium">15+ Years SEO Experience</span>
           </div>
 
@@ -613,7 +613,7 @@ export const ServicesOverviewContent: React.FC = () => {
 
             <a
               href="tel:+919521186150"
-              className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/15 transition-all duration-200"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-semibold text-white bg-white/10 hover:bg-[#0F172A]/15 border border-white/15 transition-all duration-200"
             >
               <Phone className="w-4 h-4 text-amber-400" />
               <span>Call +91-9521186150</span>
@@ -666,7 +666,7 @@ export const ServicesOverviewContent: React.FC = () => {
         <div className="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs space-y-5">
           <div className="flex items-center justify-between flex-wrap gap-2">
             <h3 className="text-xl sm:text-2xl font-bold text-[#0F172A]">How we work</h3>
-            <span className="text-xs font-mono font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200/70">
+            <span className="text-xs font-mono font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200">
               5-Stage Delivery Process
             </span>
           </div>
@@ -749,7 +749,7 @@ export const ServicesOverviewContent: React.FC = () => {
               <div className="space-y-3.5">
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex items-start gap-3">
-                    <span className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200/80 text-[#1D4ED8] font-mono text-xs font-bold flex items-center justify-center shrink-0 tabular-nums mt-0.5">
+                    <span className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200 text-[#1D4ED8] font-mono text-xs font-bold flex items-center justify-center shrink-0 tabular-nums mt-0.5">
                       {String(svc.number).padStart(2, '0')}
                     </span>
                     <h3
@@ -815,7 +815,7 @@ export const ServicesOverviewContent: React.FC = () => {
         <div className="overflow-x-auto rounded-xl border border-[#E2E8F0]">
           <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#0F172A] text-white">
+              <tr className="bg-[#F8FAFC] text-[#0F172A]">
                 <th scope="col" className="py-3.5 px-4 font-semibold">
                   Industry
                 </th>
@@ -855,7 +855,7 @@ export const ServicesOverviewContent: React.FC = () => {
           <div className="overflow-x-auto rounded-xl border border-[#E2E8F0]">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#0F172A] text-white">
+                <tr className="bg-[#F8FAFC] text-[#0F172A]">
                   <th scope="col" className="py-3 px-4 font-semibold">
                     Market
                   </th>
@@ -886,25 +886,25 @@ export const ServicesOverviewContent: React.FC = () => {
 
         <section
           aria-labelledby="future-strategies-heading"
-          className="lg:col-span-5 p-6 sm:p-8 rounded-2xl bg-[#0F172A] text-slate-200 border border-slate-800 shadow-sm flex flex-col justify-between space-y-5"
+          className="lg:col-span-5 p-6 sm:p-8 rounded-2xl bg-[#F8FAFC] text-[#334155] border border-[#E2E8F0] shadow-sm flex flex-col justify-between space-y-5"
         >
           <div className="space-y-4">
-            <div className="inline-flex items-center gap-2 text-xs font-semibold text-amber-400 uppercase tracking-[0.08em]">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold text-[#B45309] uppercase tracking-[0.08em]">
               <TrendingUp className="w-4 h-4" />
               <span>Search + AI Readiness</span>
             </div>
-            <h2 id="future-strategies-heading" className="text-2xl font-bold text-white tracking-tight">
+            <h2 id="future-strategies-heading" className="text-2xl font-bold text-[#0F172A] tracking-tight">
               Future-ready strategies to grow your business
             </h2>
-            <p className="text-sm text-slate-300 leading-[1.7]">
-              Search is spreading across Google, social platforms and AI assistants. AI now ranks sixth among brand research channels, used by <strong className="text-white">26.0% of online adults</strong>, while search engines remain first. We help you prepare for both:
+            <p className="text-sm text-[#334155] leading-[1.7]">
+              Search is spreading across Google, social platforms and AI assistants. AI now ranks sixth among brand research channels, used by <strong className="text-[#0F172A]">26.0% of online adults</strong>, while search engines remain first. We help you prepare for both:
             </p>
             <ul className="space-y-3 pt-1">
               {FUTURE_STRATEGIES.map((item) => (
-                <li key={item.title} className="flex items-start gap-2.5 text-sm text-slate-300 leading-relaxed">
-                  <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0 mt-1" />
+                <li key={item.title} className="flex items-start gap-2.5 text-sm text-[#334155] leading-relaxed">
+                  <CheckCircle2 className="w-4 h-4 text-[#1D4ED8] shrink-0 mt-1" />
                   <span>
-                    <strong className="text-white font-semibold">{item.title}:</strong> {item.desc}
+                    <strong className="text-[#0F172A] font-semibold">{item.title}:</strong> {item.desc}
                   </span>
                 </li>
               ))}
@@ -933,7 +933,7 @@ export const ServicesOverviewContent: React.FC = () => {
           <div className="overflow-x-auto rounded-xl border border-[#E2E8F0]">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#0F172A] text-white">
+                <tr className="bg-[#F8FAFC] text-[#0F172A]">
                   <th scope="col" className="py-3.5 px-4 font-semibold">Package</th>
                   <th scope="col" className="py-3.5 px-4 font-semibold">Price (USD)</th>
                   <th scope="col" className="py-3.5 px-4 font-semibold">Best for</th>
@@ -977,7 +977,7 @@ export const ServicesOverviewContent: React.FC = () => {
           <div className="overflow-x-auto rounded-xl border border-[#E2E8F0]">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#0F172A] text-white">
+                <tr className="bg-[#F8FAFC] text-[#0F172A]">
                   <th scope="col" className="py-3.5 px-4 font-semibold">Service</th>
                   <th scope="col" className="py-3.5 px-4 font-semibold">Starting price (USD)</th>
                   <th scope="col" className="py-3.5 px-4 font-semibold">Billing</th>
@@ -1001,7 +1001,7 @@ export const ServicesOverviewContent: React.FC = () => {
             </p>
             <a
               href="#inquiry-form"
-              className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-xs font-semibold whitespace-nowrap transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-semibold whitespace-nowrap transition-colors"
             >
               <span>Request your fixed quote</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -1038,7 +1038,7 @@ export const ServicesOverviewContent: React.FC = () => {
                       <Star key={idx} className="w-3.5 h-3.5 fill-current" />
                     ))}
                   </div>
-                  <Quote className="w-5 h-5 text-blue-100" aria-hidden="true" />
+                  <Quote className="w-5 h-5 text-blue-500/20" aria-hidden="true" />
                 </div>
                 <blockquote className="text-sm text-[#334155] leading-[1.7]">
                   &ldquo;{review.quote}&rdquo;
@@ -1074,13 +1074,13 @@ export const ServicesOverviewContent: React.FC = () => {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
-                    className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                    className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                   >
                     <span className="text-sm sm:text-base font-bold text-[#0F172A] leading-snug">
                       {item.q}
                     </span>
                     <ChevronDown
-                      className={`w-4 h-4 text-[#1D4ED8] shrink-0 transition-transform duration-200 ${
+                      className={`w-4 h-4 text-blue-400 shrink-0 transition-transform duration-200 ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                     />
@@ -1100,17 +1100,17 @@ export const ServicesOverviewContent: React.FC = () => {
       {/* 9. Closing CTA Banner */}
       <section
         aria-labelledby="grow-cta-heading"
-        className="rounded-2xl bg-[#0F172A] text-white p-6 sm:p-10 border border-slate-800 shadow-lg flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+        className="rounded-2xl bg-[#F8FAFC] text-[#0F172A] p-6 sm:p-10 border border-[#E2E8F0] shadow-lg flex flex-col lg:flex-row lg:items-center justify-between gap-6"
       >
         <div className="space-y-2.5 max-w-2xl">
           <div className="inline-flex items-center gap-2 text-xs font-semibold text-blue-300 uppercase tracking-[0.08em]">
             <Search className="w-4 h-4" />
             <span>Start Your International Growth Plan</span>
           </div>
-          <h2 id="grow-cta-heading" className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+          <h2 id="grow-cta-heading" className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Grow your business with UDMIDEAS
           </h2>
-          <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <p className="text-sm sm:text-base text-[#334155] leading-relaxed">
             Ready for your next market? Hire our web design, web development and SEO company for multilingual digital marketing services built around your goals.
           </p>
         </div>
@@ -1126,9 +1126,9 @@ export const ServicesOverviewContent: React.FC = () => {
 
           <a
             href="tel:+919521186150"
-            className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm transition-all"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-slate-200 hover:bg-[#F1F5F9]/15 border border-[#CBD5E1] text-[#0F172A] font-semibold text-sm transition-all"
           >
-            <Phone className="w-4 h-4 text-emerald-400" />
+            <Phone className="w-4 h-4 text-emerald-700" />
             <span>Call: +91-9521186150</span>
           </a>
         </div>

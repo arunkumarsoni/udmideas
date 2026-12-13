@@ -17,7 +17,7 @@ export const WebDevelopmentSection: React.FC<WebDevelopmentSectionProps> = ({
   onOpenContact
 }) => {
   return (
-    <section id="web-development" className="py-20 lg:py-24 bg-[#F8FAFC] border-b border-[#E2E8F0]">
+    <section id="web-development" className="py-20 lg:py-24 bg-white border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mb-14 text-left">
@@ -39,7 +39,7 @@ export const WebDevelopmentSection: React.FC<WebDevelopmentSectionProps> = ({
           {WEB_SERVICES_BLOCKS.map((block, idx) => (
             <div
               key={block.id}
-              className="bg-white rounded-xl border border-[#E2E8F0] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30 group text-left"
+              className="bg-white rounded-xl border border-[#E2E8F0] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30 group text-left"
             >
               <div>
                 {/* Numbered Prefix & Badge */}

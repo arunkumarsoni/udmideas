@@ -183,7 +183,7 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
   }
 
   return (
-    <article className="pt-28 pb-24 min-h-screen bg-[#F8FAFC] text-[#475569] text-left">
+    <article className="pt-28 pb-24 min-h-screen bg-white text-[#475569] text-left">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb Navigation with clean internal links */}
         <nav aria-label="Breadcrumb" className="flex items-center justify-between pb-6 mb-8 border-b border-[#E2E8F0] text-xs">
@@ -199,7 +199,7 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
               Home
             </a>
             <span aria-hidden="true">/</span>
-            <span className="text-slate-500 capitalize">{page.category.replace('-', ' ')}</span>
+            <span className="text-[#475569] capitalize">{page.category.replace('-', ' ')}</span>
             <span aria-hidden="true">/</span>
             <span className="text-[#1D4ED8] font-semibold truncate max-w-[200px] sm:max-w-none">
               {page.path}
@@ -223,7 +223,7 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
         {page.path !== '/services/' && page.path !== '/arab-world/' && page.path !== '/usa/' && page.path !== '/eu/' && page.path !== '/latam/' && page.path !== '/ecuador/' && page.path !== '/israel/' && page.path !== '/mexico/' && page.path !== '/argentina/' && page.path !== '/peru/' && page.path !== '/costa-rica/' && page.path !== '/uruguay/' && page.path !== '/dominican-republic/' && page.path !== '/guatemala/' && page.path !== '/france/' && page.path !== '/germany/' && page.path !== '/spain/' && page.path !== '/switzerland/' && page.path !== '/poland/' && page.path !== '/uae/' && page.path !== '/oman/' && page.path !== '/iran/' && page.path !== '/bahrain/' && page.path !== '/yemen/' && page.path !== '/saudi-arabia/' && page.path !== '/qatar/' && page.path !== '/morocco/' && page.path !== '/egypt/' && page.path !== '/iraq/' && page.path !== '/about-us/' && page.path !== '/new-york/' && page.path !== '/california/' && page.path !== '/texas/' && page.path !== '/florida/' && page.path !== '/illinois/' && page.path !== '/pennsylvania/' && page.path !== '/ohio/' && page.path !== '/georgia/' && page.path !== '/north-carolina/' && page.path !== '/michigan/' && (
           <header className="max-w-4xl space-y-4 mb-12">
             <div className="flex flex-wrap items-center gap-2 text-xs text-[#475569]">
-              <span className="font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200/80 uppercase tracking-[0.06em]">
+              <span className="font-semibold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200 uppercase tracking-[0.06em]">
                 {page.kicker}
               </span>
               <span aria-hidden="true">·</span>
@@ -254,9 +254,9 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
                 href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20your%20services%20from%20page:%20"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold text-[#0F172A] bg-white hover:bg-slate-50 border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold text-[#0F172A] bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200"
               >
-                <MessageCircle className="w-4 h-4 text-emerald-600" />
+                <MessageCircle className="w-4 h-4 text-emerald-700" />
                 <span>WhatsApp: +91-9521186150</span>
               </a>
             </div>
@@ -655,7 +655,7 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
               {page.features.map((feat, idx) => (
                 <div
                   key={idx}
-                  className="p-6 rounded-xl bg-white border border-[#E2E8F0] flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30"
+                  className="p-6 rounded-xl bg-white border border-[#E2E8F0] flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30"
                 >
                   <div>
                     <div className="text-xs font-mono text-[#1D4ED8] font-bold mb-2 tabular-nums">

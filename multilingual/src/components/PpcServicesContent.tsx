@@ -441,7 +441,7 @@ export const PpcServicesContent: React.FC = () => {
           <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Pay per click services put your business in front of buyers at the exact moment they search, watch, or shop, and you pay only when someone clicks. At UDMIDEAS, we deliver pay per click services on Google Ads and YouTube for businesses in the USA, Latin America, and worldwide, backed by 15+ years of digital marketing experience.
           </p>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Good PPC is not about spending more. It is about matching the right goal to the right campaign type, sending the click to a page that converts, and measuring every single dollar. Poor setup wastes budget fast, and most accounts we audit have the same problems: wrong objective, weak product data, and landing pages that do not match the ad.
           </p>
           <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
@@ -454,7 +454,7 @@ export const PpcServicesContent: React.FC = () => {
           {whatWeDoList.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="flex items-center gap-2 text-sm font-bold text-[#0F172A]">
                 <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
@@ -477,7 +477,7 @@ export const PpcServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             PPC Statistics: Why Pay Per Click Services Work
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Paid search puts your business in front of people who are ready to act. These verified figures explain why pay per click services remain an indispensable growth engine:
           </p>
         </div>
@@ -494,14 +494,14 @@ export const PpcServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {ppcStats.map((stat, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold text-[#0F172A]">
                     {stat.stat}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-emerald-700 whitespace-nowrap">
                     {stat.figure}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] text-xs whitespace-nowrap">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs whitespace-nowrap">
                     {stat.source}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
@@ -513,7 +513,7 @@ export const PpcServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           <strong>The lesson:</strong> PPC rewards precision. Commercial intent, message match, and landing page quality decide the financial outcome, not budget size alone. Figures are approximate and compiled from public industry benchmarks.
         </p>
       </section>
@@ -527,7 +527,7 @@ export const PpcServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             7 Proven Benefits of Pay Per Click Services
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             For a Texas dental clinic, a Mexican online store, or a US SaaS company, the commercial return is concrete: qualified buyers, measured acquisition cost, and transparent numbers:
           </p>
         </div>
@@ -536,7 +536,7 @@ export const PpcServicesContent: React.FC = () => {
           {benefits.map((b) => (
             <div
               key={b.num}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all flex flex-col justify-between"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="font-mono text-xs font-bold text-emerald-700 mb-2">
@@ -557,13 +557,13 @@ export const PpcServicesContent: React.FC = () => {
       {/* 4. PPC Campaign Objectives: Which Goal Fits Your Business? */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Strategic Alignment
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             PPC Campaign Objectives: Which Goal Fits Your Business?
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Every profitable campaign starts with one crystal-clear objective. We select your objective first, then configure campaign types and smart bidding algorithms to match:
           </p>
         </div>
@@ -580,7 +580,7 @@ export const PpcServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {campaignObjectives.map((obj, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {obj.objective}
                   </td>
@@ -599,8 +599,8 @@ export const PpcServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <div className="p-5 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-700 leading-relaxed flex items-start gap-3">
-          <AlertTriangle className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
+        <div className="p-5 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-[#B45309] leading-relaxed flex items-start gap-3">
+          <AlertTriangle className="w-5 h-5 text-[#B45309] shrink-0 mt-0.5" />
           <div>
             <strong className="text-[#0F172A]">A common industry mistake to avoid:</strong> Choosing a "Website Traffic" campaign objective when the actual commercial goal is lead generation or sales. Traffic campaigns optimize for the cheapest possible clicks, not buyers. At UDMIDEAS, we install conversion tracking first so Google's AI learns exclusively from the actions that generate revenue.
           </div>
@@ -616,7 +616,7 @@ export const PpcServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Google Ads Campaign Types: Which Is Better for Whom?
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             No single campaign type is universally best for every business. This breakdown shows exactly where each format fits:
           </p>
         </div>
@@ -633,7 +633,7 @@ export const PpcServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {campaignTypesComparison.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.type}
                   </td>
@@ -674,7 +674,7 @@ export const PpcServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Display vs Video vs Text Ads: Which Is Best?
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             For direct customer inquiries and sales, text ads on Google Search are almost always best because the buyer is actively searching for your service. Video and display ads excel at building authority and remarketing:
           </p>
         </div>
@@ -691,14 +691,14 @@ export const PpcServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {formatComparison.map((fmt, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {fmt.format}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 text-[#0F172A] text-xs">
                     {fmt.strength}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] text-xs">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
                     {fmt.weakness}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 text-emerald-700 text-xs font-semibold">
@@ -714,7 +714,7 @@ export const PpcServicesContent: React.FC = () => {
           <p>
             <strong className="text-[#0F172A]">Why this multi-format sequence works:</strong> A text ad solves an immediate commercial need today. A video explains complex services and builds trust. A display banner reminds past visitors. A customer might first watch your video, see a display banner on a news site, and finally click your Search ad when ready to buy.
           </p>
-          <p className="text-[#64748B] font-medium">
+          <p className="text-[#475569] font-medium">
             <strong className="text-emerald-700">Our agency rule:</strong> Always start with Search or Shopping to generate immediate revenue. Introduce Video and Display once tracking is mature and you have an audience pool to remarket to.
           </p>
         </div>
@@ -729,7 +729,7 @@ export const PpcServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             How We Set Up PPC Campaigns: Our 10-Step Process
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Every dollar of ad spend is engineered for maximum return through this rigorous 10-step protocol:
           </p>
         </div>
@@ -738,7 +738,7 @@ export const PpcServicesContent: React.FC = () => {
           {tenStepsProcess.map((step) => (
             <div
               key={step.step}
-              className="p-4 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 flex flex-col justify-between hover:border-blue-600/30 transition-all"
+              className="p-4 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all"
             >
               <div>
                 <div className="font-mono text-xs font-bold text-emerald-700 mb-1">
@@ -782,7 +782,7 @@ export const PpcServicesContent: React.FC = () => {
               <span className="font-mono text-xs text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Step 1</span>
               <span>Strategic Product Planning</span>
             </h3>
-            <ul className="text-xs text-[#475569] space-y-1.5 pl-4 list-disc marker:text-emerald-600">
+            <ul className="text-xs text-[#475569] space-y-1.5 pl-4 list-disc marker:text-emerald-700">
               <li>Prioritize best sellers, high-inventory items, and top-margin products first.</li>
               <li>Benchmark shipping speed, return policies, and pricing directly against top market competitors.</li>
               <li>Establish realistic target return on ad spend (ROAS) or target cost per acquisition (tCPA).</li>
@@ -796,7 +796,7 @@ export const PpcServicesContent: React.FC = () => {
               <span className="font-mono text-xs text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Step 2</span>
               <span>Set Up & Configure Google Merchant Center</span>
             </h3>
-            <ol className="text-xs text-[#475569] space-y-1.5 pl-4 list-decimal marker:text-emerald-600">
+            <ol className="text-xs text-[#475569] space-y-1.5 pl-4 list-decimal marker:text-emerald-700">
               <li>Create your Merchant Center account, verify site ownership, and claim your canonical web domain.</li>
               <li>Input verified business details, tax configurations, and comprehensive shipping and return policies.</li>
               <li>Link Google Merchant Center seamlessly to your Google Ads account and GA4 property.</li>
@@ -822,7 +822,7 @@ export const PpcServicesContent: React.FC = () => {
                 </thead>
                 <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
                   {shoppingFeedRules.map((rule, idx) => (
-                    <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                    <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                       <td className="py-3 px-4 sm:px-6 font-mono font-bold text-emerald-700 whitespace-nowrap">
                         {rule.attr}
                       </td>
@@ -845,7 +845,7 @@ export const PpcServicesContent: React.FC = () => {
               <span className="font-mono text-xs text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Step 4</span>
               <span>Verify On-Page Website Compliance</span>
             </h3>
-            <p className="text-xs text-[#64748B]">
+            <p className="text-xs text-[#475569]">
               Google rigorously crawls your site to cross-check feed attributes. A price mismatch or hidden return policy can trigger account suspension. We verify:
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs text-[#475569] pt-1">
@@ -877,7 +877,7 @@ export const PpcServicesContent: React.FC = () => {
             <p>
               We segment catalogs with custom labels (e.g. Top Sellers, High Margin, Clearance), add negative keywords for low-intent terms like "free" or "repair", rewrite search titles, replace unappealing photos, pause wasteful items, and A/B test Standard Shopping against Performance Max.
             </p>
-            <p className="text-[#64748B] italic">
+            <p className="text-[#475569] italic">
               <strong>Real-World Feed Example:</strong> A leather bag brand in Mexico upgraded an unoptimized title from "Bag 101" to "Women's Brown Leather Crossbody Bag, Adjustable Strap, 10 inch". The product immediately started matching search queries like "brown leather crossbody bag", driving a 180% surge in qualified buyer clicks.
             </p>
           </div>
@@ -887,13 +887,13 @@ export const PpcServicesContent: React.FC = () => {
       {/* 9. Case Study Example and Client Reviews */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Verified Proof & Results
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Case Study: Texas Dental Clinic & Client Feedback
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             <strong>Goal:</strong> Generate high-value dental implant consultations while cutting cost per lead in half.
           </p>
         </div>
@@ -904,18 +904,18 @@ export const PpcServicesContent: React.FC = () => {
             <thead className="bg-[#F8FAFC] border-b border-[#E2E8F0] text-[#475569] font-semibold uppercase text-[11px] tracking-wider">
               <tr>
                 <th className="py-3.5 px-4 sm:px-6">Campaign Performance Metric</th>
-                <th className="py-3.5 px-4 sm:px-6 text-[#64748B]">Month 1 Baseline</th>
+                <th className="py-3.5 px-4 sm:px-6 text-[#475569]">Month 1 Baseline</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">Month 3 Optimized</th>
                 <th className="py-3.5 px-4 sm:px-6">Outcome Analysis</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {caseStudyMetrics.map((m, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A]">
                     {m.metric}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] font-mono">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] font-mono">
                     {m.m1}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 text-emerald-700 font-mono font-bold text-sm">
@@ -949,7 +949,7 @@ export const PpcServicesContent: React.FC = () => {
                       {rev.location}
                     </span>
                   </div>
-                  <div className="text-[11px] font-mono text-[#64748B]">
+                  <div className="text-[11px] font-mono text-[#475569]">
                     {rev.service}
                   </div>
                   <p className="text-xs text-[#475569] leading-relaxed italic">
@@ -971,7 +971,7 @@ export const PpcServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Our 90-Day Pay Per Click Services Plan
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Google's machine learning requires real conversion data to optimize bidding. The first 30 days build the foundation, months two and three systematically drive down acquisition costs:
           </p>
         </div>
@@ -980,14 +980,14 @@ export const PpcServicesContent: React.FC = () => {
           {ninetyDayPlan.map((phase, idx) => (
             <div
               key={idx}
-              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 transition-all"
+              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all"
             >
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-mono text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded border border-emerald-200">
                     {phase.timeline}
                   </span>
-                  <span className="text-xs font-mono text-[#64748B] font-bold">
+                  <span className="text-xs font-mono text-[#475569] font-bold">
                     {phase.phase}
                   </span>
                 </div>
@@ -1034,7 +1034,7 @@ export const PpcServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {geographicMarkets.map((geo, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {geo.region}
                   </td>
@@ -1117,7 +1117,7 @@ export const PpcServicesContent: React.FC = () => {
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <div className="flex items-start gap-3">
                     <span className="text-xs font-mono font-bold text-emerald-700 shrink-0 mt-0.5">
@@ -1127,7 +1127,7 @@ export const PpcServicesContent: React.FC = () => {
                       {faq.q}
                     </span>
                   </div>
-                  <div className="text-[#64748B] shrink-0">
+                  <div className="text-[#475569] shrink-0">
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-emerald-700" />
                     ) : (
@@ -1148,7 +1148,7 @@ export const PpcServicesContent: React.FC = () => {
       </section>
 
       {/* 14. Conclusion: Pay Only for Clicks That Grow Your Business */}
-      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-emerald-50/70 via-white to-blue-50/40 border border-emerald-200 text-center space-y-6">
+      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-emerald-50/80 via-white to-blue-50/80 border border-emerald-200 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-xs font-semibold">
           <Clock className="w-3.5 h-3.5" />
           <span>High-ROAS Google Ads Management</span>

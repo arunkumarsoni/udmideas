@@ -337,7 +337,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             How Digital Marketing Services Grow Businesses: Key Statistics
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Digital channels now take about 69% of global advertising spend, so a business without a digital plan is absent from where most buyers look. These figures show why companies invest in digital marketing services:
           </p>
         </div>
@@ -353,14 +353,14 @@ export const DigitalMarketingServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {keyStatistics.map((item, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold text-[#0F172A]">
                     {item.stat}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-emerald-700 whitespace-nowrap">
                     {item.figure}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] text-xs">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
                     {item.source}
                   </td>
                 </tr>
@@ -387,7 +387,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
               <span><strong>Speed and trust decide conversions:</strong> A slow or thin website wastes every click you pay for.</span>
             </li>
           </ul>
-          <p className="text-xs text-[#64748B] italic pt-1">
+          <p className="text-xs text-[#475569] italic pt-1">
             Forecasts differ by publisher because each counts channels differently, so treat the numbers as a range and refresh them each quarter.
           </p>
         </div>
@@ -402,7 +402,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Our Digital Marketing Services at UDMIDEAS
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We offer seven connected digital marketing services. You can buy one, or combine them into a single growth plan:
           </p>
         </div>
@@ -413,7 +413,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 hover:bg-white transition-all group"
+                className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 hover:bg-[#F1F5F9] transition-all group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
@@ -446,7 +446,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
             );
           })}
         </div>
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           Every service comes with a monthly report that links activity to enquiries, calls and sales.
         </p>
       </section>
@@ -454,13 +454,13 @@ export const DigitalMarketingServicesContent: React.FC = () => {
       {/* 5. SEO vs SMM vs PPC Comparison Table */}
       <section className="space-y-4">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Strategic Channel Evaluation
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             SEO vs SMM vs PPC: Which Digital Marketing Service Is Best?
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             SEO is best for long-term, low-cost growth, PPC is best for fast leads, and SMM is best for brand awareness and community. Most businesses get the strongest results by combining all three:
           </p>
         </div>
@@ -472,12 +472,12 @@ export const DigitalMarketingServicesContent: React.FC = () => {
                 <th className="py-3.5 px-4 sm:px-6">Factor</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">SEO</th>
                 <th className="py-3.5 px-4 sm:px-6 text-[#1D4ED8]">SMM</th>
-                <th className="py-3.5 px-4 sm:px-6 text-purple-700">PPC</th>
+                <th className="py-3.5 px-4 sm:px-6 text-indigo-700">PPC</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {channelComparison.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.factor}
                   </td>
@@ -506,7 +506,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
               <span><strong>Choose SEO first</strong> if you want lasting growth and can wait a few months.</span>
             </li>
             <li className="flex items-start gap-2">
-              <span className="text-purple-700 font-bold">•</span>
+              <span className="text-indigo-700 font-bold">•</span>
               <span><strong>Choose PPC first</strong> if you need leads this week or are testing a new offer.</span>
             </li>
             <li className="flex items-start gap-2">
@@ -514,7 +514,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
               <span><strong>Choose SMM first</strong> if your product is visual or your audience discovers brands on social platforms.</span>
             </li>
           </ul>
-          <p className="text-xs text-[#64748B] leading-relaxed pt-1">
+          <p className="text-xs text-[#475569] leading-relaxed pt-1">
             We usually start clients with PPC for quick data while SEO and content build in the background. Social media then keeps the audience warm. After six months, the budget often shifts toward SEO because each organic lead costs less.
           </p>
         </div>
@@ -529,7 +529,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Worldwide Digital Marketing Services: LATAM, Europe and Arabic Markets
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We provide digital marketing services to clients worldwide, from our base in Jaipur, India. Our largest growth areas outside the USA are Latin America, Europe and the Arabic-speaking Gulf:
           </p>
         </div>
@@ -546,7 +546,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {worldwideMarkets.map((m, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {m.region}
                   </td>
@@ -591,7 +591,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
               <strong className="text-[#0F172A]">Polish:</strong> Google and Allegro marketplace optimisation with native Polish writers.
             </div>
           </div>
-          <p className="text-xs text-[#64748B] pt-1">
+          <p className="text-xs text-[#475569] pt-1">
             We also set up hreflang tags, so Google shows the correct language and country version to each visitor. Native editors review every page before it goes live.
           </p>
         </div>
@@ -606,7 +606,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Digital Marketing Services for Every Industry and Business Size
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We work with small, medium and large businesses. A local clinic needs calls and bookings. A large brand needs market share. The plan changes, but the method stays the same: research, build, test, report.
           </p>
         </div>
@@ -622,7 +622,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {industries.map((ind, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {ind.industry}
                   </td>
@@ -641,7 +641,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
         {/* Ecommerce Focus Box */}
         <div className="p-6 sm:p-8 rounded-2xl bg-white border border-[#E2E8F0] space-y-3">
           <h3 className="text-lg font-bold text-[#0F172A] flex items-center gap-2">
-            <ShoppingBag className="w-5 h-5 text-purple-700" />
+            <ShoppingBag className="w-5 h-5 text-indigo-700" />
             <span>Ecommerce digital marketing services</span>
           </h3>
           <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
@@ -673,7 +673,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
               <span>Multilingual store pages for European and Arabic shoppers</span>
             </div>
           </div>
-          <p className="text-xs text-[#64748B] italic pt-1">
+          <p className="text-xs text-[#475569] italic pt-1">
             We track cost per sale and ROAS weekly, and we cut spend on products that do not pay back.
           </p>
         </div>
@@ -682,13 +682,13 @@ export const DigitalMarketingServicesContent: React.FC = () => {
       {/* 8. Future Trends Table */}
       <section className="space-y-4">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-amber-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-[#B45309] uppercase tracking-wider mb-1">
             Looking Ahead: 2026 to 2030
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             The Future of Digital Marketing Services: Statistics to Watch
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Social, search and retail media will keep taking a larger share of advertising budgets, and AI search is changing how SEO works:
           </p>
         </div>
@@ -704,14 +704,14 @@ export const DigitalMarketingServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {futureTrends.map((t, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold text-[#0F172A]">
                     {t.trend}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-emerald-700 text-xs">
                     {t.forecast}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] text-xs">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
                     {t.source}
                   </td>
                 </tr>
@@ -751,7 +751,7 @@ export const DigitalMarketingServicesContent: React.FC = () => {
       </section>
 
       {/* 11. Conclusion & Call to Action */}
-      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-6">
+      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-xs font-semibold">
           <Clock className="w-3.5 h-3.5" />
           <span>Complimentary Comprehensive Digital Marketing Audit</span>

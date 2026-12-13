@@ -469,7 +469,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             How We Build: From First Call to a Site That Converts
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             A website only succeeds when rigorous discovery, custom clean code, and search engine architecture work in unison. Here is our exact 9-step delivery blueprint:
           </p>
         </div>
@@ -478,14 +478,14 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           {steps.map((s, idx) => (
             <div
               key={idx}
-              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 hover:bg-white transition-all group"
+              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 hover:bg-[#F1F5F9] transition-all group"
             >
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-xs font-mono font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded">
                     STEP {s.step}
                   </span>
-                  <CheckCircle2 className="w-4 h-4 text-slate-600 group-hover:text-emerald-700 transition-colors" />
+                  <CheckCircle2 className="w-4 h-4 text-[#475569] group-hover:text-emerald-300 transition-colors" />
                 </div>
                 <h3 className="text-base font-bold text-[#0F172A] mb-2 group-hover:text-[#1D4ED8] transition-colors">
                   {s.title}
@@ -525,7 +525,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           </div>
 
           <div className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
-            <div className="w-10 h-10 rounded-xl bg-purple-50 border border-purple-200 text-purple-700 flex items-center justify-center">
+            <div className="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-700 flex items-center justify-center">
               <Server className="w-5 h-5" />
             </div>
             <h3 className="text-lg font-bold text-[#0F172A]">PHP Frameworks (Laravel & CodeIgniter)</h3>
@@ -572,7 +572,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           </div>
 
           <div className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
-            <div className="flex items-center gap-2 text-purple-700 font-bold text-sm">
+            <div className="flex items-center gap-2 text-indigo-700 font-bold text-sm">
               <Bot className="w-4 h-4" />
               <span>2. Answer Engine Optimization (AEO)</span>
             </div>
@@ -602,7 +602,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             50-Year Internet History (1976 to 2027+): The Evolution of Web Architecture
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Understanding the five-decade evolution of the internet reveals why modern custom coding and AI generative readiness are critical for business longevity:
           </p>
         </div>
@@ -619,7 +619,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {internetHistory.map((item, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-emerald-700 whitespace-nowrap">
                     {item.era}
                   </td>
@@ -629,7 +629,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
                   <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
                     {item.tech}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] text-xs leading-relaxed">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs leading-relaxed">
                     {item.businessImpact}
                   </td>
                 </tr>
@@ -648,7 +648,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Key Benefits of Having a High-Performance Custom Website
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Why investing in a custom-coded web asset outperforms rented social media channels and off-the-shelf templates every single time:
           </p>
         </div>
@@ -664,7 +664,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {websiteBenefits.map((b, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
                     <span>{b.category}</span>
@@ -691,7 +691,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Website Packages & Pricing ($500 to $50,000)
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Every package includes <span className="text-emerald-700 font-bold">1 Year of Free Cloud Hosting</span> and <span className="text-emerald-700 font-bold">1 Year of Maintenance Support</span>. No hidden fees, no surprises.
           </p>
         </div>
@@ -703,7 +703,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
               className={`p-6 sm:p-8 rounded-3xl flex flex-col justify-between transition-all ${
                 pkg.popular
                   ? 'bg-white border-2 border-[#1D4ED8] shadow-lg'
-                  : 'bg-white border border-[#E2E8F0] hover:border-blue-600/30 hover:shadow-md'
+                  : 'bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 hover:shadow-md'
               }`}
             >
               <div>
@@ -722,12 +722,12 @@ export const WebsiteDesignServicesContent: React.FC = () => {
                 <div className="text-3xl sm:text-4xl font-black text-emerald-700 font-mono mb-3">
                   {pkg.price}
                 </div>
-                <p className="text-xs text-[#64748B] mb-6 leading-relaxed">
+                <p className="text-xs text-[#475569] mb-6 leading-relaxed">
                   <strong className="text-[#475569]">Target Fit:</strong> {pkg.idealFor}
                 </p>
 
                 <div className="space-y-2.5 mb-8">
-                  <div className="text-[11px] font-bold text-[#64748B] uppercase tracking-wider">
+                  <div className="text-[11px] font-bold text-[#475569] uppercase tracking-wider">
                     Included Features:
                   </div>
                   {pkg.features.map((feat, fIdx) => (
@@ -758,7 +758,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
       {/* 8. eCommerce Websites & eCommerce SEO */}
       <section className="p-8 sm:p-10 rounded-3xl bg-white border border-[#E2E8F0] space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Online Store Engineering
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -771,9 +771,9 @@ export const WebsiteDesignServicesContent: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
-            <ShoppingBag className="w-6 h-6 text-purple-700" />
+            <ShoppingBag className="w-6 h-6 text-indigo-700" />
             <h3 className="text-sm font-bold text-[#0F172A]">One-Page Frictionless Checkout</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
+            <p className="text-xs text-[#475569] leading-relaxed">
               Eliminate cart abandonment with streamlined, single-screen checkouts supporting Stripe, PayPal, Apple Pay, and local gateways.
             </p>
           </div>
@@ -781,7 +781,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
             <TrendingUp className="w-6 h-6 text-emerald-700" />
             <h3 className="text-sm font-bold text-[#0F172A]">Product Schema Markup</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
+            <p className="text-xs text-[#475569] leading-relaxed">
               Every SKU automatically renders JSON-LD product data with price, stock status, ratings, and variants for Google search snippets.
             </p>
           </div>
@@ -789,7 +789,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
             <Database className="w-6 h-6 text-[#1D4ED8]" />
             <h3 className="text-sm font-bold text-[#0F172A]">Instant Faceted Filtering</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
+            <p className="text-xs text-[#475569] leading-relaxed">
               Filter thousands of products by size, color, brand, and price without page reloads or lagging server roundtrips.
             </p>
           </div>
@@ -797,7 +797,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
             <Globe2 className="w-6 h-6 text-emerald-700" />
             <h3 className="text-sm font-bold text-[#0F172A]">Multi-Currency & Regional Tax</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
+            <p className="text-xs text-[#475569] leading-relaxed">
               Accept USD, EUR, GBP, AED, and local currencies with automated geo-location detection and compliant sales tax logic.
             </p>
           </div>
@@ -831,7 +831,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Client Reviews: Real Feedback From Businesses Worldwide
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             See what founders and business leaders across the USA, Middle East, Europe, and Latin America say about working directly with Arun:
           </p>
         </div>
@@ -840,10 +840,10 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           {reviews.map((rev, idx) => (
             <div
               key={idx}
-              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 transition-all text-left"
+              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all text-left"
             >
               <div>
-                <div className="flex items-center gap-1 text-amber-700 mb-3">
+                <div className="flex items-center gap-1 text-[#B45309] mb-3">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
                   ))}
@@ -856,7 +856,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
               <div className="pt-3 border-t border-[#E2E8F0]">
                 <div className="text-xs font-bold text-[#0F172A]">{rev.author}</div>
                 <div className="text-[11px] text-[#1D4ED8]">{rev.business}</div>
-                <div className="text-[11px] text-[#64748B] font-mono">{rev.location}</div>
+                <div className="text-[11px] text-[#475569] font-mono">{rev.location}</div>
               </div>
             </div>
           ))}
@@ -872,7 +872,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             30 Frequently Asked Questions About Our Web Design & Development Services
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Clear, transparent answers to every question about pricing, hosting, maintenance, tech stack, timelines, and post-launch support:
           </p>
         </div>
@@ -887,7 +887,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <div className="flex items-start gap-3">
                     <span className="text-xs font-mono font-bold text-[#1D4ED8] shrink-0 mt-0.5">
@@ -897,7 +897,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
                       {faq.q}
                     </span>
                   </div>
-                  <div className="text-[#64748B] shrink-0">
+                  <div className="text-[#475569] shrink-0">
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-emerald-700" />
                     ) : (
@@ -918,7 +918,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
       </section>
 
       {/* 12. Final Call to Action */}
-      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-6">
+      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-xs font-semibold">
           <Clock className="w-3.5 h-3.5" />
           <span>Quick 24-Hour Turnaround On Proposals</span>

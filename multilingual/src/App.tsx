@@ -12,7 +12,6 @@ import { ReviewsSlider } from './components/ReviewsSlider';
 import { SmmServicesSection } from './components/SmmServicesSection';
 import { EmpoweredBySlider } from './components/EmpoweredBySlider';
 import { LatestBlogsSection } from './components/LatestBlogsSection';
-import { MapUsaSection } from './components/MapUsaSection';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
@@ -30,6 +29,10 @@ const STATIC_FILE_REGEX = /\.(xml|txt|png|jpg|jpeg|gif|webp|ico|svg|js|css|json|
 const STRICT_SLUG_REGEX = /^[a-z0-9-]+$/;
 const LEGACY_REDIRECT_EXCLUSION_REGEX =
   /^(\/search(\/|$)|\/p(\/|$)|\/20(1[6-9]|2[0-6])(\/|$))|\.(html?|xml|txt)\/?$/i;
+const CANONICAL_PATH_ALIASES: Record<string, string> = {
+  '/about/': '/about-us/',
+  '/contact/': '/contact-us/'
+};
 
 /**
  * Returns true if the URL query string contains legacy/parameterized search or mobile
@@ -119,7 +122,52 @@ function getCanonicalPathname(rawPathname: string): string {
 }
 
 /**
- * Synchronizes window.location.pathname to lowercase with a trailing slash
+ * Resolves the primary canonical pathname for any valid active route:
+ * - Maps duplicate `/blog/:slug/` URLs to the post's primary root `customUrl` when defined.
+ * - Maps shorthand alias routes (`/about/` -> `/about-us/`, `/contact/` -> `/contact-us/`,
+ *   and any standalone alias whose `PageSEO.path` differs) to their primary sitemap path.
+ * - Keeps all other valid routes self-referencing with lowercase + trailing slash.
+ */
+function resolvePrimaryCanonicalPathname(rawPathname: string): string {
+  const normalizedPath = getCanonicalPathname(rawPathname);
+  if (!normalizedPath || normalizedPath === '/' || isLegacyOrExcludedPath(normalizedPath)) {
+    return normalizedPath;
+  }
+
+  if (Object.prototype.hasOwnProperty.call(CANONICAL_PATH_ALIASES, normalizedPath)) {
+    return CANONICAL_PATH_ALIASES[normalizedPath];
+  }
+
+  const normalizedFull = normalizeSlug(normalizedPath);
+  const segments = normalizedFull ? normalizedFull.split('/') : [];
+
+  // Consolidate `/blog/:slug/` to primary root `customUrl` when the blog post owns a root customUrl
+  if (segments.length === 2 && segments[0] === 'blog' && STRICT_SLUG_REGEX.test(segments[1])) {
+    const post = BLOG_POSTS.find((b) => normalizeSlug(b.slug) === segments[1]);
+    if (post?.customUrl) {
+      return getCanonicalPathname(post.customUrl);
+    }
+    return normalizedPath;
+  }
+
+  // Consolidate standalone page aliases to their primary `PageSEO.path`
+  if (segments.length === 1 && STRICT_SLUG_REGEX.test(segments[0])) {
+    const hasRootBlog = BLOG_POSTS.some(
+      (b) => Boolean(b.customUrl) && normalizeSlug(b.customUrl!) === segments[0]
+    );
+    if (!hasRootBlog) {
+      const pageMeta = findPageMetadata(segments[0]);
+      if (pageMeta?.path) {
+        return getCanonicalPathname(pageMeta.path);
+      }
+    }
+  }
+
+  return normalizedPath;
+}
+
+/**
+ * Synchronizes window.location.pathname to its primary canonical lowercase + trailing-slash URL
  * ONLY for valid active whitelisted routes via window.history.replaceState (preserving search and hash).
  * Legacy Blogger URLs, static files, and unmatched 404 routes are left untouched without redirect hops.
  */
@@ -131,7 +179,7 @@ function enforceCanonicalBrowserUrl(): string {
     return rawPathname;
   }
 
-  const canonicalPath = getCanonicalPathname(rawPathname);
+  const canonicalPath = resolvePrimaryCanonicalPathname(rawPathname);
 
   if (rawPathname !== canonicalPath) {
     window.history.replaceState(
@@ -142,6 +190,70 @@ function enforceCanonicalBrowserUrl(): string {
   }
 
   return canonicalPath;
+}
+
+interface CanonicalHeadProps {
+  canonicalPath: string;
+  currentSearch: string;
+  isNotFound: boolean;
+}
+
+/**
+ * Centrally manages `<link rel="canonical">`, `<meta property="og:url">`, and `<meta name="robots">`.
+ * Removes canonical & og:url completely and sets `noindex, nofollow` when `isNotFound` is true.
+ */
+function CanonicalHead({ canonicalPath, currentSearch, isNotFound }: CanonicalHeadProps) {
+  useEffect(() => {
+    const allCanonicals = Array.from(document.querySelectorAll('link[rel="canonical"]'));
+    const allOgUrls = Array.from(document.querySelectorAll('meta[property="og:url"]'));
+    const allRobots = Array.from(document.querySelectorAll('meta[name="robots"]'));
+
+    // Keep at most one <meta name="robots"> tag in <head>
+    const setRobotsMeta = (content: string) => {
+      allRobots.slice(1).forEach((el) => el.remove());
+      let robotsTag = allRobots[0] as HTMLMetaElement | undefined;
+      if (!robotsTag) {
+        robotsTag = document.createElement('meta');
+        robotsTag.setAttribute('name', 'robots');
+        document.head.appendChild(robotsTag);
+      }
+      robotsTag.setAttribute('content', content);
+    };
+
+    // On 404 or any legacy Blogger path: remove canonical & og:url completely and set noindex, nofollow
+    if (isNotFound) {
+      allCanonicals.forEach((el) => el.remove());
+      allOgUrls.forEach((el) => el.remove());
+      setRobotsMeta('noindex, nofollow');
+      return;
+    }
+
+    const canonicalUrl = `https://www.udmideasusa.com${canonicalPath}`;
+
+    allCanonicals.slice(1).forEach((el) => el.remove());
+    let canonicalTag = allCanonicals[0] as HTMLLinkElement | undefined;
+    if (!canonicalTag) {
+      canonicalTag = document.createElement('link');
+      canonicalTag.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalTag);
+    }
+    canonicalTag.setAttribute('href', canonicalUrl);
+
+    allOgUrls.slice(1).forEach((el) => el.remove());
+    let ogUrlTag = allOgUrls[0] as HTMLMetaElement | undefined;
+    if (!ogUrlTag) {
+      ogUrlTag = document.createElement('meta');
+      ogUrlTag.setAttribute('property', 'og:url');
+      document.head.appendChild(ogUrlTag);
+    }
+    ogUrlTag.setAttribute('content', canonicalUrl);
+
+    // Parameterized URLs (?s=, ?m=1, ?m=0) get noindex, follow; clean active routes get index, follow
+    const isParameterized = hasParameterizedQuery(currentSearch);
+    setRobotsMeta(isParameterized ? 'noindex, follow' : 'index, follow');
+  }, [canonicalPath, currentSearch, isNotFound]);
+
+  return null;
 }
 
 export default function App() {
@@ -165,7 +277,7 @@ export default function App() {
   }, []);
 
   const navigateTo = (path: string, newTab: boolean = false) => {
-    const normalized = getCanonicalPathname(
+    const normalized = resolvePrimaryCanonicalPathname(
       path.replace(/%20/g, '-').replace(/ /g, '-')
     );
 
@@ -248,58 +360,12 @@ export default function App() {
       !isHome &&
       !matchedStandalonePage);
 
-  // Automatic Self-Referencing Dynamic Canonical, og:url & robots meta management
-  useEffect(() => {
-    const allCanonicals = Array.from(document.querySelectorAll('link[rel="canonical"]'));
-    const allOgUrls = Array.from(document.querySelectorAll('meta[property="og:url"]'));
-    const allRobots = Array.from(document.querySelectorAll('meta[name="robots"]'));
-
-    // Keep at most one <meta name="robots"> tag in <head>
-    const setRobotsMeta = (content: string) => {
-      allRobots.slice(1).forEach((el) => el.remove());
-      let robotsTag = allRobots[0] as HTMLMetaElement | undefined;
-      if (!robotsTag) {
-        robotsTag = document.createElement('meta');
-        robotsTag.setAttribute('name', 'robots');
-        document.head.appendChild(robotsTag);
-      }
-      robotsTag.setAttribute('content', content);
-    };
-
-    // On 404 or any legacy Blogger path: remove canonical & og:url completely and set noindex, nofollow
-    if (isNotFound || isLegacyOrExplicit404) {
-      allCanonicals.forEach((el) => el.remove());
-      allOgUrls.forEach((el) => el.remove());
-      setRobotsMeta('noindex, nofollow');
-      return;
-    }
-
-    // Active valid route: strip all query params & hashes from canonical and og:url
-    const canonicalPath = getCanonicalPathname(currentPath);
-    const canonicalUrl = `https://www.udmideasusa.com${canonicalPath}`;
-
-    allCanonicals.slice(1).forEach((el) => el.remove());
-    let canonicalTag = allCanonicals[0] as HTMLLinkElement | undefined;
-    if (!canonicalTag) {
-      canonicalTag = document.createElement('link');
-      canonicalTag.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonicalTag);
-    }
-    canonicalTag.setAttribute('href', canonicalUrl);
-
-    allOgUrls.slice(1).forEach((el) => el.remove());
-    let ogUrlTag = allOgUrls[0] as HTMLMetaElement | undefined;
-    if (!ogUrlTag) {
-      ogUrlTag = document.createElement('meta');
-      ogUrlTag.setAttribute('property', 'og:url');
-      document.head.appendChild(ogUrlTag);
-    }
-    ogUrlTag.setAttribute('content', canonicalUrl);
-
-    // Parameterized URLs (?s=, ?m=1, ?m=0) get noindex, follow; clean active routes get index, follow
-    const isParameterized = hasParameterizedQuery(currentSearch);
-    setRobotsMeta(isParameterized ? 'noindex, follow' : 'index, follow');
-  }, [currentPath, currentSearch, isNotFound, isLegacyOrExplicit404]);
+  // Resolve primary canonical pathname (consolidating root-customUrl blogs & /about/, /contact/ aliases)
+  const primaryCanonicalPath = matchedBlog?.customUrl
+    ? getCanonicalPathname(matchedBlog.customUrl)
+    : matchedStandalonePage?.path
+    ? getCanonicalPathname(matchedStandalonePage.path)
+    : resolvePrimaryCanonicalPathname(currentPath);
 
   useEffect(() => {
     if (isHome) {
@@ -315,6 +381,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white text-[#475569] flex flex-col font-sans selection:bg-[#1D4ED8] selection:text-white">
+      <CanonicalHead
+        canonicalPath={primaryCanonicalPath}
+        currentSearch={currentSearch}
+        isNotFound={isNotFound || isLegacyOrExplicit404}
+      />
+
       {/* Universal Top Navigation with Mega/Submenus & New Tab Links */}
       <Navbar currentPath={currentPath} />
 
@@ -390,16 +462,7 @@ export default function App() {
             onOpenBlogPage={() => navigateTo('/blog/', true)}
           />
 
-          {/* 8. Map USA with Location NYC 10001 */}
-          <MapUsaSection
-            onSelectState={(stateName) => {
-              const slug = '/' + stateName.toLowerCase().replace(/\s+/g, '-') + '/';
-              navigateTo(slug, true);
-            }}
-            onOpenContact={() => setIsContactModalOpen(true)}
-          />
-
-          {/* 9. Frequently Asked Questions Section */}
+          {/* 8. Frequently Asked Questions Section */}
           <FaqSection onOpenContact={() => setIsContactModalOpen(true)} />
         </main>
       ) : matchedStandalonePage ? (

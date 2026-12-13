@@ -209,7 +209,7 @@ export const GuatemalaServicesContent: React.FC = () => {
           <p>
             UDMIDEAS provides custom-coded Spanish website design and development, Spanish SEO, eCommerce SEO, social media marketing (SMM), and pay-per-click advertising (PPC) for businesses targeting Guatemala.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             Our goal is to help businesses build a strong online presence through professional websites, search engine optimization, and customized digital marketing strategies.
           </p>
         </div>
@@ -290,7 +290,7 @@ export const GuatemalaServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {guatemalaStats.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-medium text-[#0F172A]">
                     {row.indicator}
                   </td>
@@ -308,7 +308,7 @@ export const GuatemalaServicesContent: React.FC = () => {
           <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
             With 12.1 million internet users, Guatemala offers a substantial online audience for businesses. Companies can use Spanish SEO to improve their visibility in search engines and social media campaigns to reach relevant audiences.
           </p>
-          <p className="text-xs text-[#64748B] italic">
+          <p className="text-xs text-[#475569] italic">
             The reported social media identities and advertising audiences are estimates. They do not necessarily represent unique individuals or monthly active users. Mobile connections can also exceed the population because individuals may use multiple connections.
           </p>
         </div>
@@ -340,7 +340,7 @@ export const GuatemalaServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {regions.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-[#0F172A] whitespace-nowrap">
                     {row.region}
                   </td>
@@ -360,7 +360,7 @@ export const GuatemalaServicesContent: React.FC = () => {
           <p>
             Important commercial and tourism locations include Guatemala City, Antigua Guatemala, Quetzaltenango, Escuintla, Puerto Barrios, Flores, and Panajachel.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             For example, a hotel business can target searches related to Antigua Guatemala, while a real estate company may create dedicated pages for Guatemala City, Quetzaltenango, and other relevant locations. Local pages should provide original information and useful services for each area rather than simply repeating the same content with different place names.
           </p>
         </div>
@@ -420,7 +420,7 @@ export const GuatemalaServicesContent: React.FC = () => {
           {seoCapabilities.map((cap, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-xs font-mono text-emerald-700 font-bold">
                 0{idx + 1}
@@ -437,8 +437,8 @@ export const GuatemalaServicesContent: React.FC = () => {
       </section>
 
       {/* Spanish eCommerce SEO and Digital Marketing */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-purple-50/40 border border-purple-200 space-y-4">
-        <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-indigo-50/60 border border-indigo-200 space-y-4">
+        <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
           <ShoppingCart className="w-4 h-4" />
           <span>Online Store Growth</span>
         </div>
@@ -475,7 +475,7 @@ export const GuatemalaServicesContent: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-4">
             <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A]">
-              <div className="w-8 h-8 rounded-lg bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-700 shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-700 shrink-0">
                 <Share2 className="w-4 h-4" />
               </div>
               <span>Social Media Marketing (SMM)</span>
@@ -483,7 +483,7 @@ export const GuatemalaServicesContent: React.FC = () => {
             <ul className="space-y-2">
               {smmItems.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-[#475569]">
-                  <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-indigo-700 shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -508,7 +508,7 @@ export const GuatemalaServicesContent: React.FC = () => {
           </div>
         </div>
 
-        <p className="text-xs sm:text-sm text-[#64748B] italic">
+        <p className="text-xs sm:text-sm text-[#475569] italic">
           Advertising budgets are separate from management fees. Results depend on the industry, competition, audience, campaign strategy, and budget.
         </p>
       </section>
@@ -535,7 +535,7 @@ export const GuatemalaServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {pricingRows.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -559,7 +559,7 @@ export const GuatemalaServicesContent: React.FC = () => {
       {/* Why Choose UDMIDEAS? */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-3">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Award className="w-4 h-4" />
             <span>Partner Advantages</span>
           </div>
@@ -610,14 +610,14 @@ export const GuatemalaServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -632,7 +632,7 @@ export const GuatemalaServicesContent: React.FC = () => {
       </section>
 
       {/* Contact UDMIDEAS */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />
@@ -669,7 +669,7 @@ export const GuatemalaServicesContent: React.FC = () => {
                 info@udmideasusa.com
               </a>
             </div>
-            <div className="text-xs text-[#64748B]">
+            <div className="text-xs text-[#475569]">
               Contact us to discuss your website development and Spanish digital marketing requirements.
             </div>
           </div>

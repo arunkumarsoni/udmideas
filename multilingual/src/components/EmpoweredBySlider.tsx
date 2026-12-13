@@ -24,7 +24,7 @@ export const EmpoweredBySlider: React.FC = () => {
           {partnersRow.map((partner, idx) => (
             <div
               key={`${partner.name}-${idx}`}
-              className="flex items-center gap-3 px-5 py-3 rounded-xl bg-white/5 border border-slate-800 hover:border-[#1D4ED8]/60 hover:bg-white/10 transition-all cursor-default shrink-0 group"
+              className="flex items-center gap-3 px-5 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#1D4ED8]/60 hover:bg-white/10 transition-all cursor-default shrink-0 group"
             >
               <span className="text-xl select-none" aria-hidden="true">
                 {partner.logo}

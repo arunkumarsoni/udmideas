@@ -10,7 +10,7 @@ export const PpcServicesSection: React.FC<PpcServicesSectionProps> = ({
   onOpenContact
 }) => {
   return (
-    <section id="ppc-services" className="py-20 lg:py-24 bg-[#F8FAFC] border-b border-[#E2E8F0]">
+    <section id="ppc-services" className="py-20 lg:py-24 bg-white border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-3xl mb-14 text-left">
@@ -30,7 +30,7 @@ export const PpcServicesSection: React.FC<PpcServicesSectionProps> = ({
           {PPC_SERVICES.map((ppc, idx) => (
             <div
               key={ppc.id}
-              className="bg-white rounded-xl border border-[#E2E8F0] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30 text-left group"
+              className="bg-white rounded-xl border border-[#E2E8F0] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30 text-left group"
             >
               <div>
                 <div className="flex items-center justify-between mb-4 pb-3 border-b border-[#E2E8F0]">
@@ -40,7 +40,7 @@ export const PpcServicesSection: React.FC<PpcServicesSectionProps> = ({
                       0{idx + 1} / Paid Media
                     </span>
                   </div>
-                  <span className="text-[11px] font-semibold text-[#0F172A] bg-amber-50 px-2.5 py-0.5 rounded-md border border-amber-200/80">
+                  <span className="text-[11px] font-semibold text-[#0F172A] bg-amber-50 px-2.5 py-0.5 rounded-md border border-amber-200">
                     High ROAS Focus
                   </span>
                 </div>

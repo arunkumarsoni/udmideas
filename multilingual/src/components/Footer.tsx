@@ -303,8 +303,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Legal, Accessibility & Direct Email statement */}
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] text-[#94A3B8] text-center md:text-left">
           <div>
-            © {new Date().getFullYear()} <strong className="text-white">UDMIDEAS</strong>. All rights reserved.
-            All client inquiries forwarded directly to <span className="text-white font-mono">info@udmideasusa.com</span>.
+            © 2026-2027 <strong className="text-white">UDMIDEAS</strong>. All rights reserved.
           </div>
           <div className="flex flex-wrap items-center justify-center gap-4 text-[#94A3B8]">
             <span>WCAG 2.1 AA Screen Reader Compliant</span>

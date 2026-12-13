@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -20,6 +20,29 @@ interface CaseStudyDetailPageProps {
   onOpenContact: () => void;
 }
 
+const CASE_STUDY_SEO_META: Record<string, { title: string; description: string }> = {
+  'cross-border-b2b-medical-supplies-portal': {
+    title: 'Cross-Border B2B Medical Portal Case Study | UDMIDEAS',
+    description:
+      'Custom-coded multilingual catalog and B2B pricing portal serving hospitals across USA, Germany, and Switzerland with automated VAT & regulatory compliance.'
+  },
+  'luxury-real-estate-investment-advisory': {
+    title: 'Luxury Real Estate Portal Case Study | UDMIDEAS NYC',
+    description:
+      'Ultra-fast multilingual real estate portal connecting investors in Dubai, Riyadh, Paris, and Miami with native RTL Arabic, French, and English layouts.'
+  },
+  'multi-country-fashion-apparel-retailer': {
+    title: 'Multi-Country Fashion eCommerce Case Study | UDMIDEAS',
+    description:
+      'Tailored Magento commerce engine supporting Portuguese, Spanish, and English catalogs with localized payment gateways (MercadoPago, Pix, Stripe).'
+  },
+  'fintech-cross-border-compliance-advisory': {
+    title: 'Fintech Cross-Border Compliance Case Study | UDMIDEAS',
+    description:
+      'Bilingual Hebrew and English lead-generation platform built for enterprise cybersecurity and compliance firms scaling between Tel Aviv and New York.'
+  }
+};
+
 export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
   caseStudy,
   onBack,
@@ -28,18 +51,60 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
 }) => {
   const otherCaseStudies = CASE_STUDIES.filter((cs) => cs.id !== caseStudy.id);
 
+  useEffect(() => {
+    const slugKey = (caseStudy.slug || caseStudy.id || '').toLowerCase();
+    const mappedMeta = CASE_STUDY_SEO_META[slugKey];
+
+    const fallbackTitle = `${caseStudy.title.slice(0, 35).trim()} Case Study | UDMIDEAS`;
+    const fallbackDesc =
+      caseStudy.summary.length > 155
+        ? `${caseStudy.summary.slice(0, 152).trim()}...`
+        : caseStudy.summary;
+
+    const pageTitle = mappedMeta?.title || fallbackTitle;
+    const pageDesc = mappedMeta?.description || fallbackDesc;
+
+    document.title = pageTitle;
+
+    let metaDesc = document.querySelector('meta[name="description"]');
+    if (!metaDesc) {
+      metaDesc = document.createElement('meta');
+      metaDesc.setAttribute('name', 'description');
+      document.head.appendChild(metaDesc);
+    }
+    metaDesc.setAttribute('content', pageDesc);
+
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute('content', pageTitle);
+
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute('content', pageDesc);
+
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twitterTitle) twitterTitle.setAttribute('content', pageTitle);
+
+    const twitterDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twitterDesc) twitterDesc.setAttribute('content', pageDesc);
+  }, [caseStudy]);
+
   return (
     <article className="pt-28 pb-24 min-h-screen bg-[#F8FAFC] text-[#475569] text-left">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation Breadcrumb */}
         <div className="flex items-center justify-between pb-6 mb-8 border-b border-[#E2E8F0] text-xs">
-          <button
-            onClick={onBack}
+          <a
+            href="/case-studies/"
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                e.preventDefault();
+                onBack();
+              }
+            }}
             className="inline-flex items-center gap-2 text-[#475569] hover:text-[#0F172A] transition-colors py-2 px-3.5 rounded-lg bg-white border border-[#E2E8F0] font-semibold shadow-xs cursor-pointer"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Case Studies</span>
-          </button>
+          </a>
 
           <div className="flex items-center gap-2 text-[#475569]">
             <span>Case Study</span>
@@ -53,7 +118,7 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
         {/* Hero Header */}
         <div className="max-w-4xl space-y-4 mb-10">
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#475569]">
-            <span className="font-semibold text-[#0F172A] bg-amber-50 px-2.5 py-0.5 rounded-md border border-amber-200/80">
+            <span className="font-semibold text-[#0F172A] bg-amber-50 px-2.5 py-0.5 rounded-md border border-amber-200">
               ★ Verified Enterprise Impact
             </span>
             <span aria-hidden="true">·</span>
@@ -79,7 +144,7 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
         {/* Quantified Metrics Showcase (Deep Navy Contrast Strip) */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-6 rounded-xl bg-[#0F172A] border border-slate-800 mb-12 shadow-lg">
           {caseStudy.metrics.map((m, idx) => (
-            <div key={idx} className="p-4 rounded-xl bg-white/5 border border-slate-800">
+            <div key={idx} className="p-4 rounded-xl bg-white/5 border border-white/10">
               <div className="text-2xl sm:text-3xl font-extrabold text-[#F59E0B] font-mono tabular-nums">
                 {m.value}
               </div>
@@ -161,7 +226,7 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
               </div>
             </section>
 
-            <section className="p-7 rounded-xl bg-white border border-blue-200/80 shadow-xs space-y-4">
+            <section className="p-7 rounded-xl bg-white border border-blue-200 shadow-xs space-y-4">
               <div className="text-[12px] font-semibold text-[#1D4ED8] uppercase tracking-[0.08em] flex items-center gap-1.5">
                 <TrendingUp className="w-3.5 h-3.5" />
                 Verified Commercial Outcomes
@@ -180,7 +245,7 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
             </section>
 
             <section className="p-7 rounded-xl bg-white border border-[#E2E8F0] shadow-xs relative">
-              <Quote className="w-8 h-8 text-blue-100 absolute top-5 right-5" />
+              <Quote className="w-8 h-8 text-blue-500/20 absolute top-5 right-5" />
               <blockquote className="text-base sm:text-lg text-[#0F172A] italic font-medium leading-relaxed mb-4">
                 "{caseStudy.clientTestimonial.quote}"
               </blockquote>
@@ -227,7 +292,7 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
                   {caseStudy.languages.map((lang) => (
                     <span
                       key={lang}
-                      className="text-xs px-2.5 py-1 rounded-md bg-blue-50 text-[#1D4ED8] border border-blue-200/80 font-medium"
+                      className="text-xs px-2.5 py-1 rounded-md bg-blue-50 text-[#1D4ED8] border border-blue-200 font-medium"
                     >
                       {lang}
                     </span>
@@ -291,13 +356,17 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {otherCaseStudies.map((other) => (
-              <div
+              <a
                 key={other.id}
-                onClick={() => {
-                  onSelectCaseStudy(other);
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                href={`/case-study/${other.slug || other.id}/`}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                    e.preventDefault();
+                    onSelectCaseStudy(other);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }
                 }}
-                className="p-6 rounded-xl bg-white border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30 cursor-pointer group flex flex-col justify-between"
+                className="p-6 rounded-xl bg-white border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30 cursor-pointer group flex flex-col justify-between"
               >
                 <div>
                   <div className="text-xs text-[#1D4ED8] font-semibold mb-1.5">
@@ -314,7 +383,7 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
                   <span>View Case Study</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" />
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </div>

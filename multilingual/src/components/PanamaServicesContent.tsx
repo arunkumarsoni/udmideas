@@ -209,19 +209,19 @@ export const PanamaServicesContent: React.FC = () => {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-emerald-700 font-mono">3.84M</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Internet Users (+6.7% YoY)</div>
+            <div className="text-[11px] text-[#475569] mt-1">Internet Users (+6.7% YoY)</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
             <div className="text-2xl font-extrabold text-[#1D4ED8] font-mono">3.48M</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Social Identities (74.9% Pop.)</div>
+            <div className="text-[11px] text-[#475569] mt-1">Social Identities (74.9% Pop.)</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-purple-700 font-mono">76%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Prefer Buying in Native Language</div>
+            <div className="text-2xl font-extrabold text-indigo-700 font-mono">76%</div>
+            <div className="text-[11px] text-[#475569] mt-1">Prefer Buying in Native Language</div>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#E2E8F0]">
-            <div className="text-2xl font-extrabold text-amber-700 font-mono">53%</div>
-            <div className="text-[11px] text-[#64748B] mt-1">Organic Search Traffic Share</div>
+            <div className="text-2xl font-extrabold text-[#B45309] font-mono">53%</div>
+            <div className="text-[11px] text-[#475569] mt-1">Organic Search Traffic Share</div>
           </div>
         </div>
       </section>
@@ -247,7 +247,7 @@ export const PanamaServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2.5 text-base font-bold text-[#0F172A] mb-2">
@@ -287,13 +287,13 @@ export const PanamaServicesContent: React.FC = () => {
               <tr>
                 <th className="py-3.5 px-4 sm:px-6">Factor</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">SEO</th>
-                <th className="py-3.5 px-4 sm:px-6 text-purple-700">SMM</th>
+                <th className="py-3.5 px-4 sm:px-6 text-indigo-700">SMM</th>
                 <th className="py-3.5 px-4 sm:px-6 text-[#1D4ED8]">PPC</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {comparisonTable.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.factor}
                   </td>
@@ -316,7 +316,7 @@ export const PanamaServicesContent: React.FC = () => {
           <p>
             <strong className="text-[#0F172A]">The numbers back this up:</strong> BrightEdge research found organic search drove about <strong className="text-emerald-700 font-semibold">53 percent of trackable website traffic</strong>, though that benchmark is older, so we measure your own share in GA4. Panama also had <strong className="text-[#0F172A] font-semibold">3.48 million social media identities in October 2026</strong>, which makes SMM a strong awareness channel.
           </p>
-          <p className="text-[#64748B]">
+          <p className="text-[#475569]">
             <strong className="text-[#0F172A] font-semibold">Our advice:</strong> Start with SEO for lasting growth, add PPC for speed, and use SMM to keep customers close.
           </p>
         </div>
@@ -325,14 +325,14 @@ export const PanamaServicesContent: React.FC = () => {
       {/* 4. Why Panama Business Owners Hire UDMIDEAS */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             The Trust & Conversion Factor
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Why Panama Business Owners Hire UDMIDEAS
           </h2>
           <p className="mt-2 text-sm text-[#475569] leading-relaxed">
-            Language is the biggest reason. CSA Research surveyed 8,709 consumers in 29 countries and found that <strong className="text-[#0F172A] font-semibold">76 percent prefer to buy products with information in their own language</strong>, while <strong className="text-rose-700 font-semibold">40 percent will not buy from websites in other languages</strong>. An English-only site leaves Panamanian buyers behind.
+            Language is the biggest reason. CSA Research surveyed 8,709 consumers in 29 countries and found that <strong className="text-[#0F172A] font-semibold">76 percent prefer to buy products with information in their own language</strong>, while <strong className="text-rose-400 font-semibold">40 percent will not buy from websites in other languages</strong>. An English-only site leaves Panamanian buyers behind.
           </p>
         </div>
 
@@ -342,7 +342,7 @@ export const PanamaServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-blue-600/30 transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-3 hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center gap-2 text-base font-bold text-[#0F172A] mb-2">
@@ -379,13 +379,13 @@ export const PanamaServicesContent: React.FC = () => {
           {industries.map((ind, idx) => (
             <div
               key={idx}
-              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all space-y-2"
+              className="p-4 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all space-y-2"
             >
               <div className="flex items-center gap-2 text-sm font-bold text-[#0F172A]">
                 <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
                 <span>{ind.name}</span>
               </div>
-              <p className="text-xs text-[#64748B] pl-6 leading-relaxed">
+              <p className="text-xs text-[#475569] pl-6 leading-relaxed">
                 {ind.desc}
               </p>
             </div>
@@ -394,7 +394,7 @@ export const PanamaServicesContent: React.FC = () => {
       </section>
 
       {/* 6. Multilingual SEO and Spanish SEO in Spanish */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-3xl">
           <div className="text-xs font-mono font-bold text-[#1D4ED8] uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <Search className="w-4 h-4 text-[#1D4ED8]" />
@@ -426,7 +426,7 @@ export const PanamaServicesContent: React.FC = () => {
       </section>
 
       {/* 7. Meet Arun, Your Panamanian Spanish SEO Expert */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-50/70 via-white to-[#F8FAFC] border border-emerald-200 space-y-6">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-50/80 via-white to-[#F8FAFC] border border-emerald-200 space-y-6">
         <div className="max-w-3xl">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <ShieldCheck className="w-4 h-4 text-emerald-700" />
@@ -475,14 +475,14 @@ export const PanamaServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -497,7 +497,7 @@ export const PanamaServicesContent: React.FC = () => {
       </section>
 
       {/* 9. Final Action Banner */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-4 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-4 shadow-sm">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
           Request Your Free Panama SEO & Web Audit Today
         </h2>

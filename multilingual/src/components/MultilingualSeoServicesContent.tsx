@@ -368,14 +368,14 @@ export const MultilingualSeoServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {keyStatistics.map((stat, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold text-[#0F172A]">
                     {stat.stat}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-emerald-700 whitespace-nowrap">
                     {stat.figure}
                   </td>
-                  <td className="py-3.5 px-4 sm:px-6 text-[#64748B] text-xs whitespace-nowrap">
+                  <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs whitespace-nowrap">
                     {stat.source}
                   </td>
                   <td className="py-3.5 px-4 sm:px-6 text-[#475569] text-xs">
@@ -417,7 +417,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Languages and Markets We Cover
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             If you run a business and speak one of these languages, you can connect directly with Arun and our engineering team. We deliver custom multilingual SEO for all business industries:
           </p>
         </div>
@@ -433,7 +433,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {languagesAndMarkets.map((lang, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     <span className="mr-2">{lang.flag}</span>
                     <span>{lang.language}</span>
@@ -475,14 +475,14 @@ export const MultilingualSeoServicesContent: React.FC = () => {
       {/* 4. Common Multilingual SEO Mistakes We Fix */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-rose-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-rose-400 uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <AlertTriangle className="w-4 h-4" />
             Critical Technical Pitfalls
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Common Multilingual SEO Mistakes We Fix
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Most businesses lose international organic traffic not because of a bad product, but because of technical and linguistic indexing errors. Fixing these 6 mistakes alone often drives an immediate lift in visibility:
           </p>
         </div>
@@ -491,13 +491,13 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           {commonMistakes.map((mistake) => (
             <div
               key={mistake.num}
-              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all space-y-3"
+              className="p-6 rounded-2xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all space-y-3"
             >
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs font-bold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded border border-rose-200">
+                <span className="font-mono text-xs font-bold text-rose-400 bg-rose-500/10 px-2.5 py-0.5 rounded border border-rose-500/25">
                   MISTAKE #{mistake.num}
                 </span>
-                <XCircle className="w-4 h-4 text-rose-700" />
+                <XCircle className="w-4 h-4 text-rose-400" />
               </div>
               <h3 className="text-base font-bold text-[#0F172A]">
                 {mistake.title}
@@ -523,7 +523,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             On-Page, Off-Page and Link Building: What You Get
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Our multilingual SEO services cover the full stack. Arun and our senior team handle every layer so nothing falls between separate vendors:
           </p>
         </div>
@@ -534,7 +534,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 transition-all"
+                className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all"
               >
                 <div>
                   <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 text-[#1D4ED8] flex items-center justify-center mb-4">
@@ -556,7 +556,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
             );
           })}
         </div>
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           Every single backlink is manually checked for organic traffic, domain trust, and language match before placement. No private blog networks (PBNs) or spam directories.
         </p>
       </section>
@@ -570,7 +570,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Our 90-Day Multilingual SEO Strategy
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We follow a structured 3-month roadmap that eliminates technical bottlenecks first, builds out native content second, and accelerates link authority third:
           </p>
         </div>
@@ -579,14 +579,14 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           {strategyPhases.map((phase, idx) => (
             <div
               key={idx}
-              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 transition-all relative overflow-hidden"
+              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all relative overflow-hidden"
             >
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-mono text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded border border-emerald-200">
                     {phase.timeline}
                   </span>
-                  <span className="text-xs font-mono text-[#64748B] font-bold">
+                  <span className="text-xs font-mono text-[#475569] font-bold">
                     {phase.phase}
                   </span>
                 </div>
@@ -613,13 +613,13 @@ export const MultilingualSeoServicesContent: React.FC = () => {
       {/* 7. SEO vs PPC: Why SEO Is the Better Investment */}
       <section className="space-y-4">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Capital Allocation & ROI
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             SEO vs PPC: Why SEO Is the Better Long-Term Investment
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             PPC buys visits. SEO builds a permanent equity asset. Both can work together, but for multilingual global expansion, SEO delivers dramatically more traffic per dollar over time:
           </p>
         </div>
@@ -630,12 +630,12 @@ export const MultilingualSeoServicesContent: React.FC = () => {
               <tr>
                 <th className="py-3.5 px-4 sm:px-6">Strategic Factor</th>
                 <th className="py-3.5 px-4 sm:px-6 text-emerald-700">Multilingual SEO (UDMIDEAS)</th>
-                <th className="py-3.5 px-4 sm:px-6 text-purple-700">Pay-Per-Click Advertising (PPC)</th>
+                <th className="py-3.5 px-4 sm:px-6 text-indigo-700">Pay-Per-Click Advertising (PPC)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {seoVsPpcData.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.factor}
                   </td>
@@ -655,14 +655,14 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           <p>
             <strong>The economic reality:</strong> Organic search drives approximately <strong className="text-[#0F172A]">53% of all trackable website traffic</strong>, while paid search accounts for roughly 15%. One thoroughly optimized article in Polish or Arabic continues to bring qualified buyers for years without extra media spend. A paid click is gone forever the moment you pause your campaign.
           </p>
-          <p className="text-[#64748B] text-xs">
+          <p className="text-[#475569] text-xs">
             We treat SEO as your primary growth engine, and PPC as an optional high-speed test bed when you want to validate a new international offer quickly.
           </p>
         </div>
       </section>
 
       {/* 8. The Future of Multilingual SEO: AEO, GEO and AI Search */}
-      <section className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-[#E2E8F0] space-y-6">
+      <section className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-[#E2E8F0] space-y-6">
         <div className="max-w-3xl">
           <div className="text-xs font-mono font-bold text-[#1D4ED8] uppercase tracking-wider mb-1 flex items-center gap-1.5">
             <Bot className="w-4 h-4" />
@@ -692,14 +692,14 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           </div>
 
           <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
-            <div className="text-xs font-mono font-bold text-purple-700">03. Cross-Language Entity Consistency</div>
+            <div className="text-xs font-mono font-bold text-indigo-700">03. Cross-Language Entity Consistency</div>
             <p className="text-xs text-[#475569] leading-relaxed">
               We keep your brand identity, business address, founder credentials, and service definitions synchronized across all languages in Google Knowledge Graph.
             </p>
           </div>
 
           <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
-            <div className="text-xs font-mono font-bold text-amber-700">04. Deep Schema.org Markup</div>
+            <div className="text-xs font-mono font-bold text-[#B45309]">04. Deep Schema.org Markup</div>
             <p className="text-xs text-[#475569] leading-relaxed">
               We implement comprehensive inLanguage Organization, Service, and FAQPage JSON-LD schemas that make machine comprehension effortless.
             </p>
@@ -713,7 +713,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           </div>
 
           <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
-            <div className="text-xs font-mono font-bold text-rose-700">06. Mobile Voice & Local Search</div>
+            <div className="text-xs font-mono font-bold text-rose-400">06. Mobile Voice & Local Search</div>
             <p className="text-xs text-[#475569] leading-relaxed">
               Arabic and Spanish voice search queries are expanding rapidly on mobile devices. We capture conversational voice intent in every market.
             </p>
@@ -730,7 +730,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Multilingual SEO Pricing: $500 Per Month
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Our multilingual SEO plans start at a clear, flat rate of $500 per month. You get senior hands-on leadership from Arun, monthly reporting, and execution across on-page, off-page, and link building without hidden upsells.
           </p>
         </div>
@@ -764,8 +764,8 @@ export const MultilingualSeoServicesContent: React.FC = () => {
               </div>
             </div>
             <div className="pt-4 border-t border-[#E2E8F0]">
-              <div className="text-2xl font-black text-[#0F172A]">$500 <span className="text-xs font-normal text-[#64748B]">/ month</span></div>
-              <div className="text-[11px] text-[#64748B] mt-0.5">Scope tailored to number of languages and target countries</div>
+              <div className="text-2xl font-black text-[#0F172A]">$500 <span className="text-xs font-normal text-[#475569]">/ month</span></div>
+              <div className="text-[11px] text-[#475569] mt-0.5">Scope tailored to number of languages and target countries</div>
             </div>
           </div>
 
@@ -786,7 +786,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20Spanish%20and%20LATAM%20SEO%20Services."
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white text-xs font-semibold text-center transition-colors block"
+              className="w-full py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-semibold text-center transition-colors block"
             >
               Consult for LATAM Markets →
             </a>
@@ -809,7 +809,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20Arabic%20and%20GCC%20SEO%20Services."
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white text-xs font-semibold text-center transition-colors block"
+              className="w-full py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-semibold text-center transition-colors block"
             >
               Consult for Arabic Markets →
             </a>
@@ -867,7 +867,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <div className="flex items-start gap-3">
                     <span className="text-xs font-mono font-bold text-[#1D4ED8] shrink-0 mt-0.5">
@@ -877,7 +877,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
                       {faq.q}
                     </span>
                   </div>
-                  <div className="text-[#64748B] shrink-0">
+                  <div className="text-[#475569] shrink-0">
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-emerald-700" />
                     ) : (
@@ -898,7 +898,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
       </section>
 
       {/* 12. Contact UDMIDEAS Today (Final CTA) */}
-      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-6">
+      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-xs font-semibold">
           <Clock className="w-3.5 h-3.5" />
           <span>Plans Starting at $500 / Month</span>

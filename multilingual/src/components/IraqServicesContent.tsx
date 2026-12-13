@@ -220,13 +220,13 @@ export const IraqServicesContent: React.FC = () => {
           {statistics.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-xl sm:text-2xl font-extrabold font-mono text-emerald-700">
                   {item.figure}
                 </span>
-                <span className="text-[11px] font-mono text-[#64748B] bg-[#F8FAFC] px-2 py-0.5 rounded border border-[#E2E8F0]">
+                <span className="text-[11px] font-mono text-[#475569] bg-[#F8FAFC] px-2 py-0.5 rounded border border-[#E2E8F0]">
                   {item.tag}
                 </span>
               </div>
@@ -260,7 +260,7 @@ export const IraqServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {pricingRows.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.service}
                   </td>
@@ -296,7 +296,7 @@ export const IraqServicesContent: React.FC = () => {
         </div>
 
         <div className="lg:col-span-2 p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-3">
-          <div className="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-200 flex items-center justify-center text-teal-700">
+          <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/25 flex items-center justify-center text-teal-700">
             <Bot className="w-5 h-5" />
           </div>
           <h2 className="text-lg sm:text-xl font-bold text-[#0F172A]">
@@ -308,7 +308,7 @@ export const IraqServicesContent: React.FC = () => {
         </div>
 
         <div className="lg:col-span-2 p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-3">
-          <div className="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-700">
+          <div className="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-[#B45309]">
             <Cpu className="w-5 h-5" />
           </div>
           <h2 className="text-lg sm:text-xl font-bold text-[#0F172A]">
@@ -332,7 +332,7 @@ export const IraqServicesContent: React.FC = () => {
         </div>
 
         <div className="lg:col-span-3 p-6 rounded-2xl bg-white border border-[#E2E8F0] space-y-3">
-          <div className="w-10 h-10 rounded-xl bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-700">
+          <div className="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-700">
             <ShoppingCart className="w-5 h-5" />
           </div>
           <h2 className="text-lg sm:text-xl font-bold text-[#0F172A]">
@@ -360,7 +360,7 @@ export const IraqServicesContent: React.FC = () => {
           {growthSteps.map((step, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="text-xs font-mono text-emerald-700 font-bold">
                 0{idx + 1}
@@ -376,7 +376,7 @@ export const IraqServicesContent: React.FC = () => {
       {/* Benefits, Why UDMIDEAS & Connection */}
       <section className="space-y-6">
         <div className="max-w-4xl space-y-2">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider flex items-center gap-1.5">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
             <Award className="w-4 h-4" />
             <span>Partner Advantages</span>
           </div>
@@ -408,7 +408,7 @@ export const IraqServicesContent: React.FC = () => {
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-gradient-to-br from-white via-white to-blue-50/40 border border-blue-200 space-y-3">
+          <div className="p-6 rounded-2xl bg-gradient-to-br from-[#F8FAFC] via-white to-blue-50/60 border border-blue-200 space-y-3">
             <div className="flex items-center gap-2 font-bold text-base text-[#0F172A]">
               <Share2 className="w-5 h-5 text-emerald-700 shrink-0" />
               <h3>Why Arabic Business Owners Connect With UDMIDEAS</h3>
@@ -442,7 +442,7 @@ export const IraqServicesContent: React.FC = () => {
                 <span className="text-sm sm:text-base font-extrabold font-mono text-[#1D4ED8]">
                   {t.stat}
                 </span>
-                <span className="text-[11px] font-mono text-[#64748B] bg-[#F8FAFC] px-2 py-0.5 rounded border border-[#E2E8F0]">
+                <span className="text-[11px] font-mono text-[#475569] bg-[#F8FAFC] px-2 py-0.5 rounded border border-[#E2E8F0]">
                   {t.tag}
                 </span>
               </div>
@@ -476,14 +476,14 @@ export const IraqServicesContent: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1D4ED8] transition-colors"
+                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 font-semibold text-sm text-[#0F172A] hover:text-[#1E40AF] transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-[#1D4ED8] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#475569] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
@@ -498,7 +498,7 @@ export const IraqServicesContent: React.FC = () => {
       </section>
 
       {/* Ready to Grow? */}
-      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 space-y-6 shadow-sm">
+      <section className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 space-y-6 shadow-sm">
         <div className="max-w-4xl space-y-3">
           <div className="text-xs font-mono font-bold text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
             <Rocket className="w-4 h-4" />
@@ -532,7 +532,7 @@ export const IraqServicesContent: React.FC = () => {
                 info@udmideasusa.com
               </a>
             </div>
-            <div className="text-xs text-[#64748B]">
+            <div className="text-xs text-[#475569]">
               UDMIDEAS – Iraq Arabic RTL Website Design, Development, SEO, AEO, GEO, SMM & PPC Solutions.
             </div>
           </div>

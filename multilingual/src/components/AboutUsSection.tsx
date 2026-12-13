@@ -47,9 +47,9 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
 
             {/* Core Pillars */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30">
+              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30">
                 <div className="flex items-center gap-2.5 mb-2">
-                  <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8]">
+                  <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8]">
                     <Code className="w-4 h-4" />
                   </div>
                   <h3 className="text-base font-bold text-[#0F172A]">Custom Coding Only</h3>
@@ -59,9 +59,9 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
                 </p>
               </div>
 
-              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30">
+              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30">
                 <div className="flex items-center gap-2.5 mb-2">
-                  <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8]">
+                  <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8]">
                     <Globe className="w-4 h-4" />
                   </div>
                   <h3 className="text-base font-bold text-[#0F172A]">Native Multilingual DNA</h3>
@@ -71,9 +71,9 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
                 </p>
               </div>
 
-              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30">
+              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30">
                 <div className="flex items-center gap-2.5 mb-2">
-                  <div className="w-8 h-8 rounded-lg bg-amber-50 border border-amber-200/70 flex items-center justify-center text-[#F59E0B]">
+                  <div className="w-8 h-8 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-[#F59E0B]">
                     <Award className="w-4 h-4" />
                   </div>
                   <h3 className="text-base font-bold text-[#0F172A]">15+ Years USA Heritage</h3>
@@ -83,9 +83,9 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
                 </p>
               </div>
 
-              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30">
+              <div className="p-5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-[#1D4ED8]/30">
                 <div className="flex items-center gap-2.5 mb-2">
-                  <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1D4ED8]">
+                  <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#1D4ED8]">
                     <Users className="w-4 h-4" />
                   </div>
                   <h3 className="text-base font-bold text-[#0F172A]">Dedicated In-House Team</h3>
@@ -130,7 +130,7 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
                 <div className="text-left">
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="text-lg font-bold text-[#0F172A]">Arun</h3>
-                    <span className="text-[11px] text-[#1D4ED8] bg-blue-50 px-2.5 py-0.5 rounded-md border border-blue-200/80 font-semibold">
+                    <span className="text-[11px] text-[#1D4ED8] bg-blue-50 px-2.5 py-0.5 rounded-md border border-blue-200 font-semibold">
                       Founder &amp; USA Lead
                     </span>
                   </div>
@@ -173,7 +173,7 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
               </div>
 
               {/* Technical Commitment Badge */}
-              <div className="p-3.5 bg-blue-50/70 rounded-xl border border-blue-200/70 text-left flex items-start gap-2.5">
+              <div className="p-3.5 bg-blue-50 rounded-xl border border-blue-200 text-left flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-[#1D4ED8] mt-0.5 shrink-0" />
                 <div className="text-xs text-[#475569] leading-relaxed">
                   <span className="font-bold text-[#0F172A]">Custom Code Commitment:</span> Zero WordPress bloat, zero drag-and-drop page builders, zero synthetic junk.

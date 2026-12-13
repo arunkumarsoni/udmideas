@@ -372,7 +372,7 @@ export const SmmServicesContent: React.FC = () => {
           <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             SMM services, short for social media marketing services, help your business find, win, and keep customers on platforms such as Facebook, Instagram, LinkedIn, TikTok, YouTube, and X. At UDMIDEAS, we deliver SMM services in many languages for businesses worldwide, backed by 15+ years of digital marketing experience.
           </p>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Most businesses post when they have time and hope for results. That rarely works. Social media rewards a clear plan, content tailored for each platform, a steady posting rhythm, and paid support where it makes commercial sense. We build and run that entire system for you.
           </p>
         </div>
@@ -382,7 +382,7 @@ export const SmmServicesContent: React.FC = () => {
           {whatWeDoList.map((item, idx) => (
             <div
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 hover:border-[#1D4ED8]/30 transition-all"
             >
               <div className="flex items-center gap-2 text-sm font-bold text-[#0F172A]">
                 <CheckCircle2 className="w-4 h-4 text-[#1D4ED8] shrink-0" />
@@ -396,7 +396,7 @@ export const SmmServicesContent: React.FC = () => {
         </div>
 
         {/* Integration with AEO & GEO note */}
-        <div className="p-5 rounded-2xl bg-gradient-to-r from-blue-50/70 via-white to-indigo-50/40 border border-blue-200 text-xs sm:text-sm text-[#475569] leading-relaxed">
+        <div className="p-5 rounded-2xl bg-gradient-to-r from-blue-50/80 via-white to-indigo-50/80 border border-blue-200 text-xs sm:text-sm text-[#475569] leading-relaxed">
           <strong className="text-[#0F172A]">Social media directly powers AI search visibility:</strong> Active, well-described profiles feed authoritative brand signals and real-world entity citations that help your business earn prominent AEO snippet and GEO generative answers across ChatGPT, Gemini, and Google AI Overviews.
         </div>
       </section>
@@ -410,7 +410,7 @@ export const SmmServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Social Media Statistics: Why SMM Services Matter
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Your customers already spend hours every single day on social platforms. The numbers below, drawn from sources such as DataReportal and Meta, show the sheer scale of the commercial opportunity:
           </p>
         </div>
@@ -426,7 +426,7 @@ export const SmmServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {smmStats.map((stat, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-semibold text-[#0F172A]">
                     {stat.stat}
                   </td>
@@ -442,7 +442,7 @@ export const SmmServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <p className="text-xs text-[#64748B] italic">
+        <p className="text-xs text-[#475569] italic">
           <strong>The message is simple:</strong> Your buyers are on social media right now, and they respond best to brands that speak their native language. Figures are approximate and compiled from public research reports.
         </p>
       </section>
@@ -450,13 +450,13 @@ export const SmmServicesContent: React.FC = () => {
       {/* 3. Benefits of SMM Services */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Commercial Advantages
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             8 Tangible Benefits of SMM Services
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             For a dental clinic, a retail shop, or a high-growth SaaS platform, the business outcome is concrete: more of the right people discover you, trust your expertise, and reach out to buy:
           </p>
         </div>
@@ -465,10 +465,10 @@ export const SmmServicesContent: React.FC = () => {
           {benefits.map((b) => (
             <div
               key={b.num}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] hover:border-blue-600/30 transition-all flex flex-col justify-between"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] hover:border-[#1D4ED8]/30 transition-all flex flex-col justify-between"
             >
               <div>
-                <div className="font-mono text-xs font-bold text-purple-700 mb-2">
+                <div className="font-mono text-xs font-bold text-indigo-700 mb-2">
                   BENEFIT {b.num}
                 </div>
                 <h3 className="text-sm font-bold text-[#0F172A] mb-2">
@@ -492,7 +492,7 @@ export const SmmServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             How We Do It: Our SMM Services Process in 8 Steps
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Every step has an assigned owner on our team, ensuring complete transparency and predictable delivery every month:
           </p>
         </div>
@@ -501,7 +501,7 @@ export const SmmServicesContent: React.FC = () => {
           {eightStepsProcess.map((step) => (
             <div
               key={step.step}
-              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 flex flex-col justify-between hover:border-blue-600/30 transition-all"
+              className="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2 flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all"
             >
               <div>
                 <div className="font-mono text-xs font-bold text-[#1D4ED8] mb-1">
@@ -544,7 +544,7 @@ export const SmmServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {multilingualMarkets.map((row, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {row.lang}
                   </td>
@@ -560,7 +560,7 @@ export const SmmServicesContent: React.FC = () => {
           </table>
         </div>
 
-        <p className="text-xs text-[#64748B] leading-relaxed">
+        <p className="text-xs text-[#475569] leading-relaxed">
           We run English, Spanish, French, German, Polish, Arabic, and Hebrew with our core team. For other languages, we partner with verified native writers and review every strategy together so your brand communicates naturally. In addition, our <strong className="text-[#475569]">Multilingual SEO services</strong> bring that same international audience to your website through search.
         </p>
       </section>
@@ -574,7 +574,7 @@ export const SmmServicesContent: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Our 90-Day SMM Services Plan
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             Most social accounts show distinct gains in organic reach and user engagement within 90 days. Lead and sales acceleration depend on your commercial offer, budget, and market, and we set clear, honest targets from day one:
           </p>
         </div>
@@ -583,14 +583,14 @@ export const SmmServicesContent: React.FC = () => {
           {ninetyDayPlan.map((phase, idx) => (
             <div
               key={idx}
-              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-blue-600/30 transition-all"
+              className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2E8F0] flex flex-col justify-between hover:border-[#1D4ED8]/30 transition-all"
             >
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-mono text-xs font-bold text-[#1D4ED8] bg-blue-50 px-2.5 py-1 rounded border border-blue-200">
                     {phase.timeline}
                   </span>
-                  <span className="text-xs font-mono text-[#64748B] font-bold">
+                  <span className="text-xs font-mono text-[#475569] font-bold">
                     {phase.phase}
                   </span>
                 </div>
@@ -643,13 +643,13 @@ export const SmmServicesContent: React.FC = () => {
       {/* 8. Industries We Serve */}
       <section className="space-y-6">
         <div className="max-w-3xl">
-          <div className="text-xs font-mono font-bold text-purple-700 uppercase tracking-wider mb-1">
+          <div className="text-xs font-mono font-bold text-indigo-700 uppercase tracking-wider mb-1">
             Sector-Specific Delivery
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
             Industries We Serve
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
+          <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
             We adapt visual formats, tone of voice, and ad funnels to the specific decision-making journey of your industry:
           </p>
         </div>
@@ -664,7 +664,7 @@ export const SmmServicesContent: React.FC = () => {
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] text-[#475569]">
               {industriesServed.map((ind, idx) => (
-                <tr key={idx} className="hover:bg-[#F8FAFC] transition-colors">
+                <tr key={idx} className="hover:bg-[#F1F5F9] transition-colors">
                   <td className="py-3.5 px-4 sm:px-6 font-bold text-[#0F172A] whitespace-nowrap">
                     {ind.industry}
                   </td>
@@ -703,7 +703,7 @@ export const SmmServicesContent: React.FC = () => {
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
                   <div className="flex items-start gap-3">
                     <span className="text-xs font-mono font-bold text-[#1D4ED8] shrink-0 mt-0.5">
@@ -713,7 +713,7 @@ export const SmmServicesContent: React.FC = () => {
                       {faq.q}
                     </span>
                   </div>
-                  <div className="text-[#64748B] shrink-0">
+                  <div className="text-[#475569] shrink-0">
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-emerald-700" />
                     ) : (
@@ -734,7 +734,7 @@ export const SmmServicesContent: React.FC = () => {
       </section>
 
       {/* 10. Conclusion: Turn Followers into Customers */}
-      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/70 via-white to-emerald-50/40 border border-blue-200 text-center space-y-6">
+      <section className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/80 via-white to-emerald-50/80 border border-blue-200 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-xs font-semibold">
           <Clock className="w-3.5 h-3.5" />
           <span>Full-Funnel Organic & Paid Social Campaigns</span>

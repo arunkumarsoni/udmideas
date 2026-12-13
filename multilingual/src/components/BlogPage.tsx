@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   ArrowLeft,
   Calendar,
@@ -28,6 +28,37 @@ export const BlogPage: React.FC<BlogPageProps> = ({
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedArticle, setSelectedArticle] = useState<BlogPost | null>(null);
 
+  useEffect(() => {
+    const pageTitle = selectedArticle
+      ? (selectedArticle.metaTitle || `${selectedArticle.title} | UDMIDEAS`)
+      : 'SEO, AEO, GEO & Multilingual Web Blog | UDMIDEAS NYC';
+    const pageDesc = selectedArticle
+      ? (selectedArticle.metaDescription || selectedArticle.excerpt)
+      : 'Explore UDMIDEAS expert guides on multilingual SEO, AEO, GEO, AI search visibility, custom React & PHP web development, and high-ROI PPC growth.';
+
+    document.title = pageTitle;
+
+    let metaDesc = document.querySelector('meta[name="description"]');
+    if (!metaDesc) {
+      metaDesc = document.createElement('meta');
+      metaDesc.setAttribute('name', 'description');
+      document.head.appendChild(metaDesc);
+    }
+    metaDesc.setAttribute('content', pageDesc);
+
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute('content', pageTitle);
+
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute('content', pageDesc);
+
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twitterTitle) twitterTitle.setAttribute('content', pageTitle);
+
+    const twitterDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twitterDesc) twitterDesc.setAttribute('content', pageDesc);
+  }, [selectedArticle]);
+
   const categories = [
     'All',
     'Custom Development',
@@ -47,7 +78,6 @@ export const BlogPage: React.FC<BlogPageProps> = ({
     return matchesCat && matchesSearch;
   });
 
-  const displayedBlogs = filteredBlogs.slice(0, visibleCount);
   const hasMore = visibleCount < filteredBlogs.length;
 
   const handleLoadMore = () => {
@@ -59,19 +89,23 @@ export const BlogPage: React.FC<BlogPageProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation Breadcrumb / Back button */}
         <div className="flex items-center justify-between pb-6 mb-8 border-b border-[#E2E8F0] text-xs">
-          <button
-            onClick={() => {
-              if (selectedArticle) {
-                setSelectedArticle(null);
-              } else {
-                onBackToHome();
+          <a
+            href={selectedArticle ? '/blog/' : '/'}
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                e.preventDefault();
+                if (selectedArticle) {
+                  setSelectedArticle(null);
+                } else {
+                  onBackToHome();
+                }
               }
             }}
             className="inline-flex items-center gap-2 text-[#475569] hover:text-[#0F172A] transition-colors py-2 px-3.5 rounded-lg bg-white border border-[#E2E8F0] font-semibold shadow-xs cursor-pointer"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>{selectedArticle ? 'Back to All Blogs' : 'Back to Home'}</span>
-          </button>
+          </a>
 
           <div className="flex items-center gap-2 text-[#475569]">
             <span>UDMIDEAS Insights</span>
@@ -246,50 +280,63 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               </div>
             </div>
 
-            {/* Grid of Blogs */}
+            {/* Grid of Blogs (all articles mounted in DOM for crawlability; cards beyond visibleCount hidden via CSS) */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {displayedBlogs.map((blog) => (
-                <article
-                  key={blog.id}
-                  className="bg-white rounded-xl border border-[#E2E8F0] p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30 text-left group"
-                >
-                  <div>
-                    <div className="flex items-center justify-between text-xs text-[#475569] mb-3 pb-2.5 border-b border-[#E2E8F0]">
-                      <span className="font-bold text-[#1D4ED8] text-[11px] truncate max-w-[125px]">
-                        {blog.category}
-                      </span>
-                      <span className="font-mono text-[11px] text-[#475569]">
-                        {blog.readTime}
-                      </span>
+              {filteredBlogs.map((blog, idx) => {
+                const blogHref = blog.customUrl || `/blog/${blog.slug}/`;
+                const isHiddenCard = idx >= visibleCount;
+                return (
+                  <article
+                    key={blog.id}
+                    className={`bg-white rounded-xl border border-[#E2E8F0] p-6 flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-blue-600/30 text-left group ${
+                      isHiddenCard ? 'hidden' : 'flex'
+                    }`}
+                  >
+                    <div>
+                      <div className="flex items-center justify-between text-xs text-[#475569] mb-3 pb-2.5 border-b border-[#E2E8F0]">
+                        <span className="font-bold text-[#1D4ED8] text-[11px] truncate max-w-[125px]">
+                          {blog.category}
+                        </span>
+                        <span className="font-mono text-[11px] text-[#475569]">
+                          {blog.readTime}
+                        </span>
+                      </div>
+
+                      <h2 className="text-base font-bold text-[#0F172A] group-hover:text-[#1D4ED8] transition-colors mb-2 line-clamp-3 leading-snug">
+                        <a
+                          href={blogHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="focus:outline-none focus:underline"
+                        >
+                          {blog.title}
+                        </a>
+                      </h2>
+
+                      <p className="text-sm text-[#475569] leading-relaxed line-clamp-3 mb-4">
+                        {blog.excerpt}
+                      </p>
+
+                      <div className="text-[11px] text-[#475569] mb-4 flex items-center justify-between">
+                        <span className="truncate max-w-[120px] font-medium text-[#0F172A]">{blog.author}</span>
+                        <span className="font-mono text-[10px]">{blog.date}</span>
+                      </div>
                     </div>
 
-                    <h2 className="text-base font-bold text-[#0F172A] group-hover:text-[#1D4ED8] transition-colors mb-2 line-clamp-3 leading-snug">
-                      {blog.title}
-                    </h2>
-
-                    <p className="text-sm text-[#475569] leading-relaxed line-clamp-3 mb-4">
-                      {blog.excerpt}
-                    </p>
-
-                    <div className="text-[11px] text-[#475569] mb-4 flex items-center justify-between">
-                      <span className="truncate max-w-[120px] font-medium text-[#0F172A]">{blog.author}</span>
-                      <span className="font-mono text-[10px]">{blog.date}</span>
+                    <div className="pt-3.5 border-t border-[#E2E8F0]">
+                      <a
+                        href={blogHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group/link w-full inline-flex items-center justify-between py-2 px-3 rounded-lg text-xs font-bold text-[#1D4ED8] bg-[#F8FAFC] hover:bg-[#1D4ED8] hover:text-white border border-[#E2E8F0] hover:border-[#1D4ED8] transition-all duration-200"
+                      >
+                        <span>Read Article</span>
+                        <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform duration-200" />
+                      </a>
                     </div>
-                  </div>
-
-                  <div className="pt-3.5 border-t border-[#E2E8F0]">
-                    <a
-                      href={blog.customUrl || `/blog/${blog.slug}/`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group/link w-full inline-flex items-center justify-between py-2 px-3 rounded-lg text-xs font-bold text-[#1D4ED8] bg-[#F8FAFC] hover:bg-[#1D4ED8] hover:text-white border border-[#E2E8F0] hover:border-[#1D4ED8] transition-all duration-200"
-                    >
-                      <span>Read Article</span>
-                      <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform duration-200" />
-                    </a>
-                  </div>
-                </article>
-              ))}
+                  </article>
+                );
+              })}
             </div>
 
             {hasMore && (

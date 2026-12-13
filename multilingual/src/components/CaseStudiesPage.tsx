@@ -108,14 +108,19 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Breadcrumb & Back Navigation */}
         <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-[#E2E8F0] text-xs">
-          <button
-            type="button"
-            onClick={onBackToHome}
+          <a
+            href="/"
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                e.preventDefault();
+                onBackToHome();
+              }
+            }}
             className="inline-flex items-center gap-2 text-[#475569] hover:text-[#0F172A] transition-colors py-2 px-3.5 rounded-lg bg-white border border-[#E2E8F0] font-semibold shadow-xs cursor-pointer"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Home</span>
-          </button>
+          </a>
 
           <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[#475569]">
             <a href="/" className="hover:text-[#0F172A] transition-colors">

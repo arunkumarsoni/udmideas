@@ -1,19 +1,8 @@
 # 1. Preserve SEO equity for legacy Blogger Privacy Policy URL
 /p/our-privacy-policy.html /privacy-policy/ 301
 
-# 2. Immediate HTTP 404 for legacy Blogger URLs (no trailing-slash redirect hop, no redirect to /)
-/search /404.html 404
-/search/* /404.html 404
-/p/* /404.html 404
-/2016/* /404.html 404
-/2017/* /404.html 404
-/2018/* /404.html 404
-/2019/* /404.html 404
-/2020/* /404.html 404
-/2021/* /404.html 404
-/2022/* /404.html 404
-/2023/* /404.html 404
-/2024/* /404.html 404
-/2025/* /404.html 404
-/2026/* /404.html 404
-/*.html /404.html 404
+# 2. Canonical 301 redirects for shorthand aliases
+/about /about-us/ 301
+/about/ /about-us/ 301
+/contact /contact-us/ 301
+/contact/ /contact-us/ 301
