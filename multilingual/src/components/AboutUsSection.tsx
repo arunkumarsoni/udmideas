@@ -100,7 +100,7 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
               <a
                 href="/team/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="group inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] shadow-sm hover:shadow-md transition-all duration-200"
               >
                 <span>Meet Founder Arun &amp; Team</span>

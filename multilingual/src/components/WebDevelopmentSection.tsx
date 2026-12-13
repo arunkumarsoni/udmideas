@@ -108,7 +108,7 @@ export const WebDevelopmentSection: React.FC<WebDevelopmentSectionProps> = ({
                   <a
                     href="/website-design-development/"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener"
                     className="group/link inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl text-xs font-bold text-[#1D4ED8] hover:text-[#1E40AF] bg-[#F8FAFC] hover:bg-blue-50 border border-[#E2E8F0] transition-all"
                     title="Open dedicated Website Design & Development page in a new tab"
                   >

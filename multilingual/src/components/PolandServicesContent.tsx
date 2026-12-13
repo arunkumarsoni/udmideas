@@ -330,7 +330,7 @@ export const PolandServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20Polish%20website%20design%20and%20SEO%20in%20Poland."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
           >
             <MessageCircle className="w-4 h-4" />
@@ -904,7 +904,7 @@ export const PolandServicesContent: React.FC = () => {
               <a
                 href="https://udmideasusa.com/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="text-[#1D4ED8] hover:underline font-mono"
               >
                 https://udmideasusa.com/
@@ -923,7 +923,7 @@ export const PolandServicesContent: React.FC = () => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20to%20discuss%20Polish%20website%20development%20and%20SEO%20for%20Poland."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
             >
               <MessageCircle className="w-4 h-4" />

@@ -458,7 +458,7 @@ export const TeamPageContent: React.FC = () => {
                 <a
                   href={`https://wa.me/919521186150?text=${encodeURIComponent(founderProfile.whatsappText)}`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white text-sm font-semibold shadow-sm hover:shadow-md transition-all duration-200 whitespace-nowrap shrink-0 min-h-[44px]"
                 >
                   <MessageCircle className="w-4 h-4 shrink-0" />
@@ -538,7 +538,7 @@ export const TeamPageContent: React.FC = () => {
                       <a
                         href={`https://wa.me/919521186150?text=${encodeURIComponent(member.whatsappText)}`}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="group/link inline-flex items-center gap-1.5 text-sm font-bold text-[#1D4ED8] hover:text-[#1E40AF] transition-colors whitespace-nowrap shrink-0 min-h-[40px]"
                       >
                         <span>Work with {member.shortName}</span>
@@ -581,7 +581,7 @@ export const TeamPageContent: React.FC = () => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20to%20connect%20with%20the%20UDMIDEAS%20team%20about%20a%20new%20project."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-medium text-[#94A3B8] hover:text-white transition-colors duration-150 whitespace-nowrap shrink-0 min-h-[40px]"
             >
               <span>WhatsApp Arun (+91-9521186150)</span>

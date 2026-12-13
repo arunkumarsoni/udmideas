@@ -253,7 +253,7 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
               <a
                 href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20your%20services%20from%20page:%20"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold text-[#0F172A] bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200"
               >
                 <MessageCircle className="w-4 h-4 text-emerald-700" />

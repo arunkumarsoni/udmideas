@@ -327,7 +327,7 @@ export const CaseStudyDetailPage: React.FC<CaseStudyDetailPageProps> = ({
                 <a
                   href={`https://wa.me/919521186150?text=Hello%20Arun,%20I%20reviewed%20the%20${encodeURIComponent(caseStudy.title)}%20case%20study%20and%20would%20like%20to%20discuss%20a%20similar%20project.`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-xs font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/15 transition-all"
                 >
                   <MessageCircle className="w-4 h-4 text-emerald-400" />

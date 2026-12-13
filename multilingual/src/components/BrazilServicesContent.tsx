@@ -448,7 +448,7 @@ export const BrazilServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20interested%20in%20Web%20Design,%20SEO%20and%20Digital%20Marketing%20for%20Brazil."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all cursor-pointer"
           >
             <MessageCircle className="w-4 h-4" />

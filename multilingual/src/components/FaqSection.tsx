@@ -189,7 +189,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onOpenContact }) => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20have%20a%20question%20about%20UDMIDEAS%20services."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/15 transition-all duration-200"
             >
               <MessageCircle className="w-4 h-4 text-emerald-400" />

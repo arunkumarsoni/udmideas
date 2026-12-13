@@ -303,7 +303,7 @@ export const ArabWorldServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20a%20free%20Arabic%20eCommerce%20and%20SEO%20audit."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-[#0F172A] bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] hover:border-[#1D4ED8]/40 shadow-xs transition-all duration-200 w-full sm:w-auto"
           >
             <MessageCircle className="w-4 h-4 text-emerald-700" />

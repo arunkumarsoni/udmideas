@@ -73,43 +73,43 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2.5">
               <li>
-                <a href="/about-us/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/about-us/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>About Us</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/team/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/team/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Our Dedicated Team</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/contact-us/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/contact-us/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Contact Us (Direct Form)</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/blog/" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white transition-colors inline-flex items-center gap-1 font-medium">
+                <a href="/blog/" target="_blank" rel="noopener" className="text-blue-300 hover:text-white transition-colors inline-flex items-center gap-1 font-medium">
                   <span>Blog &amp; Articles</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-60" />
                 </a>
               </li>
               <li>
-                <a href="/privacy-policy/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/privacy-policy/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Privacy Policy</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/terms-and-conditions/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/terms-and-conditions/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Terms and Conditions</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/cookies/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/cookies/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Cookies Policy</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
@@ -118,7 +118,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="/sitemap.xml"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   download="sitemap.xml"
                   className="text-blue-300 hover:text-white font-mono transition-colors inline-flex items-center gap-1"
                   title="Download and view sitemap.xml"
@@ -131,7 +131,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="https://wa.me/919521186150?text=Hello%20UDMIDEAS,%20I%20am%20contacting%20you%20from%20the%20website%20footer."
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="text-emerald-400 hover:text-emerald-300 font-semibold inline-flex items-center gap-1.5"
                 >
                   <MessageCircle className="w-3.5 h-3.5" />
@@ -148,49 +148,49 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2.5">
               <li>
-                <a href="/services/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/services/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Services Overview</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/website-design-development/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/website-design-development/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Web Design &amp; Development</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/digital-marketing-services/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/digital-marketing-services/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Digital Marketing Services</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/multilingual-search-engine-optimization/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/multilingual-search-engine-optimization/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Multilingual SEO Services</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/answer-engine-optimization/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/answer-engine-optimization/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>AEO (Answer Engine Opt)</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/generative-engine-optimization/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/generative-engine-optimization/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>GEO (Generative AI SEO)</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/social-media-marketing/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/social-media-marketing/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Social Media Marketing</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
               </li>
               <li>
-                <a href="/pay-per-click/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+                <a href="/pay-per-click/" target="_blank" rel="noopener" className="hover:text-white transition-colors inline-flex items-center gap-1">
                   <span>Pay Per Click (PPC)</span>
                   <ExternalLink className="w-2.5 h-2.5 opacity-50" />
                 </a>
@@ -209,24 +209,24 @@ export const Footer: React.FC = () => {
               Regional Pages
             </h4>
             <div className="grid grid-cols-2 gap-x-2 gap-y-2 text-[11px]">
-              <a href="/usa/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇺🇸 USA</a>
-              <a href="/new-york/" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white font-semibold truncate">🗽 New York</a>
-              <a href="/california/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🌴 California</a>
-              <a href="/texas/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🤠 Texas</a>
-              <a href="/florida/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">☀️ Florida</a>
-              <a href="/illinois/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🏙️ Illinois</a>
-              <a href="/israel/" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white font-semibold truncate">🇮🇱 Israel</a>
-              <a href="/france/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇫🇷 France</a>
-              <a href="/germany/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇩🇪 Germany</a>
-              <a href="/spain/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇪🇸 Spain</a>
-              <a href="/switzerland/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇨🇭 Swiss</a>
-              <a href="/poland/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇵🇱 Poland</a>
-              <a href="/uae/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇦🇪 UAE</a>
-              <a href="/saudi-arabia/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇸🇦 Saudi</a>
-              <a href="/qatar/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇶🇦 Qatar</a>
-              <a href="/egypt/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🇪🇬 Egypt</a>
-              <a href="/latam/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🌎 LATAM</a>
-              <a href="/arab-world/" target="_blank" rel="noopener noreferrer" className="hover:text-white truncate">🌍 Arab World</a>
+              <a href="/usa/" target="_blank" rel="noopener" className="hover:text-white truncate">🇺🇸 USA</a>
+              <a href="/new-york/" target="_blank" rel="noopener" className="text-blue-300 hover:text-white font-semibold truncate">🗽 New York</a>
+              <a href="/california/" target="_blank" rel="noopener" className="hover:text-white truncate">🌴 California</a>
+              <a href="/texas/" target="_blank" rel="noopener" className="hover:text-white truncate">🤠 Texas</a>
+              <a href="/florida/" target="_blank" rel="noopener" className="hover:text-white truncate">☀️ Florida</a>
+              <a href="/illinois/" target="_blank" rel="noopener" className="hover:text-white truncate">🏙️ Illinois</a>
+              <a href="/israel/" target="_blank" rel="noopener" className="text-blue-300 hover:text-white font-semibold truncate">🇮🇱 Israel</a>
+              <a href="/france/" target="_blank" rel="noopener" className="hover:text-white truncate">🇫🇷 France</a>
+              <a href="/germany/" target="_blank" rel="noopener" className="hover:text-white truncate">🇩🇪 Germany</a>
+              <a href="/spain/" target="_blank" rel="noopener" className="hover:text-white truncate">🇪🇸 Spain</a>
+              <a href="/switzerland/" target="_blank" rel="noopener" className="hover:text-white truncate">🇨🇭 Swiss</a>
+              <a href="/poland/" target="_blank" rel="noopener" className="hover:text-white truncate">🇵🇱 Poland</a>
+              <a href="/uae/" target="_blank" rel="noopener" className="hover:text-white truncate">🇦🇪 UAE</a>
+              <a href="/saudi-arabia/" target="_blank" rel="noopener" className="hover:text-white truncate">🇸🇦 Saudi</a>
+              <a href="/qatar/" target="_blank" rel="noopener" className="hover:text-white truncate">🇶🇦 Qatar</a>
+              <a href="/egypt/" target="_blank" rel="noopener" className="hover:text-white truncate">🇪🇬 Egypt</a>
+              <a href="/latam/" target="_blank" rel="noopener" className="hover:text-white truncate">🌎 LATAM</a>
+              <a href="/arab-world/" target="_blank" rel="noopener" className="hover:text-white truncate">🌍 Arab World</a>
             </div>
 
             {/* Social Media Channels */}
@@ -238,7 +238,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="https://www.facebook.com/UniqueDigitalMarketing/"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#1D4ED8] hover:text-white border border-slate-700 flex items-center justify-center transition-colors text-slate-300"
                   aria-label="UDMIDEAS on Facebook"
                   title="Facebook"
@@ -248,7 +248,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="https://www.instagram.com/udmideas/"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#1D4ED8] hover:text-white border border-slate-700 flex items-center justify-center transition-colors text-slate-300"
                   aria-label="UDMIDEAS on Instagram"
                   title="Instagram"
@@ -258,7 +258,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="https://www.pinterest.com/udmideas/"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#1D4ED8] hover:text-white border border-slate-700 flex items-center justify-center transition-colors text-slate-300"
                   aria-label="UDMIDEAS on Pinterest"
                   title="Pinterest"
@@ -268,7 +268,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="https://linkedin.com/company/udmideas"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#1D4ED8] hover:text-white border border-slate-700 flex items-center justify-center transition-colors text-slate-300"
                   aria-label="UDMIDEAS on LinkedIn"
                   title="LinkedIn"
@@ -278,7 +278,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="https://www.youtube.com/@udmideas"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#1D4ED8] hover:text-white border border-slate-700 flex items-center justify-center transition-colors text-slate-300"
                   aria-label="UDMIDEAS on YouTube"
                   title="YouTube"
@@ -288,7 +288,7 @@ export const Footer: React.FC = () => {
                 <a
                   href="https://x.com/udmideas"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#1D4ED8] hover:text-white border border-slate-700 flex items-center justify-center transition-colors text-slate-300"
                   aria-label="UDMIDEAS on X"
                   title="X (Twitter)"
@@ -313,7 +313,7 @@ export const Footer: React.FC = () => {
             <a
               href="/sitemap.xml"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               download="sitemap.xml"
               className="text-blue-300 hover:underline font-mono"
             >
@@ -323,7 +323,7 @@ export const Footer: React.FC = () => {
             <a
               href="https://wa.me/919521186150"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="text-emerald-400 hover:underline inline-flex items-center gap-1 font-medium"
             >
               <span>WhatsApp: +91-9521186150</span>

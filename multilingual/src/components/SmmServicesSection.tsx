@@ -85,7 +85,7 @@ export const SmmServicesSection: React.FC<SmmServicesSectionProps> = ({
                   <a
                     href="/social-media-marketing/"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener"
                     className="group/link w-full inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg text-xs font-bold text-[#1D4ED8] hover:text-[#1E40AF] hover:bg-blue-50 transition-colors"
                     title="Open dedicated Social Media Marketing page in a new tab"
                   >

@@ -131,7 +131,7 @@ export const NotFound: React.FC<NotFoundProps> = ({
             <a
               href="https://wa.me/919521186150?text=Hello%20UDMIDEAS,%20I%20landed%20on%20a%20404%20page%20and%20need%20help%20finding%20a%20service."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="text-xs font-semibold text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1.5 transition-colors"
             >
               <MessageCircle className="w-3.5 h-3.5" />

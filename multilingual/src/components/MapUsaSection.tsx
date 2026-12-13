@@ -124,7 +124,7 @@ export const MapUsaSection: React.FC<MapUsaSectionProps> = ({
                         key={state}
                         href={slug}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         onMouseEnter={() => setHoveredState(state)}
                         onMouseLeave={() => setHoveredState(null)}
                         className={`text-left px-2.5 py-1.5 text-xs rounded-lg border transition-all truncate flex items-center justify-between ${
@@ -197,7 +197,7 @@ export const MapUsaSection: React.FC<MapUsaSectionProps> = ({
                 <a
                   href="https://wa.me/919521186150?text=Hello%20UDMIDEAS%20NYC,%20I%20would%20like%20to%20schedule%20a%20strategy%20call%20for%20multilingual%20website%20services."
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white font-semibold text-xs shadow-sm hover:shadow-md transition-all duration-200"
                 >
                   <MessageCircle className="w-4 h-4 text-emerald-700" />

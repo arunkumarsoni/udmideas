@@ -508,7 +508,7 @@ export const ColombiaServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20interested%20in%20Spanish%20SEO%20and%20web%20design%20for%20Colombia."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 transition-all shrink-0 shadow-sm hover:shadow-md"
           >
             <MessageCircle className="w-4 h-4" />
@@ -721,7 +721,7 @@ export const ColombiaServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20ready%20to%20rank%20in%20Spanish%20and%20grow%20across%20Colombia."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
           >
             <MessageCircle className="w-4 h-4" />

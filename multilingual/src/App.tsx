@@ -33,6 +33,33 @@ const CANONICAL_PATH_ALIASES: Record<string, string> = {
   '/about/': '/about-us/',
   '/contact/': '/contact-us/'
 };
+const CONTROL_CHAR_REGEX = /[\u0000-\u001F\u007F]/;
+const UNSAFE_URL_SCHEME_OR_REDIRECT_REGEX =
+  /(?:^\/\/|^[a-zA-Z][a-zA-Z0-9+.-]*:|:\/\/|\\|(?:^|\/)(?:javascript|data|vbscript|blob|file)\s*:)/i;
+
+/**
+ * Returns true if a candidate URL/path contains protocol schemes (`://`, `http:`, `https:`,
+ * `javascript:`, `data:`, `vbscript:`, etc.), leading protocol-relative slashes (`//`),
+ * backslashes (`\`), or ASCII control characters.
+ */
+function isUnsafeUrlOrProtocol(rawPath: string): boolean {
+  if (typeof rawPath !== 'string') return true;
+  if (CONTROL_CHAR_REGEX.test(rawPath)) return true;
+  const trimmed = rawPath.trim();
+  if (!trimmed) return false;
+  return UNSAFE_URL_SCHEME_OR_REDIRECT_REGEX.test(trimmed);
+}
+
+/**
+ * Returns true only for safe relative internal paths starting with a single `/`
+ * (never `//`, never containing protocol schemes or backslashes).
+ */
+function isSafeRelativeInternalPath(pathname: string): boolean {
+  if (typeof pathname !== 'string') return false;
+  const trimmed = pathname.trim();
+  if (!trimmed.startsWith('/') || trimmed.startsWith('//')) return false;
+  return !isUnsafeUrlOrProtocol(trimmed);
+}
 
 /**
  * Returns true if the URL query string contains legacy/parameterized search or mobile
@@ -70,7 +97,7 @@ function isLegacyOrExcludedPath(rawPathname: string): boolean {
  */
 function isWhitelistedActiveRoute(rawPathname: string): boolean {
   if (!rawPathname || rawPathname === '/') return true;
-  if (isLegacyOrExcludedPath(rawPathname)) return false;
+  if (isUnsafeUrlOrProtocol(rawPathname) || isLegacyOrExcludedPath(rawPathname)) return false;
 
   const normalizedFull = normalizeSlug(rawPathname);
   if (!normalizedFull) return true;
@@ -108,17 +135,22 @@ function isWhitelistedActiveRoute(rawPathname: string): boolean {
  * legacy Blogger paths (`/search`, `/p/`, `/2016/`–`/2026/`, `.html`/`.html/`), or 404 paths.
  */
 function getCanonicalPathname(rawPathname: string): string {
-  const cleanPath = (rawPathname || '/').split('#')[0].split('?')[0].trim();
-  if (!cleanPath || cleanPath === '/') return '/';
-  if (isLegacyOrExcludedPath(cleanPath)) return cleanPath;
+  if (!rawPathname || isUnsafeUrlOrProtocol(rawPathname)) return '/';
+
+  const cleanPath = rawPathname.split('#')[0].split('?')[0].trim();
+  if (!cleanPath || cleanPath === '/' || isUnsafeUrlOrProtocol(cleanPath)) return '/';
+  if (isLegacyOrExcludedPath(cleanPath)) {
+    return isSafeRelativeInternalPath(cleanPath) ? cleanPath : '/';
+  }
 
   const stripped = cleanPath
     .replace(/^\/+|\/+$/g, '')
     .replace(/\/{2,}/g, '/')
     .toLowerCase();
 
-  if (!stripped) return '/';
-  return `/${stripped}/`;
+  if (!stripped || isUnsafeUrlOrProtocol(stripped)) return '/';
+  const canonical = `/${stripped}/`;
+  return isSafeRelativeInternalPath(canonical) ? canonical : '/';
 }
 
 /**
@@ -180,6 +212,9 @@ function enforceCanonicalBrowserUrl(): string {
   }
 
   const canonicalPath = resolvePrimaryCanonicalPathname(rawPathname);
+  if (!isSafeRelativeInternalPath(canonicalPath)) {
+    return '/';
+  }
 
   if (rawPathname !== canonicalPath) {
     window.history.replaceState(
@@ -228,7 +263,8 @@ function CanonicalHead({ canonicalPath, currentSearch, isNotFound }: CanonicalHe
       return;
     }
 
-    const canonicalUrl = `https://www.udmideasusa.com${canonicalPath}`;
+    const safeCanonicalPath = isSafeRelativeInternalPath(canonicalPath) ? canonicalPath : '/';
+    const canonicalUrl = `https://www.udmideasusa.com${safeCanonicalPath}`;
 
     allCanonicals.slice(1).forEach((el) => el.remove());
     let canonicalTag = allCanonicals[0] as HTMLLinkElement | undefined;
@@ -277,12 +313,22 @@ export default function App() {
   }, []);
 
   const navigateTo = (path: string, newTab: boolean = false) => {
-    const normalized = resolvePrimaryCanonicalPathname(
-      path.replace(/%20/g, '-').replace(/ /g, '-')
-    );
+    if (typeof path !== 'string' || !path.trim() || isUnsafeUrlOrProtocol(path)) {
+      return;
+    }
+
+    const sanitizedInput = path.trim().replace(/%20/gi, '-').replace(/ /g, '-');
+    if (isUnsafeUrlOrProtocol(sanitizedInput)) {
+      return;
+    }
+
+    const normalized = resolvePrimaryCanonicalPathname(sanitizedInput);
+    if (!isSafeRelativeInternalPath(normalized)) {
+      return;
+    }
 
     if (newTab) {
-      window.open(normalized, '_blank');
+      window.open(normalized, '_blank', 'noopener');
       return;
     }
 

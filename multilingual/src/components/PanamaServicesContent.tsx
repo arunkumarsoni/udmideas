@@ -188,7 +188,7 @@ export const PanamaServicesContent: React.FC = () => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20your%20services%20from%20page:%20/panama/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
             >
               <MessageCircle className="w-4 h-4" />
@@ -416,7 +416,7 @@ export const PanamaServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hola%20Arun,%20necesito%20SEO%20en%20espanol%20para%20mi%20empresa%20en%20Panama."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] shrink-0 transition-all shadow-md hover:shadow-md"
           >
             <MessageCircle className="w-4 h-4" />
@@ -508,7 +508,7 @@ export const PanamaServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20interested%20in%20web%20design%20and%20Spanish%20SEO%20for%20Panama."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
           >
             <MessageCircle className="w-4 h-4" />

@@ -319,9 +319,9 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
           </a>
 
           <div className="flex items-center gap-2 text-[#64748B] flex-wrap">
-            <a href="/" target="_blank" rel="noopener noreferrer" className="hover:text-[#1D4ED8] transition-colors">Home</a>
+            <a href="/" target="_blank" rel="noopener" className="hover:text-[#1D4ED8] transition-colors">Home</a>
             <span aria-hidden="true">/</span>
-            <a href="/blog/" target="_blank" rel="noopener noreferrer" className="hover:text-[#1D4ED8] transition-colors">Blog</a>
+            <a href="/blog/" target="_blank" rel="noopener" className="hover:text-[#1D4ED8] transition-colors">Blog</a>
             <span aria-hidden="true">/</span>
             <span className="text-[#1D4ED8] font-semibold truncate max-w-[200px]">{blog.category}</span>
           </div>
@@ -371,7 +371,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
               <a
                 href={`https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20reading%20your%20article%20on%20${encodeURIComponent(blog.title)}%20and%20would%20like%20to%20discuss%20Organic%20SEO.`}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 font-semibold text-xs hover:bg-emerald-100 transition-colors"
                 title="Discuss this blog with Arun on WhatsApp"
               >
@@ -652,7 +652,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                           key={rIdx}
                           href={href}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="noopener"
                           className={`p-3 rounded-xl border text-xs transition-all flex flex-col justify-between group ${
                             isLive
                               ? 'bg-blue-50/70 border-blue-200 hover:border-[#1D4ED8] hover:shadow-md'
@@ -694,7 +694,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                     <a
                       href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20to%20discuss%20remote%20SEO%20services%20for%20my%20business%20in%20New%20York."
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener"
                       className="text-emerald-700 hover:underline font-semibold font-mono inline-flex items-center gap-1"
                     >
                       <span>Inquire on WhatsApp (+91-9521186150)</span>
@@ -759,7 +759,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                           key={rIdx}
                           href={href}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="noopener"
                           className={`p-3 rounded-xl border text-xs transition-all flex flex-col justify-between group ${
                             isLive
                               ? 'bg-amber-50 border-amber-200 hover:border-amber-400 hover:shadow-md'
@@ -801,7 +801,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                     <a
                       href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20to%20discuss%20Spanish%20SEO%20and%20LATAM%20market%20expansion%20for%20my%20business."
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener"
                       className="text-[#1D4ED8] hover:underline font-semibold font-mono inline-flex items-center gap-1"
                     >
                       <span>Inquire on WhatsApp (+91-9521186150)</span>

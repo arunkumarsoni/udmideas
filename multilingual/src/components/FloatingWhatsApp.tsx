@@ -30,7 +30,7 @@ export const FloatingWhatsApp: React.FC = () => {
       <a
         href="https://wa.me/919521186150?text=Hello%20Arun%20and%20UDMIDEAS,%20I%20would%20like%20to%20discuss%20a%20multilingual%20website%20design%20and%20digital%20marketing%20project."
         target="_blank"
-        rel="noopener noreferrer"
+        rel="noopener"
         className="relative flex items-center justify-center w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl hover:scale-105 active:scale-95 transition-all group focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-500/40"
         aria-label="Start WhatsApp conversation at +91-9521186150"
         title="WhatsApp: +91-9521186150"

@@ -274,7 +274,7 @@ export const NorthCarolinaServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20website%20design%20and%20multilingual%20digital%20marketing%20in%20North%20Carolina."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
           >
             <MessageCircle className="w-4 h-4" />
@@ -776,7 +776,7 @@ export const NorthCarolinaServicesContent: React.FC = () => {
               <a
                 href="https://www.udmideasusa.com/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="text-[#1D4ED8] hover:underline font-mono"
               >
                 https://www.udmideasusa.com/
@@ -798,7 +798,7 @@ export const NorthCarolinaServicesContent: React.FC = () => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20to%20grow%20my%20North%20Carolina%20business%20with%20UDMIDEAS."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
             >
               <MessageCircle className="w-4 h-4" />

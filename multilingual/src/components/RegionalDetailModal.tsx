@@ -80,7 +80,7 @@ export const RegionalDetailModal: React.FC<RegionalDetailModalProps> = ({
           <a
             href={`https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20interested%20in%20UDMIDEAS%20services%20for%20${encodeURIComponent(regionName)}.`}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 transition-all hover:shadow-md"
           >
             <MessageCircle className="w-4 h-4" />

@@ -449,7 +449,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
               <a
                 href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20Website%20Design%20and%20Development%20Services."
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md transition-all"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
@@ -743,7 +743,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
                 <a
                   href={`https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20interested%20in%20the%20${encodeURIComponent(pkg.name)}%20(${pkg.price}).`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-full py-3 rounded-xl text-xs font-bold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] shadow-md transition-all inline-flex items-center justify-center gap-2"
                 >
                   <MessageCircle className="w-3.5 h-3.5" />
@@ -938,7 +938,7 @@ export const WebsiteDesignServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20want%20to%20start%20a%20website%20project%20with%20UDMIDEAS."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all"
           >
             <MessageCircle className="w-4 h-4" />

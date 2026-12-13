@@ -151,7 +151,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
                 <a
                   href={`https://wa.me/919521186150?text=Hello%20UDMIDEAS,%20I%20read%20your%20article%20on%20${encodeURIComponent(selectedArticle.title)}%20and%20want%20to%20discuss.`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#0F172A] text-white text-xs font-semibold hover:bg-slate-800 transition-colors"
                 >
                   <MessageCircle className="w-3.5 h-3.5 text-emerald-400" />
@@ -224,7 +224,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
                 <a
                   href="https://wa.me/919521186150"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-semibold text-xs transition-colors"
                 >
                   WhatsApp: +91-9521186150
@@ -306,7 +306,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
                         <a
                           href={blogHref}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="noopener"
                           className="focus:outline-none focus:underline"
                         >
                           {blog.title}
@@ -327,7 +327,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
                       <a
                         href={blogHref}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="group/link w-full inline-flex items-center justify-between py-2 px-3 rounded-lg text-xs font-bold text-[#1D4ED8] bg-[#F8FAFC] hover:bg-[#1D4ED8] hover:text-white border border-[#E2E8F0] hover:border-[#1D4ED8] transition-all duration-200"
                       >
                         <span>Read Article</span>

@@ -463,7 +463,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20Multilingual%20SEO%20Services."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shrink-0 inline-flex items-center gap-2 shadow-md transition-all"
           >
             <MessageCircle className="w-4 h-4" />
@@ -785,7 +785,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20Spanish%20and%20LATAM%20SEO%20Services."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="w-full py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-semibold text-center transition-colors block"
             >
               Consult for LATAM Markets →
@@ -808,7 +808,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20inquiring%20about%20Arabic%20and%20GCC%20SEO%20Services."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="w-full py-2.5 px-4 rounded-xl bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-semibold text-center transition-colors block"
             >
               Consult for Arabic Markets →
@@ -922,7 +922,7 @@ export const MultilingualSeoServicesContent: React.FC = () => {
           <a
             href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20am%20ready%20to%20start%20Multilingual%20SEO%20Services%20with%20UDMIDEAS."
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm hover:shadow-md transition-all cursor-pointer"
           >
             <MessageCircle className="w-4 h-4" />

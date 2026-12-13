@@ -150,7 +150,7 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({
                 <a
                   href={`/case-study/${study.slug}/`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1D4ED8] hover:text-[#1E40AF] transition-colors shrink-0 group/link"
                   aria-label={`Open dedicated case study page for ${study.title}`}
                 >

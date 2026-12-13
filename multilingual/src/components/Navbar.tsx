@@ -113,7 +113,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="/about-us/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className={`px-2.5 py-1.5 rounded-lg transition-colors whitespace-nowrap ${
                 currentPath === '/about-us/' ? 'text-white bg-white/10 font-semibold' : 'hover:text-white hover:bg-white/5'
               }`}
@@ -124,7 +124,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="/team/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className={`px-2.5 py-1.5 rounded-lg transition-colors whitespace-nowrap ${
                 currentPath === '/team/' ? 'text-white bg-white/10 font-semibold' : 'hover:text-white hover:bg-white/5'
               }`}
@@ -141,7 +141,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <a
                 href="/services/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors whitespace-nowrap"
               >
                 Services
@@ -162,7 +162,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     <a
                       href="/services/"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener"
                       className="text-[11px] text-[#1D4ED8] hover:text-[#1E40AF] font-semibold inline-flex items-center gap-0.5 group/all"
                     >
                       <span>View All</span>
@@ -176,7 +176,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                         key={svc.path}
                         href={svc.path}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="w-full text-left px-3 py-2 rounded-lg hover:bg-[#F8FAFC] transition-colors flex items-start gap-2.5 group"
                       >
                         <IconComponent className="w-4 h-4 text-[#1D4ED8] mt-0.5 shrink-0" />
@@ -199,7 +199,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="/blog/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className={`px-2.5 py-1.5 rounded-lg transition-colors whitespace-nowrap ${
                 currentPath === '/blog/'
                   ? 'text-white bg-white/10 font-semibold'
@@ -213,7 +213,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="/contact-us/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className={`px-2.5 py-1.5 rounded-lg transition-colors whitespace-nowrap ${
                 currentPath === '/contact-us/' ? 'text-white bg-white/10 font-semibold' : 'hover:text-white hover:bg-white/5'
               }`}
@@ -225,7 +225,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="/israel/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors flex items-center gap-1 text-xs whitespace-nowrap"
               title="Israel Bilingual Tech & eCommerce Strategy"
             >
@@ -242,7 +242,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <a
                 href="/usa/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🇺🇸</span>
@@ -262,51 +262,51 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                       Top 20 USA States &amp; NY Hubs
                     </span>
                     <div className="flex items-center gap-1.5 flex-wrap text-[10px]">
-                      <a href="/new-york/" target="_blank" rel="noopener noreferrer" className="text-[#1D4ED8] font-semibold hover:underline">NYC</a>
+                      <a href="/new-york/" target="_blank" rel="noopener" className="text-[#1D4ED8] font-semibold hover:underline">NYC</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/manhattan/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Manhattan</a>
+                      <a href="/manhattan/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Manhattan</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/empire-state/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Empire State</a>
+                      <a href="/empire-state/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Empire State</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/central-park/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Central Park</a>
+                      <a href="/central-park/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Central Park</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/brooklyn/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Brooklyn</a>
+                      <a href="/brooklyn/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Brooklyn</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/bronx/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Bronx</a>
+                      <a href="/bronx/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Bronx</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/albany/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Albany</a>
+                      <a href="/albany/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Albany</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/buffalo/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Buffalo</a>
+                      <a href="/buffalo/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Buffalo</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/kingston/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Kingston</a>
+                      <a href="/kingston/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Kingston</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/mount-vernon/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Mount Vernon</a>
+                      <a href="/mount-vernon/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Mount Vernon</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/new-rochelle/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">New Rochelle</a>
+                      <a href="/new-rochelle/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">New Rochelle</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/queens/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Queens</a>
+                      <a href="/queens/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Queens</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/rochester/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Rochester</a>
+                      <a href="/rochester/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Rochester</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/schenectady/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Schenectady</a>
+                      <a href="/schenectady/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Schenectady</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/staten-island/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Staten Island</a>
+                      <a href="/staten-island/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Staten Island</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/statue-of-liberty-area/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Statue of Liberty</a>
+                      <a href="/statue-of-liberty-area/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Statue of Liberty</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/syracuse/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Syracuse</a>
+                      <a href="/syracuse/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Syracuse</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/times-square/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Times Square</a>
+                      <a href="/times-square/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Times Square</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/hells-kitchen/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Hell's Kitchen</a>
+                      <a href="/hells-kitchen/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Hell's Kitchen</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/troy/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Troy</a>
+                      <a href="/troy/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Troy</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/utica/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Utica</a>
+                      <a href="/utica/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Utica</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/watertown/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Watertown</a>
+                      <a href="/watertown/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Watertown</a>
                       <span className="text-slate-300">·</span>
-                      <a href="/yonkers/" target="_blank" rel="noopener noreferrer" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Yonkers</a>
+                      <a href="/yonkers/" target="_blank" rel="noopener" className="text-[#475569] hover:text-[#1D4ED8] hover:underline">Yonkers</a>
                     </div>
                   </div>
                   <div className="grid grid-cols-2 gap-1 max-h-64 overflow-y-auto pr-1">
@@ -317,7 +317,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                           key={st}
                           href={stateSlug}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="noopener"
                           className={`text-left px-2 py-1.5 text-xs rounded-lg transition-colors truncate flex items-center justify-between ${
                             st === 'New York'
                               ? 'text-[#1D4ED8] font-semibold bg-blue-50'
@@ -342,7 +342,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <a
                 href="/latam/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🌎</span>
@@ -361,7 +361,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
                       Latin American Markets
                     </span>
-                    <a href="/latam/" target="_blank" rel="noopener noreferrer" className="text-[10px] text-[#1D4ED8] font-semibold hover:underline">
+                    <a href="/latam/" target="_blank" rel="noopener" className="text-[10px] text-[#1D4ED8] font-semibold hover:underline">
                       Overview
                     </a>
                   </div>
@@ -371,7 +371,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                         key={ct}
                         href={formatSlug(ct)}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="text-left px-2 py-1.5 text-xs rounded-lg hover:bg-[#F8FAFC] text-[#475569] hover:text-[#0F172A] transition-colors truncate flex items-center justify-between"
                       >
                         <span className="truncate">{ct}</span>
@@ -391,7 +391,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <a
                 href="/eu/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🇪🇺</span>
@@ -410,7 +410,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
                       European Union &amp; DACH
                     </span>
-                    <a href="/eu/" target="_blank" rel="noopener noreferrer" className="text-[10px] text-[#1D4ED8] font-semibold hover:underline">
+                    <a href="/eu/" target="_blank" rel="noopener" className="text-[10px] text-[#1D4ED8] font-semibold hover:underline">
                       Overview
                     </a>
                   </div>
@@ -420,7 +420,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                         key={ct}
                         href={formatSlug(ct)}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="w-full text-left px-2.5 py-1.5 text-xs rounded-lg hover:bg-[#F8FAFC] text-[#475569] hover:text-[#0F172A] transition-colors flex items-center justify-between"
                       >
                         <span className="font-medium">{ct}</span>
@@ -440,7 +440,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               <a
                 href="/arab-world/"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🌍</span>
@@ -467,7 +467,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                         key={ct}
                         href={formatSlug(ct)}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="text-left px-2 py-1.5 text-xs rounded-lg hover:bg-[#F8FAFC] text-[#475569] hover:text-[#0F172A] transition-colors truncate flex items-center justify-between"
                       >
                         <span className="truncate">{ct}</span>
@@ -484,7 +484,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="https://wa.me/919521186150?text=Hello%20UDMIDEAS,%20I%20am%20interested%20in%20multilingual%20website%20design%20and%20digital%20marketing%20services"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-white/90 bg-white/10 border border-white/15 rounded-lg hover:bg-white/15 hover:text-white transition-all duration-200"
               title="Chat with Arun & UDMIDEAS team on WhatsApp"
             >
@@ -495,7 +495,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="/contact-us/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="px-4 py-2 text-xs font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-lg transition-all duration-200 hover:shadow-md whitespace-nowrap"
             >
               Get Free Consultation
@@ -522,11 +522,11 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
       >
           <div className="grid grid-cols-2 gap-2 pb-3 border-b border-slate-800 text-sm">
             <a href="/" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">Home</a>
-            <a href="/about-us/" target="_blank" rel="noopener noreferrer" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">About Us</a>
-            <a href="/team/" target="_blank" rel="noopener noreferrer" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">Our Team</a>
-            <a href="/blog/" target="_blank" rel="noopener noreferrer" className="text-left px-3 py-2 rounded-lg bg-[#1D4ED8]/20 text-blue-300 font-semibold">Blog (12+ Articles)</a>
-            <a href="/contact-us/" target="_blank" rel="noopener noreferrer" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">Contact Us</a>
-            <a href="/israel/" target="_blank" rel="noopener noreferrer" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium flex items-center gap-1.5"><span>🇮🇱</span> Israel</a>
+            <a href="/about-us/" target="_blank" rel="noopener" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">About Us</a>
+            <a href="/team/" target="_blank" rel="noopener" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">Our Team</a>
+            <a href="/blog/" target="_blank" rel="noopener" className="text-left px-3 py-2 rounded-lg bg-[#1D4ED8]/20 text-blue-300 font-semibold">Blog (12+ Articles)</a>
+            <a href="/contact-us/" target="_blank" rel="noopener" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">Contact Us</a>
+            <a href="/israel/" target="_blank" rel="noopener" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium flex items-center gap-1.5"><span>🇮🇱</span> Israel</a>
           </div>
 
           {/* Accordion: Services */}
@@ -546,7 +546,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                   key={svc.path}
                   href={svc.path}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="w-full text-left py-1.5 px-2 text-xs text-[#94A3B8] hover:text-white flex items-center justify-between"
                 >
                   <span>{svc.name}</span>
@@ -569,51 +569,51 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             </button>
             <div className={`pl-2 mt-1 border-l-2 border-[#1D4ED8] space-y-2 ${mobileExpandedSection === 'usa' ? '' : 'hidden'}`}>
                 <div className="flex items-center flex-wrap gap-2 pt-1 pb-1 text-xs">
-                  <a href="/new-york/" target="_blank" rel="noopener noreferrer" className="text-blue-300 font-semibold hover:underline">NYC 10001</a>
+                  <a href="/new-york/" target="_blank" rel="noopener" className="text-blue-300 font-semibold hover:underline">NYC 10001</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/manhattan/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Manhattan</a>
+                  <a href="/manhattan/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Manhattan</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/empire-state/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Empire State</a>
+                  <a href="/empire-state/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Empire State</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/central-park/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Central Park</a>
+                  <a href="/central-park/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Central Park</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/brooklyn/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Brooklyn</a>
+                  <a href="/brooklyn/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Brooklyn</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/bronx/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">The Bronx</a>
+                  <a href="/bronx/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">The Bronx</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/albany/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Albany NY</a>
+                  <a href="/albany/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Albany NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/buffalo/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Buffalo NY</a>
+                  <a href="/buffalo/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Buffalo NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/kingston/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Kingston NY</a>
+                  <a href="/kingston/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Kingston NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/mount-vernon/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Mount Vernon NY</a>
+                  <a href="/mount-vernon/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Mount Vernon NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/new-rochelle/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">New Rochelle NY</a>
+                  <a href="/new-rochelle/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">New Rochelle NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/queens/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Queens NYC</a>
+                  <a href="/queens/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Queens NYC</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/rochester/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Rochester NY</a>
+                  <a href="/rochester/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Rochester NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/schenectady/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Schenectady NY</a>
+                  <a href="/schenectady/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Schenectady NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/staten-island/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Staten Island NYC</a>
+                  <a href="/staten-island/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Staten Island NYC</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/statue-of-liberty-area/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Statue of Liberty</a>
+                  <a href="/statue-of-liberty-area/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Statue of Liberty</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/syracuse/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Syracuse NY</a>
+                  <a href="/syracuse/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Syracuse NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/times-square/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Times Square NYC</a>
+                  <a href="/times-square/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Times Square NYC</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/hells-kitchen/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Hell's Kitchen NYC</a>
+                  <a href="/hells-kitchen/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Hell's Kitchen NYC</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/troy/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Troy NY</a>
+                  <a href="/troy/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Troy NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/utica/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Utica NY</a>
+                  <a href="/utica/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Utica NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/watertown/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Watertown NY</a>
+                  <a href="/watertown/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Watertown NY</a>
                   <span className="text-slate-600">·</span>
-                  <a href="/yonkers/" target="_blank" rel="noopener noreferrer" className="text-[#94A3B8] hover:text-white hover:underline">Yonkers NY</a>
+                  <a href="/yonkers/" target="_blank" rel="noopener" className="text-[#94A3B8] hover:text-white hover:underline">Yonkers NY</a>
                 </div>
                 <div className="grid grid-cols-2 gap-1">
                   {USA_STATES.map((st) => (
@@ -621,7 +621,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                       key={st}
                       href={formatSlug(st)}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener"
                       className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white truncate"
                     >
                       {st}
@@ -648,7 +648,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                   key={ct}
                   href={formatSlug(ct)}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white truncate"
                 >
                   {ct}
@@ -674,7 +674,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                   key={ct}
                   href={formatSlug(ct)}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white"
                 >
                   {ct}
@@ -700,7 +700,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                   key={ct}
                   href={formatSlug(ct)}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="text-left py-1 px-1.5 text-xs text-[#94A3B8] hover:text-white truncate"
                 >
                   {ct}
@@ -714,7 +714,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             <a
               href="https://wa.me/919521186150?text=Hello%20UDMIDEAS,%20I%20am%20interested%20in%20multilingual%20website%20design%20and%20digital%20marketing%20services"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-semibold text-sm transition-colors"
             >
               <MessageCircle className="w-4 h-4" />

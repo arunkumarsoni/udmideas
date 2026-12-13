@@ -622,7 +622,7 @@ export const ServicesOverviewContent: React.FC = () => {
             <a
               href="https://wa.me/919521186150?text=Hello%20Arun,%20I%20would%20like%20a%20free%20consultation%20about%20UDMIDEAS%20multilingual%20services."
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-semibold text-emerald-300 bg-emerald-950/60 hover:bg-emerald-900/60 border border-emerald-700/50 transition-all duration-200"
             >
               <MessageCircle className="w-4 h-4" />
