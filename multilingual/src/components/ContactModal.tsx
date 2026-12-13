@@ -23,6 +23,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
         onClick={(e) => e.stopPropagation()}
       >
         <button
+          type="button"
           onClick={onClose}
           className="absolute top-4 sm:top-5 right-4 sm:right-5 text-[#475569] hover:text-[#0F172A] p-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] hover:bg-slate-100 transition-colors cursor-pointer"
           aria-label="Close dialog"

@@ -926,6 +926,8 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
                           <img
                             src={img.src}
                             alt={`${img.part}: ${img.title}`}
+                            width={600}
+                            height={800}
                             className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
                             loading="lazy"
                           />
@@ -1010,6 +1012,8 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
             <img
               src="/assets/aistudio/Arun_Kumar_soni_39359c64.png"
               alt="Arun — Founder, UDMIDEAS"
+              width={64}
+              height={64}
               className="w-full h-full object-cover object-top"
             />
           </div>
@@ -1100,6 +1104,8 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
               <img
                 src={DISCUSSION_IMAGES[activeImageIndex].src}
                 alt={DISCUSSION_IMAGES[activeImageIndex].title}
+                width={900}
+                height={1200}
                 className="max-h-[70vh] w-auto max-w-full object-contain rounded-lg shadow-sm"
               />
             </div>

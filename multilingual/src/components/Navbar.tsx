@@ -142,7 +142,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 href="/services/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-expanded={activeDropdown === 'services'}
                 className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors whitespace-nowrap"
               >
                 Services
@@ -155,8 +154,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     ? 'opacity-100 visible pointer-events-auto'
                     : 'opacity-0 invisible pointer-events-none'
                 }`}
-                aria-hidden={activeDropdown !== 'services'}
-                role="menu"
               >
                   <div className="px-3 py-2 border-b border-[#E2E8F0] mb-1 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#475569] uppercase tracking-[0.08em]">
@@ -181,7 +178,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-full text-left px-3 py-2 rounded-lg hover:bg-[#F8FAFC] transition-colors flex items-start gap-2.5 group"
-                        role="menuitem"
                       >
                         <IconComponent className="w-4 h-4 text-[#1D4ED8] mt-0.5 shrink-0" />
                         <div>
@@ -247,7 +243,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 href="/usa/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-expanded={activeDropdown === 'usa'}
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🇺🇸</span>
@@ -261,8 +256,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     ? 'opacity-100 visible pointer-events-auto'
                     : 'opacity-0 invisible pointer-events-none'
                 }`}
-                aria-hidden={activeDropdown !== 'usa'}
-                role="menu"
               >
                   <div className="flex flex-col gap-1.5 pb-2.5 border-b border-[#E2E8F0] mb-2">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
@@ -350,7 +343,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 href="/latam/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-expanded={activeDropdown === 'latam'}
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🌎</span>
@@ -364,8 +356,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     ? 'opacity-100 visible pointer-events-auto'
                     : 'opacity-0 invisible pointer-events-none'
                 }`}
-                aria-hidden={activeDropdown !== 'latam'}
-                role="menu"
               >
                   <div className="pb-2 border-b border-[#E2E8F0] mb-2 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
@@ -402,7 +392,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 href="/eu/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-expanded={activeDropdown === 'eu'}
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🇪🇺</span>
@@ -416,8 +405,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     ? 'opacity-100 visible pointer-events-auto'
                     : 'opacity-0 invisible pointer-events-none'
                 }`}
-                aria-hidden={activeDropdown !== 'eu'}
-                role="menu"
               >
                   <div className="pb-2 border-b border-[#E2E8F0] mb-2 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
@@ -454,7 +441,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                 href="/arab-world/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-expanded={activeDropdown === 'arabic'}
                 className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-colors text-xs whitespace-nowrap"
               >
                 <span>🌍</span>
@@ -468,8 +454,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
                     ? 'opacity-100 visible pointer-events-auto'
                     : 'opacity-0 invisible pointer-events-none'
                 }`}
-                aria-hidden={activeDropdown !== 'arabic'}
-                role="menu"
               >
                   <div className="pb-2 border-b border-[#E2E8F0] mb-2 flex items-center justify-between">
                     <span className="text-[11px] font-semibold text-[#0F172A] uppercase tracking-[0.08em]">
@@ -518,6 +502,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             </a>
 
             <button
+              type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="xl:hidden p-2 text-[#94A3B8] hover:text-white hover:bg-white/10 rounded-lg focus-visible:outline-none"
               aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
@@ -534,7 +519,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
         className={`xl:hidden bg-[#0F172A] border-b border-slate-800 max-h-[85vh] overflow-y-auto px-4 py-4 space-y-3 shadow-2xl ${
           mobileMenuOpen ? '' : 'hidden'
         }`}
-        aria-hidden={!mobileMenuOpen}
       >
           <div className="grid grid-cols-2 gap-2 pb-3 border-b border-slate-800 text-sm">
             <a href="/" className="text-left px-3 py-2 rounded-lg bg-white/5 text-white font-medium">Home</a>
@@ -548,6 +532,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
           {/* Accordion: Services */}
           <div>
             <button
+              type="button"
+              aria-expanded={mobileExpandedSection === 'services'}
               onClick={() => setMobileExpandedSection(mobileExpandedSection === 'services' ? null : 'services')}
               className="w-full flex items-center justify-between text-sm font-semibold text-white py-2 px-1"
             >
@@ -573,6 +559,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
           {/* Accordion: USA States */}
           <div>
             <button
+              type="button"
+              aria-expanded={mobileExpandedSection === 'usa'}
               onClick={() => setMobileExpandedSection(mobileExpandedSection === 'usa' ? null : 'usa')}
               className="w-full flex items-center justify-between text-sm font-semibold text-white py-2 px-1"
             >
@@ -646,6 +634,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
           {/* Accordion: LATAM Countries */}
           <div>
             <button
+              type="button"
+              aria-expanded={mobileExpandedSection === 'latam'}
               onClick={() => setMobileExpandedSection(mobileExpandedSection === 'latam' ? null : 'latam')}
               className="w-full flex items-center justify-between text-sm font-semibold text-white py-2 px-1"
             >
@@ -670,6 +660,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
           {/* Accordion: EU */}
           <div>
             <button
+              type="button"
+              aria-expanded={mobileExpandedSection === 'eu'}
               onClick={() => setMobileExpandedSection(mobileExpandedSection === 'eu' ? null : 'eu')}
               className="w-full flex items-center justify-between text-sm font-semibold text-white py-2 px-1"
             >
@@ -694,6 +686,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
           {/* Accordion: Arabic */}
           <div>
             <button
+              type="button"
+              aria-expanded={mobileExpandedSection === 'arabic'}
               onClick={() => setMobileExpandedSection(mobileExpandedSection === 'arabic' ? null : 'arabic')}
               className="w-full flex items-center justify-between text-sm font-semibold text-white py-2 px-1"
             >

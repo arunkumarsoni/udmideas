@@ -71,7 +71,7 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
 
               {/* 5-Star Trust Rating Strip */}
               <div className="pt-5 border-t border-[#E2E8F0] flex flex-wrap items-center gap-x-4 gap-y-2">
-                <div className="flex items-center gap-1" aria-label="5 out of 5 stars">
+                <div className="flex items-center gap-1" role="img" aria-label="5 out of 5 stars">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className="w-4 h-4 fill-[#F59E0B] text-[#F59E0B]" />
                   ))}

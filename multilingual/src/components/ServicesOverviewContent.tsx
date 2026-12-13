@@ -1033,7 +1033,7 @@ export const ServicesOverviewContent: React.FC = () => {
             >
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-0.5 text-[#F59E0B]" aria-label="5 out of 5 stars">
+                  <div className="flex items-center gap-0.5 text-[#F59E0B]" role="img" aria-label="5 out of 5 stars">
                     {Array.from({ length: 5 }).map((_, idx) => (
                       <Star key={idx} className="w-3.5 h-3.5 fill-current" />
                     ))}
@@ -1086,11 +1086,13 @@ export const ServicesOverviewContent: React.FC = () => {
                     />
                   </button>
                 </h3>
-                {isOpen && (
-                  <div id={panelId} className="px-5 sm:px-6 pb-5 text-sm text-[#475569] leading-[1.7]">
-                    {item.a}
-                  </div>
-                )}
+                <div
+                  id={panelId}
+                  hidden={!isOpen}
+                  className="px-5 sm:px-6 pb-5 text-sm text-[#475569] leading-[1.7]"
+                >
+                  {item.a}
+                </div>
               </div>
             );
           })}

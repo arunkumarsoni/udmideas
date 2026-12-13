@@ -125,6 +125,8 @@ export const AboutUsSection: React.FC<AboutUsSectionProps> = ({
                 <img
                   src="/assets/aistudio/Arun_Kumar_soni_39359c64.png"
                   alt="Arun, Founder of UDMIDEAS"
+                  width={64}
+                  height={64}
                   className="w-16 h-16 rounded-xl object-cover object-top border border-[#E2E8F0] shadow-sm shrink-0"
                 />
                 <div className="text-left">

@@ -1116,24 +1116,26 @@ export const PpcServicesContent: React.FC = () => {
                 className="rounded-2xl border border-[#E2E8F0] bg-white overflow-hidden transition-all"
               >
                 <button
+                  type="button"
+                  aria-expanded={isOpen}
                   onClick={() => toggleFaq(idx)}
                   className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#F1F5F9] transition-colors cursor-pointer"
                 >
-                  <div className="flex items-start gap-3">
+                  <span className="flex items-start gap-3">
                     <span className="text-xs font-mono font-bold text-emerald-700 shrink-0 mt-0.5">
                       Q{String(idx + 1).padStart(2, '0')}.
                     </span>
                     <span className="text-xs sm:text-sm font-bold text-[#0F172A] leading-snug">
                       {faq.q}
                     </span>
-                  </div>
-                  <div className="text-[#475569] shrink-0">
+                  </span>
+                  <span className="text-[#475569] shrink-0">
                     {isOpen ? (
                       <ChevronUp className="w-4 h-4 text-emerald-700" />
                     ) : (
                       <ChevronDown className="w-4 h-4" />
                     )}
-                  </div>
+                  </span>
                 </button>
 
                 {isOpen && (

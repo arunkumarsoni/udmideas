@@ -59,6 +59,7 @@ export const MapUsaSection: React.FC<MapUsaSectionProps> = ({
               <div className="relative rounded-xl bg-[#0F172A] border border-slate-800 p-6 mb-6 overflow-hidden min-h-[240px] flex flex-col justify-center items-center shadow-inner">
                 <svg
                   viewBox="0 0 800 450"
+                  role="img"
                   className="w-full h-auto max-h-[220px]"
                   aria-label="Stylized map of United States with New York NY 10001 pin"
                 >

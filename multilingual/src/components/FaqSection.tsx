@@ -124,29 +124,32 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onOpenContact }) => {
                   key={faq.id}
                   className={`transition-colors duration-200 ${isOpen ? 'bg-blue-50/30' : 'bg-white hover:bg-[#F8FAFC]'}`}
                 >
-                  <button
-                    onClick={() => toggleFaq(faq.id)}
-                    aria-expanded={isOpen}
-                    className="w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] cursor-pointer"
-                  >
-                    <div className="flex items-start gap-3">
-                      <span className="text-xs font-mono font-bold text-[#1D4ED8] shrink-0 mt-1 tabular-nums">
-                        {String(index + 1).padStart(2, '0')}.
-                      </span>
-                      <h3 className="text-sm sm:text-base font-bold text-[#0F172A] leading-snug">
-                        {faq.question}
-                      </h3>
-                    </div>
-                    <div
-                      className={`p-1.5 rounded-lg border shrink-0 transition-all duration-200 ${
-                        isOpen
-                          ? 'rotate-180 bg-[#1D4ED8] border-[#1D4ED8] text-white'
-                          : 'bg-[#F8FAFC] border-[#E2E8F0] text-[#475569]'
-                      }`}
+                  <h3>
+                    <button
+                      type="button"
+                      onClick={() => toggleFaq(faq.id)}
+                      aria-expanded={isOpen}
+                      className="w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] cursor-pointer"
                     >
-                      <ChevronDown className="w-4 h-4" />
-                    </div>
-                  </button>
+                      <span className="flex items-start gap-3">
+                        <span className="text-xs font-mono font-bold text-[#1D4ED8] shrink-0 mt-1 tabular-nums">
+                          {String(index + 1).padStart(2, '0')}.
+                        </span>
+                        <span className="text-sm sm:text-base font-bold text-[#0F172A] leading-snug">
+                          {faq.question}
+                        </span>
+                      </span>
+                      <span
+                        className={`inline-flex p-1.5 rounded-lg border shrink-0 transition-all duration-200 ${
+                          isOpen
+                            ? 'rotate-180 bg-[#1D4ED8] border-[#1D4ED8] text-white'
+                            : 'bg-[#F8FAFC] border-[#E2E8F0] text-[#475569]'
+                        }`}
+                      >
+                        <ChevronDown className="w-4 h-4" />
+                      </span>
+                    </button>
+                  </h3>
 
                   <div
                     className={`grid transition-all duration-300 ease-in-out ${

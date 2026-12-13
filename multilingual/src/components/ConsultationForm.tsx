@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useId } from 'react';
 import { Send, MessageCircle, CheckCircle2, Loader2, AlertCircle } from 'lucide-react';
 
 interface ConsultationFormProps {
@@ -12,6 +12,7 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
   titleId,
   headingTag = 'h3'
 }) => {
+  const formId = useId();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -82,7 +83,7 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
         <div className="w-14 h-14 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto border border-emerald-200">
           <CheckCircle2 className="w-8 h-8" />
         </div>
-        <h3 className="text-xl sm:text-2xl font-bold text-[#0F172A]">
+        <h3 id={titleId} className="text-xl sm:text-2xl font-bold text-[#0F172A]">
           Thank you! Your consultation request has been sent.
         </h3>
         <p className="text-sm text-[#475569] max-w-md mx-auto leading-relaxed">
@@ -163,10 +164,12 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
       <form onSubmit={handleSubmit} className="space-y-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-[#0F172A] mb-1">
+            <label htmlFor={`${formId}-name`} className="block text-xs font-semibold text-[#0F172A] mb-1">
               Your Full Name *
             </label>
             <input
+              id={`${formId}-name`}
+              name="name"
               type="text"
               required
               disabled={isSubmitting}
@@ -178,10 +181,12 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#0F172A] mb-1">
+            <label htmlFor={`${formId}-email`} className="block text-xs font-semibold text-[#0F172A] mb-1">
               Work Email *
             </label>
             <input
+              id={`${formId}-email`}
+              name="email"
               type="email"
               required
               disabled={isSubmitting}
@@ -195,11 +200,13 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-[#0F172A] mb-1">
+            <label htmlFor={`${formId}-phone`} className="block text-xs font-semibold text-[#0F172A] mb-1">
               Phone / WhatsApp Number
             </label>
             <input
-              type="text"
+              id={`${formId}-phone`}
+              name="phone"
+              type="tel"
               disabled={isSubmitting}
               placeholder="+1 (555) 000-0000"
               value={formData.phone}
@@ -209,10 +216,12 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#0F172A] mb-1">
+            <label htmlFor={`${formId}-service`} className="block text-xs font-semibold text-[#0F172A] mb-1">
               Service of Interest
             </label>
             <select
+              id={`${formId}-service`}
+              name="service"
               disabled={isSubmitting}
               value={formData.service}
               onChange={(e) => setFormData({ ...formData, service: e.target.value })}
@@ -233,10 +242,12 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-[#0F172A] mb-1">
+          <label htmlFor={`${formId}-region`} className="block text-xs font-semibold text-[#0F172A] mb-1">
             Target Geographic Region
           </label>
           <select
+            id={`${formId}-region`}
+            name="region"
             disabled={isSubmitting}
             value={formData.region}
             onChange={(e) => setFormData({ ...formData, region: e.target.value })}
@@ -252,10 +263,12 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-[#0F172A] mb-1">
+          <label htmlFor={`${formId}-message`} className="block text-xs font-semibold text-[#0F172A] mb-1">
             Project Details &amp; Goals
           </label>
           <textarea
+            id={`${formId}-message`}
+            name="message"
             rows={3}
             disabled={isSubmitting}
             placeholder="Describe your current platform, target languages, and desired timeline..."

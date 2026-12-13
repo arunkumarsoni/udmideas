@@ -15,9 +15,11 @@ export const LegalModal: React.FC<LegalModalProps> = ({ title, type, onClose }) 
       className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0F172A]/75 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
+      aria-labelledby="legal-modal-title"
     >
       <div className="relative bg-white border border-[#E2E8F0] rounded-2xl max-w-2xl w-full p-6 sm:p-8 max-h-[85vh] overflow-y-auto shadow-2xl text-left">
         <button
+          type="button"
           onClick={onClose}
           className="absolute top-5 right-5 text-[#64748B] hover:text-[#0F172A] p-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] transition-colors cursor-pointer"
           aria-label="Close dialog"
@@ -25,7 +27,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ title, type, onClose }) 
           <X className="w-5 h-5" />
         </button>
 
-        <h3 className="text-2xl font-bold text-[#0F172A] mb-2">{title}</h3>
+        <h3 id="legal-modal-title" className="text-2xl font-bold text-[#0F172A] mb-2">{title}</h3>
         <p className="text-xs text-[#64748B] font-mono mb-6">
           UDMIDEAS Legal & Compliance Governance · Effective 2026 · USA HQ NYC 10001
         </p>
@@ -77,6 +79,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ title, type, onClose }) 
 
         <div className="mt-8 pt-4 border-t border-[#E2E8F0] flex justify-end">
           <button
+            type="button"
             onClick={onClose}
             className="px-5 py-2 text-xs font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-lg transition-colors cursor-pointer"
           >

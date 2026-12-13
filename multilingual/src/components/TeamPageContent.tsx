@@ -252,6 +252,8 @@ export const TeamPageContent: React.FC = () => {
           <img
             src={member.image}
             alt={member.imageAlt}
+            width={600}
+            height={720}
             referrerPolicy="no-referrer"
             loading={isFounderCard ? 'eager' : 'lazy'}
             onError={() => setFailedImages((prev) => ({ ...prev, [member.id]: true }))}

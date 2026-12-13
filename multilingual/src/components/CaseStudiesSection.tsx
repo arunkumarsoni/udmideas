@@ -169,9 +169,11 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0F172A]/75 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
+          aria-labelledby="case-study-modal-title"
         >
           <div className="relative bg-white border border-[#E2E8F0] rounded-2xl max-w-2xl w-full p-6 sm:p-8 max-h-[90vh] overflow-y-auto shadow-2xl">
             <button
+              type="button"
               onClick={() => setSelectedCaseStudy(null)}
               className="absolute top-5 right-5 text-[#475569] hover:text-[#0F172A] p-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]"
               aria-label="Close dialog"
@@ -183,7 +185,7 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({
               {selectedCaseStudy.category} · {selectedCaseStudy.country}
             </div>
 
-            <h3 className="text-2xl font-bold text-[#0F172A] mb-2">
+            <h3 id="case-study-modal-title" className="text-2xl font-bold text-[#0F172A] mb-2">
               {selectedCaseStudy.title}
             </h3>
 
