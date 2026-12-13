@@ -72,3 +72,12 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #94A3B8;
 }
+
+/* Defer off-screen layout/paint for below-the-fold sections, footer, and collapsed dropdowns
+   while keeping every <a href> link 100% mounted and crawlable in the DOM */
+main > section:nth-of-type(n + 3),
+footer,
+header nav .invisible.pointer-events-none {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}

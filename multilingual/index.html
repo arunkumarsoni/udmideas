@@ -4,13 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="H7aAF1gXPsFaafhyY7W9Y7pw5tko-I-Qw3k4qUY6Dgs">
-    <!-- Google Analytics 4 (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T70QM702MY"></script>
+    <!-- Google Analytics 4 (GA4) - Deferred after initial paint or first user interaction -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-T70QM702MY');
+      (function () {
+        var loaded = false;
+        function loadGA4() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-T70QM702MY';
+          document.head.appendChild(s);
+        }
+        function scheduleAfterLoad() {
+          if ('requestIdleCallback' in window) {
+            window.requestIdleCallback(function () {
+              setTimeout(loadGA4, 1500);
+            }, { timeout: 2500 });
+          } else {
+            setTimeout(loadGA4, 1500);
+          }
+        }
+        if (document.readyState === 'complete') {
+          scheduleAfterLoad();
+        } else {
+          window.addEventListener('load', scheduleAfterLoad, { once: true });
+        }
+        ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (evt) {
+          window.addEventListener(evt, loadGA4, { once: true, passive: true });
+        });
+      })();
     </script>
     <title>UDMIDEAS Multilingual Website Design, Development &amp; SEO Digital Marketing Agency</title>
     <meta name="description" content="UDMIDEAS builds custom-coded multilingual websites and delivers international digital marketing (SEO, AEO, GEO, SMM, PPC) for service &amp; eCommerce businesses across USA, LATAM, EU, Israel &amp; Arabic World.">
@@ -23,7 +50,10 @@
     <meta name="twitter:description" content="15+ Years custom engineering in React, WordPress, Laravel, Magento &amp; global multilingual SEO, AEO, GEO, PPC.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+    </noscript>
     <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
