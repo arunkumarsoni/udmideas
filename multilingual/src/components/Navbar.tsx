@@ -69,8 +69,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#0F172A]/98 backdrop-blur-md border-b border-slate-800 shadow-lg py-2.5'
-          : 'bg-[#0F172A] border-b border-slate-800/80 py-3.5'
+          ? 'bg-[#0F172A]/98 backdrop-blur-md border-b border-slate-800 shadow-lg py-2.5 min-h-[57px]'
+          : 'bg-[#0F172A] border-b border-slate-800/80 py-3.5 min-h-[65px]'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -81,16 +81,16 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             className="flex items-center gap-2.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] rounded-md shrink-0 group"
             aria-label="UDMIDEAS Home"
           >
-            <div className="w-9 h-9 rounded-lg bg-[#1D4ED8] flex items-center justify-center shadow-sm group-hover:bg-[#1E40AF] transition-colors">
-              <span className="font-extrabold text-white text-sm tracking-tight font-[Plus_Jakarta_Sans]">
+            <div className="w-9 h-9 rounded-lg bg-[#1D4ED8] flex items-center justify-center shadow-sm group-hover:bg-[#1E40AF] transition-colors shrink-0">
+              <span className="font-extrabold text-white text-sm tracking-tight font-display">
                 UDM
               </span>
             </div>
             <div className="flex flex-col">
-              <span className="text-xl font-extrabold tracking-tight text-white group-hover:text-blue-300 transition-colors font-[Plus_Jakarta_Sans]">
+              <span className="text-xl font-extrabold tracking-tight text-white group-hover:text-blue-300 transition-colors font-display leading-7">
                 UDMIDEAS
               </span>
-              <span className="text-[10px] text-[#94A3B8] font-semibold tracking-wider uppercase -mt-0.5">
+              <span className="text-[10px] text-[#94A3B8] font-semibold tracking-wider uppercase -mt-0.5 leading-[15px]">
                 Custom Web &amp; Marketing
               </span>
             </div>

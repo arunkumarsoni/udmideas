@@ -18,6 +18,8 @@ const DiamondSeparator: React.FC = () => (
   <svg
     aria-hidden="true"
     viewBox="0 0 16 16"
+    width={16}
+    height={16}
     fill="currentColor"
     className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#F59E0B] shrink-0 mx-4 sm:mx-5"
   >

@@ -69,7 +69,7 @@ export const NotFound: React.FC<NotFoundProps> = ({
         </div>
 
         {/* Display 404 Numeral */}
-        <div className="text-[76px] sm:text-[112px] lg:text-[132px] font-extrabold leading-none tracking-[-0.04em] text-transparent bg-clip-text bg-gradient-to-b from-white via-slate-200 to-slate-500 font-[Plus_Jakarta_Sans] tabular-nums select-none mb-4">
+        <div className="text-[76px] sm:text-[112px] lg:text-[132px] font-extrabold leading-none tracking-[-0.04em] text-transparent bg-clip-text bg-gradient-to-b from-white via-slate-200 to-slate-500 font-display tabular-nums select-none mb-4">
           404
         </div>
 

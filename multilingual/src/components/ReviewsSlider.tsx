@@ -89,13 +89,24 @@ export const ReviewsSlider: React.FC = () => {
             </span>
           </div>
 
-          {/* Testimonial Quote */}
-          <blockquote className="text-lg sm:text-2xl font-medium text-[#0F172A] leading-relaxed mb-8 text-left text-balance">
-            "{currentReview.reviewText}"
-          </blockquote>
+          {/* Testimonial Quote (Grid overlay reserves max wrapped height across all 10 reviews — zero slide CLS) */}
+          <div className="grid grid-cols-1 items-start mb-8">
+            {REVIEWS.map((rev) => (
+              <span
+                key={`reserve-${rev.id}`}
+                aria-hidden="true"
+                className="col-start-1 row-start-1 invisible select-none pointer-events-none block text-lg sm:text-2xl font-medium leading-relaxed text-left text-balance"
+              >
+                "{rev.reviewText}"
+              </span>
+            ))}
+            <blockquote className="col-start-1 row-start-1 text-lg sm:text-2xl font-medium text-[#0F172A] leading-relaxed text-left text-balance">
+              "{currentReview.reviewText}"
+            </blockquote>
+          </div>
 
           {/* Client Details Footer */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-[#E2E8F0] text-left">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-[#E2E8F0] text-left min-h-[76px]">
             <div>
               <div className="text-base font-bold text-[#0F172A] flex items-center gap-2">
                 <span>{currentReview.name}</span>
@@ -113,7 +124,7 @@ export const ReviewsSlider: React.FC = () => {
               <div className="text-[11px] text-[#475569] uppercase tracking-[0.08em] font-semibold">
                 Delivered Service
               </div>
-              <div className="text-xs font-bold text-[#0F172A] mt-0.5">
+              <div className="text-xs font-bold text-[#0F172A] mt-0.5 min-h-[2.25em] sm:min-h-0">
                 {currentReview.serviceReceived}
               </div>
             </div>

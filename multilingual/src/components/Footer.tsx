@@ -16,16 +16,16 @@ export const Footer: React.FC = () => {
           {/* Column 1: Logo & Company Narrative */}
           <div className="lg:col-span-2 space-y-4">
             <a href="/" className="inline-flex items-center gap-2.5 group">
-              <div className="w-9 h-9 rounded-lg bg-[#1D4ED8] flex items-center justify-center shadow-sm group-hover:bg-[#1E40AF] transition-colors">
-                <span className="font-extrabold text-white text-sm tracking-tight font-[Plus_Jakarta_Sans]">
+              <div className="w-9 h-9 rounded-lg bg-[#1D4ED8] flex items-center justify-center shadow-sm group-hover:bg-[#1E40AF] transition-colors shrink-0">
+                <span className="font-extrabold text-white text-sm tracking-tight font-display">
                   UDM
                 </span>
               </div>
               <div className="flex flex-col">
-                <span className="text-xl font-extrabold tracking-tight text-white group-hover:text-blue-300 transition-colors font-[Plus_Jakarta_Sans]">
+                <span className="text-xl font-extrabold tracking-tight text-white group-hover:text-blue-300 transition-colors font-display leading-7">
                   UDMIDEAS
                 </span>
-                <span className="text-[10px] text-[#94A3B8] font-semibold tracking-wider uppercase -mt-0.5">
+                <span className="text-[10px] text-[#94A3B8] font-semibold tracking-wider uppercase -mt-0.5 leading-[15px]">
                   Multilingual Web &amp; Digital Marketing
                 </span>
               </div>

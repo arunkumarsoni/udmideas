@@ -10,11 +10,6 @@ const TYPEWRITER_PHRASES: readonly string[] = [
   'eCommerce Pay-Per-Click - PPC - Advertising'
 ];
 
-const LONGEST_PHRASE = TYPEWRITER_PHRASES.reduce(
-  (longest, current) => (current.length > longest.length ? current : longest),
-  TYPEWRITER_PHRASES[0]
-);
-
 const TYPING_SPEED_MS = 55;
 const DELETING_SPEED_MS = 32;
 const PAUSE_AFTER_TYPE_MS = 1800;
@@ -55,7 +50,7 @@ export const HeroTypewriter: React.FC = () => {
   }, [displayedText, isDeleting, currentPhrase]);
 
   return (
-    <div className="text-left">
+    <div className="text-left contain-layout">
       <h1 className="font-extrabold tracking-[-0.02em] leading-[1.15]">
         {/* Static Prefix */}
         <span className="block text-[28px] sm:text-[38px] lg:text-[42px] xl:text-[46px] text-[#0F172A] text-balance">
@@ -69,16 +64,19 @@ export const HeroTypewriter: React.FC = () => {
           Indian Digital Agency Powering Worldwide Business Growth
         </span>
 
-        {/* Dynamic Typewriter Stage (Grid overlay reserves exact wrapped height on mobile & desktop — zero layout jump) */}
+        {/* Dynamic Typewriter Stage (Grid overlay reserves exact max height across ALL phrases — zero layout jump) */}
         <span className="mt-2 sm:mt-2.5 grid grid-cols-1 items-start text-[22px] sm:text-[30px] lg:text-[34px] xl:text-[38px] leading-[1.2] text-[#1D4ED8]">
-          {/* Invisible height-reservation layer */}
-          <span
-            aria-hidden="true"
-            className="col-start-1 row-start-1 invisible select-none pointer-events-none"
-          >
-            {LONGEST_PHRASE}
-            <span className="inline-block w-[3px] ml-1">&nbsp;</span>
-          </span>
+          {/* Invisible height-reservation layer across every phrase */}
+          {TYPEWRITER_PHRASES.map((phrase) => (
+            <span
+              key={phrase}
+              aria-hidden="true"
+              className="col-start-1 row-start-1 invisible select-none pointer-events-none block break-words"
+            >
+              {phrase}
+              <span className="inline-block w-[3px] ml-1">&nbsp;</span>
+            </span>
+          ))}
 
           {/* Accessible complete phrase for screen readers */}
           <span className="sr-only" aria-live="polite" aria-atomic="true">

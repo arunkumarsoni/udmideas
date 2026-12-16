@@ -14,7 +14,7 @@ interface HeroSectionProps {
 export const HeroSection: React.FC<HeroSectionProps> = () => {
   return (
     <>
-      <section className="relative pt-28 pb-16 lg:pt-36 lg:pb-24 bg-white overflow-hidden">
+      <section className="relative pt-28 pb-16 lg:pt-36 lg:pb-24 bg-white overflow-hidden contain-layout">
         {/* Subtle Architectural Grid Accent */}
         <div
           className="absolute inset-0 pointer-events-none opacity-[0.35]"
@@ -31,7 +31,7 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
             {/* Left Column: High-Trust B2B Value Proposition */}
             <div className="lg:col-span-6 space-y-6 text-left lg:pt-4">
               {/* Live Pulsing Status Badge */}
-              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-xs font-semibold text-[#1D4ED8]">
+              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 min-h-[30px] rounded-full bg-blue-50 border border-blue-200/80 text-xs font-semibold text-[#1D4ED8]">
                 <span className="relative flex h-2.5 w-2.5">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75" />
                   <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
@@ -70,10 +70,10 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
               </div>
 
               {/* 5-Star Trust Rating Strip */}
-              <div className="pt-5 border-t border-[#E2E8F0] flex flex-wrap items-center gap-x-4 gap-y-2">
-                <div className="flex items-center gap-1" role="img" aria-label="5 out of 5 stars">
+              <div className="pt-5 border-t border-[#E2E8F0] min-h-[44px] flex flex-wrap items-center gap-x-4 gap-y-2">
+                <div className="flex items-center gap-1 shrink-0" role="img" aria-label="5 out of 5 stars">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-[#F59E0B] text-[#F59E0B]" />
+                    <Star key={i} className="w-4 h-4 fill-[#F59E0B] text-[#F59E0B] shrink-0" />
                   ))}
                   <span className="ml-1.5 text-sm font-bold text-[#0F172A] tabular-nums">5.0</span>
                 </div>
