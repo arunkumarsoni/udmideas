@@ -29,7 +29,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ title, type, onClose }) 
 
         <h3 id="legal-modal-title" className="text-2xl font-bold text-[#0F172A] mb-2">{title}</h3>
         <p className="text-xs text-[#64748B] font-mono mb-6">
-          UDMIDEAS Legal & Compliance Governance · Effective 2026 · USA HQ NYC 10001
+          UDMIDEAS Legal & Compliance Governance · Effective 2026
         </p>
 
         <div className="space-y-4 text-sm text-[#475569] leading-relaxed">

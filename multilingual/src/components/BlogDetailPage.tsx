@@ -361,7 +361,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({
               <div>
                 <div className="text-xs font-bold text-[#0F172A]">{blog.author}</div>
                 <div className="text-[11px] text-[#64748B]">
-                  UDMIDEAS NYC Digital Marketing Agency · 350 5th Ave, New York, NY 10001
+                  UDMIDEAS NYC Digital Marketing Agency
                 </div>
               </div>
             </div>

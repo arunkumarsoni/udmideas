@@ -227,8 +227,6 @@ export const StandalonePageView: React.FC<StandalonePageViewProps> = ({
                 {page.kicker}
               </span>
               <span aria-hidden="true">·</span>
-              <span className="text-[#0F172A] font-semibold">USA HQ NYC 10001</span>
-              <span aria-hidden="true">·</span>
               <span className="text-[#B45309] font-mono font-semibold">★ 15+ Years Track Record</span>
             </div>
 

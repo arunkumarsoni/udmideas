@@ -1596,7 +1596,7 @@ export const ALL_PAGES: Record<string, PageSEO> = {
     description: 'Contact Founder Arun and the UDMIDEAS team in New York, NY 10001. Message on WhatsApp (+91-9521186150) or submit our inquiry form for guaranteed 4-hour response.',
     kicker: 'Direct Consultation',
     heading: 'Start Your Cross-Border Web & Marketing Journey.',
-    subheading: 'Connect directly with Founder Arun and our senior architectural leads. Headquartered at 350 5th Ave, New York, NY 10001, with direct WhatsApp support.',
+    subheading: 'Connect directly with Founder Arun and our senior architectural leads, with direct WhatsApp support.',
     category: 'core',
     canonicalUrl: `${CANONICAL_BASE}/contact-us/`,
     schemaType: 'ContactPage',

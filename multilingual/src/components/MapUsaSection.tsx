@@ -103,7 +103,7 @@ export const MapUsaSection: React.FC<MapUsaSectionProps> = ({
 
                 <div className="text-center mt-2">
                   <span className="text-xs text-[#94A3B8] font-medium">
-                    Midtown Manhattan · 350 5th Ave, New York, NY 10001
+                    Midtown Manhattan
                   </span>
                 </div>
               </div>

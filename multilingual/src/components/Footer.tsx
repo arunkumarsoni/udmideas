@@ -41,10 +41,6 @@ export const Footer: React.FC = () => {
             <div className="space-y-2.5 pt-2 text-[#94A3B8] text-xs">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" />
-                <span className="leading-snug text-slate-300">350 5th Ave, New York, NY 10001, USA</span>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <span className="leading-snug text-slate-300">11 Sams Trailer Ct, Hazlet, NJ 07730, United States</span>
               </div>
               <div className="flex items-start gap-2.5">

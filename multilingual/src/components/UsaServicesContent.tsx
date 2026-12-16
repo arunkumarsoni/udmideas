@@ -258,8 +258,6 @@ export const UsaServicesContent: React.FC = () => {
             – UNITED STATES · ALL 50 STATES &amp; CITIES
           </span>
           <span aria-hidden="true">·</span>
-          <span className="text-[#0F172A] font-semibold">USA HQ NYC 10001</span>
-          <span aria-hidden="true">·</span>
           <span className="text-[#B45309] font-mono font-semibold">★ 15+ Years SEO Experience</span>
         </div>
 
