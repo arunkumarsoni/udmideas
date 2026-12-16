@@ -59,15 +59,14 @@ export const HeroTypewriter: React.FC = () => {
       <h1 className="font-extrabold tracking-[-0.02em] leading-[1.15]">
         {/* Static Prefix */}
         <span className="block text-[28px] sm:text-[38px] lg:text-[42px] xl:text-[46px] text-[#0F172A] text-balance">
-          We Accelerate Your Growth with{' '}
           <span className="relative inline-block text-[#0F172A]">
             <span className="relative z-10">Multilingual</span>
             <span
               aria-hidden="true"
               className="absolute left-0 right-0 bottom-0.5 sm:bottom-1 h-2.5 sm:h-3 bg-[#F59E0B]/25 rounded-xs -z-0"
             />
-          </span>
-          ...
+          </span>{' '}
+          Indian Digital Agency Powering Worldwide Business Growth
         </span>
 
         {/* Dynamic Typewriter Stage (Grid overlay reserves exact wrapped height on mobile & desktop — zero layout jump) */}

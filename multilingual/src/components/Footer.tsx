@@ -32,10 +32,7 @@ export const Footer: React.FC = () => {
             </a>
 
             <p className="text-[#94A3B8] text-sm leading-relaxed max-w-sm">
-              Founded by <strong className="text-white font-semibold">Arun</strong> with 15+ years of digital marketing dominance.
-              Headquartered in New York, NY 10001. We build bespoke websites strictly from scratch using
-              React Js, WordPress, CodeIgniter, Laravel, Magento, and PHP frameworks — custom coding only.
-              Dedicated multilingual SEO, AEO, GEO, SMM, and PPC experts serving USA, LATAM, EU, Israel, and the Arab World.
+              Founded by <strong className="text-white font-semibold">Arun Soni</strong>, SEO Expert with 15+ years of digital marketing dominance. Headquartered in India. We build bespoke websites strictly from scratch using React Js, WordPress, CodeIgniter, Laravel, Magento, and PHP frameworks — custom coding only. Dedicated multilingual SEO, AEO, GEO, SMM, and PPC experts serving USA, LATAM (Brazil, Mexico, Colombia, Argentina, Peru, Venezuela, Chile, Ecuador), EU (Germany, France, Italy, Spain, and Poland), Israel, and the Arab Countries (UAE, Oman, Kuwait, Bahrain, Saudi Arabia, Egypt, Jordan).
             </p>
 
             <div className="space-y-2.5 pt-2 text-[#94A3B8] text-xs">

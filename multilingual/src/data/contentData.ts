@@ -5389,7 +5389,7 @@ export const REGIONAL_MARKETS: Record<string, RegionInfo> = {
     category: 'USA',
     flag: '🇺🇸',
     primaryLanguages: ['English', 'Spanish'],
-    marketHighlights: 'Headquartered in New York, NY 10001. We deliver high-performance custom website design, local & national SEO, AEO, and multi-state PPC campaigns across all 50 states.',
+    marketHighlights: 'We deliver high-performance custom website design, local & national SEO, AEO, and multi-state PPC campaigns across all 50 states.',
     topServices: ['Custom React & Laravel Development', 'USA National & Local SEO', 'Google Ads & LinkedIn B2B ABM', 'Generative Engine Optimization (GEO)'],
     sampleClientsCount: 450
   },
